@@ -60,7 +60,7 @@ This build has not passed a complete frontend production build or end-to-end int
 On first startup, configure `ADMIN_USERNAME` and `ADMIN_PASSWORD` in `backend/.env`. The account is created if it does not already exist. If an admin user already exists in `backend/data/users.json`, changing the `.env` value will not automatically reset that user's password.
 
 ## Hospital contact details shown in the website
-Bathinda, Punjab, India · 8676943031 · vinitrajput4143@gmail.com
+Bathinda, Punjab, India  · ranjansudhashu734@gmail.com
 
 
 ## Appointment PDF and QR receipt
