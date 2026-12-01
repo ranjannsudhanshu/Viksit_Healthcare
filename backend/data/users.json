@@ -1,0 +1,192 @@
+[
+  {
+    "id": "ADM-001",
+    "role": "Hospital Admin",
+    "username": "viksit.admin",
+    "name": "Hospital Administrator",
+    "passwordHash": "056869ad7f9acd0a7576381bbda28c9e:4830fae09d063d5e9e476fb35d2df2991b4c1689e98a71dd8bad96d9863a2175b6bb9374f04eee0f3d3055cd4eae0fec4ff581140fc8da275f0b0568a5e41114",
+    "email": "your-recovery-vinitrajput4142@gmail.com"
+  },
+  {
+    "id": "PAT-1795308578694-35f98f",
+    "name": "ram",
+    "phone": "8575456585",
+    "email": "amanjeetjha34@gmail.com",
+    "dob": "2002-01-01",
+    "role": "patient",
+    "passwordSalt": "78b8516e20c8f2988ffc936a4624f20b",
+    "passwordHash": "27513913e43d008758852ecbec1ed7c923ce1be12f4a429799aad7517e135fbd10707a82ff34324b3a9550480898c5146a1875cab1039bea1f48b48cef540b34",
+    "recoverySalt": "895c17efe01f1e4a6fcd68b732770bdc",
+    "recoveryHash": "e15aed6e572895a0e6507c1a5623c34a57085639068809c4478f1703b5e140770bced1b73425990683461917dc8face62194ff95016459e41f5d6a659ac3b496",
+    "createdAt": "2026-11-22T00:49:38.694Z"
+  },
+  {
+    "id": "PAT-1795313052710-2f57e7",
+    "name": "ram",
+    "phone": "7764892880",
+    "email": "amanjeetjha34@gmail.com",
+    "dob": "2005-08-02",
+    "role": "patient",
+    "passwordSalt": "63738a32b50f6f2b2a9ac7f96ebe11b9",
+    "passwordHash": "ba429199a7b881afaa3a592590b4cc66a69eb24a36af0a9d184fa4ac913a1490398cae327b62f8ec71fff95c37cc04eadb3a41894fa02adf60bf79cda4bf8cd9",
+    "recoverySalt": "e74a74808104d52099fee1f410d17f73",
+    "recoveryHash": "a3ee6d06dbfe1109c95aa5aa7927e86559d1213610b4bc25a39da07c9c288c5e5c2612328002bee8729d8cc81df82ec95e057a08b0969e9437dc9b182ef0794d",
+    "createdAt": "2026-11-22T02:04:12.710Z"
+  },
+  {
+    "id": "PAT-1795336260810-d54a88",
+    "name": "sonu kumar",
+    "phone": "6299852415",
+    "email": "sonu774488kumar@gmail.com",
+    "dob": "2005-04-04",
+    "role": "patient",
+    "passwordSalt": "3cf79b23e7338ab4cbec4678a4c8c1ef",
+    "passwordHash": "61211601282530d96b2b942dfd204afeeb84cc7986b90cd1930f118d345108bf2b30830acc4478e3fc108f19e6effdf41df6be0a3eaa05c2a4b3f18c13f91b3f",
+    "recoverySalt": "e0b3541e3302e451196e0d841b5edd8c",
+    "recoveryHash": "99313bd2468922f43a93aab3b55a0877c8c5133ef506e331dc6af1e34d43c0fdb65ee3f27752303baccdbf0b8155c05e85d6d3a3f872c054492ef302e96cfe41",
+    "createdAt": "2026-11-22T08:31:00.810Z"
+  },
+  {
+    "id": "DOCUSER-1795338483331-7a6dd5",
+    "doctorId": "DOC-001",
+    "name": "Dr. Raj Sharma",
+    "loginId": "sharma",
+    "role": "doctor",
+    "passwordSalt": "b905e8fe867e54abf81b4f9786f1dbe8",
+    "passwordHash": "0073e7b4d466af14b052ffd70c525e6b64abdbc82447a0a207094000834a3d5e12402ea81ac7600f599dabcfd5e0c1b6f1ca24a41e1c779adc6a3b013a0f3569",
+    "createdAt": "2026-11-22T09:08:03.332Z"
+  },
+  {
+    "id": "DOCUSER-1795624857310-1674af",
+    "doctorId": "DOC-001",
+    "name": "Dr. Raj Sharma",
+    "loginId": "Raj",
+    "role": "doctor",
+    "passwordSalt": "1c42d703746846a006b3e7042d4bdae6",
+    "passwordHash": "19e7ca2abfb1e7e02dfc7c76bb505a0f7555109f5bed2b87a3f7be7327cf07eff4ddc0c2588d5dbf54dc8617e5fe1833a0e187ac0cd58939ac36ad51c68752fb",
+    "createdAt": "2026-11-25T16:40:57.310Z"
+  },
+  {
+    "id": "DOCUSER-1795624884201-17769b",
+    "doctorId": "DOC-1795309483555-f898c9",
+    "name": "Dr. Amit kumar",
+    "loginId": "amit",
+    "role": "doctor",
+    "passwordSalt": "3e28d2e7e5fa33f21304ba32fdc40b20",
+    "passwordHash": "c36476555371c1bdc9875d04361d20c76671dbd699dfe5c4c30f20b40b1c85a58ed4d697e2595fd434ea25d546efa2f92b375670dd82a3de9db0a031ff9fe234",
+    "createdAt": "2026-11-25T16:41:24.201Z"
+  },
+  {
+    "id": "DOCUSER-1795624897447-ad061d",
+    "doctorId": "DOC-1795339105868-698c81",
+    "name": "Dr.Saroj Kumar",
+    "loginId": "saroj",
+    "role": "doctor",
+    "passwordSalt": "98b0a61008da0cb0980e602e543773e9",
+    "passwordHash": "5bb37f1b86044e268fb54b359a5e4513c797b932fc54bb093af0510baa7b6c8cb624f346af6cb958eab10eec67e56448bf7334afbfb5da0fb5549ea346eac00b",
+    "createdAt": "2026-11-25T16:41:37.447Z"
+  },
+  {
+    "id": "DOCUSER-1795624911343-128c23",
+    "doctorId": "DOC-1795623838839-43dc00",
+    "name": "Dr. Priya Verma",
+    "loginId": "priya",
+    "role": "doctor",
+    "passwordSalt": "a2c56ebec32aca311e4816e3a83fa60e",
+    "passwordHash": "b87b4398860254447a74da6ee85daba3c68d3cd5c4a1bb86337540e4a2b5d34cfce5a2ebcbc9440be9907a46a78c003b6d8fc61543e99d7d43849c06347f6442",
+    "createdAt": "2026-11-25T16:41:51.343Z"
+  },
+  {
+    "id": "DOCUSER-1795624930079-799752",
+    "doctorId": "DOC-1795624021545-72d048",
+    "name": "Dr. Rahul Singh",
+    "loginId": "rahul",
+    "role": "doctor",
+    "passwordSalt": "0f51fad5356ab743455d5234846259e3",
+    "passwordHash": "4f4579ef2dcb8fd70c2d19cf836efd0981ad151aa0ef52a33a5ba370642bf9c63e93078470b4ef91e9b6340f13b331d01888dce546a9cb7615861c2c876d370e",
+    "createdAt": "2026-11-25T16:42:10.079Z"
+  },
+  {
+    "id": "DOCUSER-1795624950766-eb4d22",
+    "doctorId": "DOC-1795624149523-007c66",
+    "name": "Dr. Neha Singh",
+    "loginId": "neha",
+    "role": "doctor",
+    "passwordSalt": "ddfc07bceb907d15d1c6a1ed75cb7020",
+    "passwordHash": "7d012ca1cf503ba938125b21ea1538ff5e456b6df2ad944a79c2e508ccc633e739e55736bef34d6fdb80091a706f332cb76985465cc180f887b5dae69b4d6b39",
+    "createdAt": "2026-11-25T16:42:30.766Z"
+  },
+  {
+    "id": "DOCUSER-1795624962689-59ed06",
+    "doctorId": "DOC-1795624287424-0b9c2c",
+    "name": "Dr. Amanjeet Kumar Jha",
+    "loginId": "aman",
+    "role": "doctor",
+    "passwordSalt": "ca5d580fc3494ae8eaf287dc0b6d7782",
+    "passwordHash": "e3db2691c552f6cf5fc35bcaea1ac8f2cb71a720c5e2230cbe10e2dcd0ee8611954cf31441f2ef64687c7e0886e50b2fba4056658cc42a9523f236b18ba0b11f",
+    "createdAt": "2026-11-25T16:42:42.689Z"
+  },
+  {
+    "id": "DOCUSER-1795624975032-c3eee4",
+    "doctorId": "DOC-1795624469696-04dd4b",
+    "name": "Dr. Raman",
+    "loginId": "raman",
+    "role": "doctor",
+    "passwordSalt": "b4c6c58f2155df25d4ecb34ebacc6803",
+    "passwordHash": "d5b97792ab35e221adca292828318fcefb37d7fc4a97b2a684f84303b06bb39ee2d65c5d9bee13f97c139b35883c12dfd315bb72db2fd16cd64f1f64815e4c9d",
+    "createdAt": "2026-11-25T16:42:55.032Z"
+  },
+  {
+    "id": "DOCUSER-1795624988041-b89c3d",
+    "doctorId": "DOC-1795624531349-9d61b8",
+    "name": "Dr. Chaman",
+    "loginId": "chaman",
+    "role": "doctor",
+    "passwordSalt": "6e5b792e9a91cad3f9546e30de3c06a9",
+    "passwordHash": "ac9f3807b51618ce692389f273d11895d1955cf3c991cd43f39d8180882f7ee5b912247cead5174a559eb2a2cf3f79cff3c837f1c32a1e4f148300e0040bc26b",
+    "createdAt": "2026-11-25T16:43:08.041Z"
+  },
+  {
+    "id": "DOCUSER-1795625123734-16cdb8",
+    "doctorId": "DOC-1795624640687-5372de",
+    "name": "Dr. Jhon",
+    "loginId": "jhon",
+    "role": "doctor",
+    "passwordSalt": "7d9b843d9b8f5c2b8ecbdfd43c096f30",
+    "passwordHash": "437c42a8a5e33687d87bc96ad7662bb5fa7a4d69bcf57da02e63ae3eb1d629cb3a17108813c3dc785a4267901cd8be6a626e094c9b77c38ab870926c1f4553eb",
+    "createdAt": "2026-11-25T16:45:23.734Z"
+  },
+  {
+    "id": "DOCUSER-1795625136974-21f4a8",
+    "doctorId": "DOC-1795624694436-2a0f03",
+    "name": "Dr. Mithun Dha",
+    "loginId": "mithun",
+    "role": "doctor",
+    "passwordSalt": "fde96c84d1011833d748977700d582fe",
+    "passwordHash": "8b5f03574133a61eaf9b50c9b43f12fe03568c17495f0e005908423a51210ef487099ac5f61c5d949d29425da699e1884d7a9db309f000009ad59d232477e5f5",
+    "createdAt": "2026-11-25T16:45:36.974Z"
+  },
+  {
+    "id": "DOCUSER-1795625252813-654122",
+    "doctorId": "DOC-001",
+    "name": "Dr. Raj Sharma",
+    "loginId": "raj",
+    "role": "doctor",
+    "passwordSalt": "48edd2c00283ee76311fa15f22ea527c",
+    "passwordHash": "e0a62a50edd4be3f58dcf74f00a69c3a085d9513414649887369f8cab66e1d51322bc64dbf3baf0f5c5329f0133f2ae107f6f4c5ac12bab950c73426bac5bff2",
+    "createdAt": "2026-11-25T16:47:32.813Z"
+  },
+  {
+    "id": "PAT-1795625451279-6e50e5",
+    "name": "Aman",
+    "phone": "1234567891",
+    "email": "aman@gmail.com",
+    "dob": "2003-08-19",
+    "role": "patient",
+    "passwordSalt": "8fef86ecd7ad5dc5abe472353df93732",
+    "passwordHash": "4e37f10793bef1c154d5f5842564999013b8aff276e6bee6bd5e80324c111a6c3bac3af3fc64713e1d5613b33c0808a703f8bc4b1770d5ca28e586c2649ad422",
+    "recoverySalt": "63841d9b50e405d3cabf4baa03477d23",
+    "recoveryHash": "790bb823ef2bf677c30de762f8196da28847e9a8a8c0928ee6a8e266b070bcc2143f1bc5ef057127d06200b489f4aef113e2c539c6314010b132a7ecae952990",
+    "createdAt": "2026-11-25T16:50:51.279Z"
+  }
+]

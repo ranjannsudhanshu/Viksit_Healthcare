@@ -1,0 +1,233 @@
+[
+  {
+    "id": "DOC-001",
+    "name": "Dr. Raj Sharma",
+    "specialization": "Cardiologist",
+    "qualification": "MBBS, M",
+    "experience": 8,
+    "consultationFee": 500,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "startTime": "09:00",
+    "endTime": "13:00",
+    "hospitalName": "Viksit Healthcare Technologies Hospital",
+    "hospitalAddress": "Main Road, Punjab",
+    "available": true
+  },
+  {
+    "id": "DOC-1795309483555-f898c9",
+    "name": "Dr. Amit kumar",
+    "specialization": "Cardiologist",
+    "qualification": "MBBS,MD",
+    "experience": 10,
+    "consultationFee": 600,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "startTime": "09:00",
+    "endTime": "13:00",
+    "hospital": "Viksit Healthcare Technologies",
+    "address": "Bathinda, Punjab, India",
+    "available": true
+  },
+  {
+    "id": "DOC-1795339105868-698c81",
+    "name": "Dr.Saroj Kumar",
+    "specialization": "Neurologist",
+    "qualification": "MBBS,MD",
+    "experience": 5,
+    "consultationFee": 1000,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "startTime": "09:00",
+    "endTime": "13:00",
+    "hospital": "Viksit Healthcare Technologies",
+    "address": "Bathinda, Punjab, India",
+    "available": true
+  },
+  {
+    "id": "DOC-1795623838839-43dc00",
+    "name": "Dr. Priya Verma",
+    "specialization": "Gyencologist",
+    "qualification": "MBBS,MD,DM(Obstertrics & Gynaecology)",
+    "experience": 7,
+    "consultationFee": 700,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "startTime": "09:00",
+    "endTime": "17:00",
+    "hospital": "Viksit Healthcare Technologies",
+    "address": "Bathinda, Punjab, India",
+    "available": true
+  },
+  {
+    "id": "DOC-1795624021545-72d048",
+    "name": "Dr. Rahul Singh",
+    "specialization": "Orthopedic",
+    "qualification": "MBBS,MS (Orthopedics)",
+    "experience": 9,
+    "consultationFee": 800,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "startTime": "09:00",
+    "endTime": "17:00",
+    "hospital": "Viksit Healthcare Technologies",
+    "address": "Bathinda, Punjab, India",
+    "available": true
+  },
+  {
+    "id": "DOC-1795624149523-007c66",
+    "name": "Dr. Neha Singh",
+    "specialization": "Dermatologist",
+    "qualification": "MBBS",
+    "experience": 7,
+    "consultationFee": 950,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "startTime": "09:00",
+    "endTime": "17:00",
+    "hospital": "Viksit Healthcare Technologies",
+    "address": "Bathinda, Punjab, India",
+    "available": true
+  },
+  {
+    "id": "DOC-1795624287424-0b9c2c",
+    "name": "Dr. Amanjeet Kumar Jha",
+    "specialization": "Urologist",
+    "qualification": "MBBS",
+    "experience": 15,
+    "consultationFee": 800,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "startTime": "09:00",
+    "endTime": "17:00",
+    "hospital": "Viksit Healthcare Technologies",
+    "address": "Bathinda, Punjab, India",
+    "available": true
+  },
+  {
+    "id": "DOC-1795624469696-04dd4b",
+    "name": "Dr. Raman",
+    "specialization": "Diabetologist",
+    "qualification": "MBBs, MD",
+    "experience": 10,
+    "consultationFee": 800,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "startTime": "09:00",
+    "endTime": "17:00",
+    "hospital": "Viksit Healthcare Technologies",
+    "address": "Bathinda, Punjab, India",
+    "available": true
+  },
+  {
+    "id": "DOC-1795624531349-9d61b8",
+    "name": "Dr. Chaman",
+    "specialization": "Dermatologist",
+    "qualification": "MBBS",
+    "experience": 12,
+    "consultationFee": 800,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "startTime": "09:00",
+    "endTime": "17:00",
+    "hospital": "Viksit Healthcare Technologies",
+    "address": "Bathinda, Punjab, India",
+    "available": true
+  },
+  {
+    "id": "DOC-1795624640687-5372de",
+    "name": "Dr. Jhon",
+    "specialization": "Gyencologist",
+    "qualification": "MBBS, MD",
+    "experience": 12,
+    "consultationFee": 1500,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "startTime": "09:00",
+    "endTime": "17:00",
+    "hospital": "Viksit Healthcare Technologies",
+    "address": "Bathinda, Punjab, India",
+    "available": true
+  },
+  {
+    "id": "DOC-1795624694436-2a0f03",
+    "name": "Dr. Mithun Dha",
+    "specialization": "Urologist",
+    "qualification": "MBBS",
+    "experience": 10,
+    "consultationFee": 1500,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "startTime": "09:00",
+    "endTime": "17:00",
+    "hospital": "Viksit Healthcare Technologies",
+    "address": "Bathinda, Punjab, India",
+    "available": true
+  }
+]

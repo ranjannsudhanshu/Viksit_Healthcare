@@ -1,0 +1,34 @@
+[
+  {
+    "group": "A+",
+    "units": 15
+  },
+  {
+    "group": "A-",
+    "units": 12
+  },
+  {
+    "group": "B+",
+    "units": 11
+  },
+  {
+    "group": "B-",
+    "units": 7
+  },
+  {
+    "group": "AB+",
+    "units": 8
+  },
+  {
+    "group": "AB-",
+    "units": 4
+  },
+  {
+    "group": "O+",
+    "units": 23
+  },
+  {
+    "group": "O-",
+    "units": 5
+  }
+]

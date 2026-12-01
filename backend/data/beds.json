@@ -1,0 +1,452 @@
+[
+  {
+    "id": "GEN-001",
+    "bedNumber": "G-1",
+    "type": "General",
+    "status": "Occupied",
+    "patientName": "aman",
+    "patientId": "",
+    "admittedAt": "2026-11-25T17:09:19.335Z"
+  },
+  {
+    "id": "GEN-002",
+    "bedNumber": "G-2",
+    "type": "General",
+    "status": "Occupied",
+    "patientName": "syam",
+    "patientId": "",
+    "admittedAt": "2026-11-25T17:06:27.329Z"
+  },
+  {
+    "id": "GEN-003",
+    "bedNumber": "G-3",
+    "type": "General",
+    "status": "Occupied",
+    "patientName": "manas",
+    "patientId": "",
+    "admittedAt": "2026-11-25T17:06:42.469Z"
+  },
+  {
+    "id": "GEN-004",
+    "bedNumber": "G-4",
+    "type": "General",
+    "status": "Occupied",
+    "patientName": "anirudh",
+    "patientId": "",
+    "admittedAt": "2026-11-25T17:07:00.095Z"
+  },
+  {
+    "id": "GEN-005",
+    "bedNumber": "G-5",
+    "type": "General",
+    "status": "Occupied",
+    "patientName": "keshav",
+    "patientId": "",
+    "admittedAt": "2026-11-25T17:07:16.208Z"
+  },
+  {
+    "id": "GEN-006",
+    "bedNumber": "G-6",
+    "type": "General",
+    "status": "Occupied",
+    "patientName": "akshay",
+    "patientId": "",
+    "admittedAt": "2026-11-25T17:08:05.019Z"
+  },
+  {
+    "id": "GEN-007",
+    "bedNumber": "G-7",
+    "type": "General",
+    "status": "Occupied",
+    "patientName": "Mahendra singh",
+    "patientId": "",
+    "admittedAt": "2026-11-25T17:08:21.113Z"
+  },
+  {
+    "id": "GEN-008",
+    "bedNumber": "G-8",
+    "type": "General",
+    "status": "Occupied",
+    "patientName": "ravindra jadeja",
+    "patientId": "",
+    "admittedAt": "2026-11-25T17:08:53.578Z"
+  },
+  {
+    "id": "GEN-009",
+    "bedNumber": "G-9",
+    "type": "General",
+    "status": "Occupied",
+    "patientName": "aman",
+    "patientId": "544",
+    "admittedAt": "2026-11-26T07:24:32.481Z"
+  },
+  {
+    "id": "GEN-010",
+    "bedNumber": "G-10",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-011",
+    "bedNumber": "G-11",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-012",
+    "bedNumber": "G-12",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-013",
+    "bedNumber": "G-13",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-014",
+    "bedNumber": "G-14",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-015",
+    "bedNumber": "G-15",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-016",
+    "bedNumber": "G-16",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-017",
+    "bedNumber": "G-17",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-018",
+    "bedNumber": "G-18",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-019",
+    "bedNumber": "G-19",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-020",
+    "bedNumber": "G-20",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-021",
+    "bedNumber": "G-21",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-022",
+    "bedNumber": "G-22",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-023",
+    "bedNumber": "G-23",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-024",
+    "bedNumber": "G-24",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-025",
+    "bedNumber": "G-25",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-026",
+    "bedNumber": "G-26",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-027",
+    "bedNumber": "G-27",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-028",
+    "bedNumber": "G-28",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-029",
+    "bedNumber": "G-29",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-030",
+    "bedNumber": "G-30",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-031",
+    "bedNumber": "G-31",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-032",
+    "bedNumber": "G-32",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-033",
+    "bedNumber": "G-33",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-034",
+    "bedNumber": "G-34",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-035",
+    "bedNumber": "G-35",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-036",
+    "bedNumber": "G-36",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-037",
+    "bedNumber": "G-37",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-038",
+    "bedNumber": "G-38",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-039",
+    "bedNumber": "G-39",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "GEN-040",
+    "bedNumber": "G-40",
+    "type": "General",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "ICU-001",
+    "bedNumber": "ICU-1",
+    "type": "ICU",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "ICU-002",
+    "bedNumber": "ICU-2",
+    "type": "ICU",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "ICU-003",
+    "bedNumber": "ICU-3",
+    "type": "ICU",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "ICU-004",
+    "bedNumber": "ICU-4",
+    "type": "ICU",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "ICU-005",
+    "bedNumber": "ICU-5",
+    "type": "ICU",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "ICU-006",
+    "bedNumber": "ICU-6",
+    "type": "ICU",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "ICU-007",
+    "bedNumber": "ICU-7",
+    "type": "ICU",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "ICU-008",
+    "bedNumber": "ICU-8",
+    "type": "ICU",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "ICU-009",
+    "bedNumber": "ICU-9",
+    "type": "ICU",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  },
+  {
+    "id": "ICU-010",
+    "bedNumber": "ICU-10",
+    "type": "ICU",
+    "status": "Available",
+    "patientName": "",
+    "patientId": "",
+    "admittedAt": null
+  }
+]
