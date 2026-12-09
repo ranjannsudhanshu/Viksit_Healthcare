@@ -1,17 +1,13 @@
 # Security Policy
 
-## Supported versions
-
-Security fixes are currently considered for the latest code on the `main` branch.
+## Project status — experimental only
+Viksit Healthcare is a development/learning build. It is **not approved for production, clinical use, or real patient information**. The current README documents incomplete patient-record ownership isolation and other limitations. Use synthetic demonstration data only.
 
 ## Reporting a vulnerability
+Do not post patient information, credentials, sensitive logs, or exploitable details in public issues. Use GitHub's **Report a vulnerability** feature if it is enabled for this repository. Include safe reproduction steps and impact details without personal or health information.
 
-Please do not publish exploit details, credentials, personal data, or sensitive logs in a public issue.
-
-Report suspected vulnerabilities privately through GitHub's **Report a vulnerability** feature (if enabled for this repository), or contact the repository maintainer through the email listed on the GitHub profile.
-
-Include a concise description, affected files or versions, reproduction steps that do not expose real user data, and potential impact. Please allow reasonable time for investigation before public disclosure.
-
-## Safe use
-
-These projects are educational and should be reviewed and tested before use in production. Never commit passwords, API keys, tokens, private keys, patient records, or other sensitive data.
+## Responsible use
+- Do not expose the development server to the public internet.
+- Do not use the application to make clinical decisions or provide medical care.
+- Do not upload real patient records, diagnoses, prescriptions, or contact information.
+- Production use requires a security review, robust authorization and patient-data isolation, secure storage, audit logging, backups, and applicable legal/compliance review.
