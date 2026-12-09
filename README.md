@@ -1,3 +1,5 @@
+[![CI](https://github.com/ranjannsudhanshu/Viksit_Healthcare/actions/workflows/ci.yml/badge.svg)](https://github.com/ranjannsudhanshu/Viksit_Healthcare/actions/workflows/ci.yml)
+
 # Viksit Healthcare Technologies — Consolidated Development Build
 
 This is a development build based on the project source ZIP supplied in this conversation. It includes the refreshed public UI and additional API modules. It is **not approved for real patient care or production deployment**.
