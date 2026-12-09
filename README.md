@@ -58,6 +58,12 @@ This build has not passed a complete frontend production build or end-to-end int
 - No QR Emergency Card, AI diagnosis, AI prescription assistant or lab-test module is included, per the requested exclusions.
 - No hospital registration/accreditation or clinical claims are made.
 
+## Automated quality checks
+
+GitHub Actions checks the frontend production build and backend JavaScript syntax on pushes and pull requests. A passing CI check does not establish clinical safety, complete authorization, privacy compliance, or production readiness. Do not use real patient data.
+
+Dependabot is configured to check frontend and backend npm dependencies weekly.
+
 ## Admin account
 On first startup, configure `ADMIN_USERNAME` and `ADMIN_PASSWORD` in `backend/.env`. The account is created if it does not already exist. If an admin user already exists in `backend/data/users.json`, changing the `.env` value will not automatically reset that user's password.
 
