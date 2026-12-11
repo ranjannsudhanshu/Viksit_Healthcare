@@ -1,8 +1,3 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/VIKSIT-HEALTHCARE-0f172a?style=for-the-badge&logo=health&logoColor=22d3ee" alt="Viksit Healthcare" />
-</p>
-<p align="center"><strong>Healthcare Management · React · Express · Local Development Build</strong></p>
-
 [![CI](https://github.com/ranjannsudhanshu/Viksit_Healthcare/actions/workflows/ci.yml/badge.svg)](https://github.com/ranjannsudhanshu/Viksit_Healthcare/actions/workflows/ci.yml)
 
 # Viksit Healthcare Technologies — Consolidated Development Build
