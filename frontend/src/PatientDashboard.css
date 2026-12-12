@@ -985,3 +985,17 @@
  .bed-section,.booking-container,.history-section,.receipt-card { width:94%; border-radius:15px; }
  .patient-header { padding:12px 4%; }
 }
+
+
+/* VIKSIT HEALTHCARE PATIENT PORTAL REFRESH */
+.patient-dashboard{background:linear-gradient(180deg,#edf7f4 0,#f5f9f8 340px)!important;color:#173f4b!important;font-family:Inter,"DM Sans",Arial,sans-serif!important}
+.patient-header{background:#fff!important;border-bottom:1px solid #dcebe7!important;box-shadow:0 5px 24px #123b4a0b!important;padding:14px clamp(18px,6vw,90px)!important}
+.patient-logo{background:linear-gradient(135deg,#087f78,#075c67)!important;border-radius:14px!important}
+.patient-brand h2{color:#123f4c!important}
+.patient-hero{width:min(90%,1280px)!important;border-radius:24px!important;background:radial-gradient(circle at 85% 15%,#55b7a0 0,transparent 30%),linear-gradient(115deg,#10485a,#087f78)!important;box-shadow:0 20px 50px #0a625b28!important;padding:44px!important}
+.bed-section,.booking-container,.history-section,.receipt-card{border:1px solid #deebe7!important;border-radius:20px!important;box-shadow:0 12px 35px #174d4b0b!important}
+.bed-card,.doctor-card,.history-card{border:1px solid #dcebe7!important;border-radius:15px!important;background:#fbfefd!important}
+.bed-card h3,.section-tag,.bed-card h3{color:#087f78!important}
+.refresh-button,.booking-form button,.history-receipt-button{border-radius:10px!important}
+.booking-grid input,.booking-grid select,.booking-grid textarea{border-radius:10px!important;border-color:#d4e5e0!important}
+.patient-footer{color:#6c8583!important}
