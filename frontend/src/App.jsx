@@ -891,7 +891,7 @@ function App() {
         <span>Care, clarity and connection.</span>
 
         <span>
-          © {new Date().getFullYear()} Viksit Healthcare Technologies · Managed by Sudhanshu Ranjan
+          © {new Date().getFullYear()} Viksit Healthcare Technologies · Managed by SR CyberLab
         </span>
       </footer>
 
