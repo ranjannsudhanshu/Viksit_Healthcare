@@ -21,6 +21,7 @@ const services = [
 function App() {
   const [role, setRole] = useState("Patient");
   const [mode, setMode] = useState("login");
+  const [activeView, setActiveView] = useState("home");
 
   const [identifier, setIdentifier] = useState("");
   const [password, setPassword] = useState("");
@@ -102,9 +103,8 @@ function App() {
     setMode("login");
     setMessage("");
 
-    document
-      .getElementById("portal")
-      ?.scrollIntoView({ behavior: "smooth" });
+    setActiveView("portal");
+    window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   // ---------------- LOGIN AND REGISTRATION ----------------
@@ -311,7 +311,7 @@ function App() {
       {/* NAVBAR */}
 
       <header className="site-nav">
-        <a className="brand" href="#home">
+        <a className="brand" href="#home" onClick={(e) => { e.preventDefault(); setActiveView("home"); window.scrollTo({ top: 0, behavior: "smooth" }); }}>
           <span className="brand-mark">✚</span>
 
           <span>
@@ -320,18 +320,15 @@ function App() {
           </span>
         </a>
 
-        <nav>
-          <a href="#home">Home</a>
-          <a href="#about">About</a>
-          <a href="#services">Services</a>
-          <a href="#contact">Contact</a>
+        <nav className="nav-icon-menu" aria-label="Main navigation">
+          <button className={activeView === "home" ? "nav-icon-button active" : "nav-icon-button"} title="Home" aria-label="Home" onClick={() => { setActiveView("home"); window.scrollTo({ top: 0, behavior: "smooth" }); }}><span>⌂</span><small>Home</small></button>
+          <button className={activeView === "about" ? "nav-icon-button active" : "nav-icon-button"} title="About" aria-label="About" onClick={() => { setActiveView("about"); window.scrollTo({ top: 0, behavior: "smooth" }); }}><span>◈</span><small>About</small></button>
+          <button className={activeView === "services" ? "nav-icon-button active" : "nav-icon-button"} title="Services" aria-label="Services" onClick={() => { setActiveView("services"); window.scrollTo({ top: 0, behavior: "smooth" }); }}><span>✚</span><small>Services</small></button>
+          <button className={activeView === "contact" ? "nav-icon-button active" : "nav-icon-button"} title="Contact" aria-label="Contact" onClick={() => { setActiveView("contact"); window.scrollTo({ top: 0, behavior: "smooth" }); }}><span>⌕</span><small>Contact</small></button>
         </nav>
 
-        <button
-          className="nav-cta"
-          onClick={() => goLogin("Patient")}
-        >
-          Patient Portal <span>↗</span>
+        <button className="nav-cta" onClick={() => goLogin("Patient")}>
+          <span className="nav-login-icon">↗</span> Login
         </button>
       </header>
 
@@ -339,7 +336,8 @@ function App() {
 
         {/* HERO SECTION */}
 
-        <section className="hero-section" id="home">
+        {activeView === "home" && (
+          <section className="hero-section" id="home">
           <div className="hero-copy">
 
             <div className="eyebrow">
@@ -405,10 +403,12 @@ function App() {
             <span>BATHINDA · PUNJAB · INDIA</span>
           </div>
         </section>
+        )}
 
         {/* ABOUT SECTION */}
 
-        <section className="intro-strip" id="about">
+        {activeView === "about" && (
+          <section className="intro-strip" id="about">
           <div className="intro-label">ABOUT VIKSIT</div>
 
           <h2>
@@ -443,10 +443,12 @@ function App() {
             </div>
           </div>
         </section>
+        )}
 
         {/* SERVICES SECTION */}
 
-        <section className="services-section" id="services">
+        {activeView === "services" && (
+          <section className="services-section" id="services">
           <div className="section-heading">
             <div>
               <div className="eyebrow">
@@ -479,10 +481,12 @@ function App() {
             ))}
           </div>
         </section>
+        )}
 
         {/* LOGIN AND REGISTRATION PORTAL */}
 
-        <section className="portal-section" id="portal">
+        {activeView === "portal" && (
+          <section className="portal-section" id="portal">
 
           <div className="portal-aside">
             <div className="eyebrow">
@@ -841,10 +845,12 @@ function App() {
             )}
           </div>
         </section>
+        )}
 
         {/* CONTACT SECTION */}
 
-        <section className="contact-section" id="contact">
+        {activeView === "contact" && (
+          <section className="contact-section" id="contact">
           <div>
             <div className="eyebrow">
               <i /> GET IN TOUCH
@@ -874,13 +880,14 @@ function App() {
             </p>
           </div>
         </section>
+        )}
 
       </main>
 
       {/* FOOTER */}
 
       <footer className="site-footer">
-        <a className="brand footer-brand" href="#home">
+        <a className="brand footer-brand" href="#home" onClick={(e) => { e.preventDefault(); setActiveView("home"); window.scrollTo({ top: 0, behavior: "smooth" }); }}>
           <span className="brand-mark">✚</span>
 
           <span>
