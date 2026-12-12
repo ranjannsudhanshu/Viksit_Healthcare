@@ -1075,3 +1075,52 @@
 .patient-footer{margin-top:40px!important;padding:25px clamp(20px,5vw,76px)!important;background:#191f40!important;color:#d5d1e9!important}
 .patient-footer small{color:#aaa7c4!important}
 @media(max-width:650px){.patient-header{gap:12px!important}.patient-brand h2{font-size:15px!important}.patient-header-actions{gap:8px!important}.patient-user-chip{display:none!important}.patient-logout{padding:10px 12px!important}.patient-hero{width:92%!important;min-height:200px!important}.hero-icon{width:75px!important;height:75px!important;font-size:38px!important}.bed-section,.booking-container,.history-section,.receipt-card{width:92%!important;padding:18px!important}}
+
+
+/* PATIENT DASHBOARD — cohesive midnight / violet / coral theme */
+.patient-dashboard{
+  --portal-ink:#242744;--portal-muted:#777b96;--portal-violet:#7657e8;--portal-violet-dark:#5940bd;--portal-coral:#ff947f;
+  background:radial-gradient(ellipse at 90% 0%,rgba(167,146,255,.16),transparent 28%),#f5f4fa!important;
+  color:var(--portal-ink)!important;
+}
+.patient-header{
+  background:linear-gradient(112deg,#191f3e 0%,#30265f 68%,#493779 100%)!important;
+  border-bottom:1px solid rgba(255,255,255,.12)!important;
+  box-shadow:0 10px 28px rgba(30,25,68,.16)!important;
+}
+.patient-brand h2{color:#fff!important}
+.patient-brand small{color:#c9c4e3!important}
+.patient-logo{background:linear-gradient(145deg,#8d73f2,#6248c6)!important;color:#fff!important;box-shadow:0 8px 20px rgba(118,87,232,.3)!important}
+.patient-logout{background:rgba(255,255,255,.1)!important;border:1px solid rgba(255,255,255,.22)!important;color:#fff!important}
+.patient-logout:hover{background:#ff947f!important;border-color:#ff947f!important;color:#282442!important}
+.patient-hero{
+  background:radial-gradient(circle at 88% 12%,rgba(255,148,127,.34),transparent 27%),radial-gradient(circle at 8% 100%,rgba(144,119,245,.22),transparent 34%),linear-gradient(118deg,#191f3e,#30265f 64%,#59418e)!important;
+  border:1px solid rgba(255,255,255,.13)!important;box-shadow:0 22px 48px rgba(42,32,92,.2)!important;
+}
+.patient-tag{color:#cbbfff!important}
+.patient-hero h1{color:#fff!important}
+.patient-hero p{color:#e0dcef!important}
+.hero-icon{color:#ffad9c!important;background:rgba(255,255,255,.1)!important;border:1px solid rgba(255,255,255,.18)!important}
+.bed-section,.booking-container,.history-section,.receipt-card{
+  background:#fff!important;border:1px solid #e9e5f3!important;box-shadow:0 12px 32px rgba(43,35,89,.055)!important;
+}
+.patient-dashboard .section-heading h2,.booking-container h3{color:#282744!important}
+.patient-dashboard .section-heading p,.patient-footer{color:#85839c!important}
+.patient-dashboard .section-tag{color:#8064df!important}
+.bed-card,.doctor-card,.history-card,.selected-doctor-section{background:#fbfaff!important;border-color:#e9e5f3!important}
+.bed-card h3,.doctor-card .doctor-specialization,.doctor-card-bottom strong,.receipt-token strong{color:#7657e8!important}
+.doctor-card:hover:not(:disabled){border-color:#9b85ee!important;box-shadow:0 12px 26px rgba(118,87,232,.12)!important}
+.doctor-selected{border-color:#8a6af0!important;background:#f5f1ff!important}
+.doctor-avatar{background:#eee9ff!important;color:#7657e8!important}
+.slot-button{border-color:#d8cff8!important;color:#684bd1!important;background:#fff!important}
+.slot-button:hover:not(:disabled){background:#f5f1ff!important}
+.slot-button.slot-selected,.booking-submit,.receipt-actions button,.history-receipt-button{
+  background:linear-gradient(110deg,#7657e8,#9b70f4)!important;border-color:#7657e8!important;color:#fff!important;box-shadow:0 8px 18px rgba(118,87,232,.2)!important;
+}
+.booking-submit:hover:not(:disabled),.receipt-actions button:hover,.history-receipt-button:hover{background:linear-gradient(110deg,#6245cf,#805ee0)!important}
+.patient-dashboard input,.patient-dashboard select,.patient-dashboard textarea{background:#fcfbff!important;border-color:#e2deef!important;color:#282744!important}
+.patient-dashboard input:focus,.patient-dashboard select:focus,.patient-dashboard textarea:focus{border-color:#8d72e9!important;box-shadow:0 0 0 3px rgba(118,87,232,.13)!important}
+.patient-dashboard .form-section h3 span{background:#f0edff!important;color:#7657e8!important}
+.patient-dashboard .patient-footer{background:linear-gradient(110deg,#191f3e,#30265f)!important;color:#d5d1e9!important}
+.patient-dashboard .patient-footer small{color:#aaa7c4!important}
+@media(max-width:700px){.patient-header{background:linear-gradient(112deg,#191f3e,#493779)!important}.patient-hero{padding:26px 22px!important}}
