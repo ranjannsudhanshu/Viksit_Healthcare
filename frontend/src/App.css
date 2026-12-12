@@ -549,3 +549,29 @@ button{font-family:inherit}
 @media(max-width:850px){.sc-admin .sc-layout{grid-template-columns:1fr!important}.sc-admin .sc-sidebar{position:sticky!important;top:0!important;z-index:15!important;height:auto!important;display:flex!important;gap:6px!important;padding:10px!important;overflow-x:auto!important;border-right:0!important;border-bottom:1px solid #e1ebef!important}.sc-admin .sc-nav{width:auto!important;white-space:nowrap!important;margin:0!important;padding:11px 13px!important}.sc-admin .sc-nav:hover{transform:none!important}.sc-admin .sc-main{padding:20px!important}}
 @media(max-width:520px){.sc-admin .sc-topbar{position:relative!important}.sc-admin .sc-topbar .sc-actions{width:100%!important}.sc-admin .sc-card,.sc-admin .sc-panel{padding:16px!important;border-radius:13px!important}.sc-admin .sc-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.sc-admin .sc-number{font-size:26px!important}}
 
+
+
+
+/* ADMIN CONSOLE — midnight violet theme, top icon navigation */
+.sc-admin{--adm-ink:#202744!important;--adm-muted:#7b8098!important;--adm-teal:#7657e8!important;min-height:100vh!important;background:#f5f4fa!important;color:#202744!important}
+.sc-admin .sc-topbar{background:linear-gradient(115deg,#171e3c,#30275d 65%,#58418d)!important;box-shadow:0 12px 32px rgba(26,22,65,.2)!important}
+.sc-admin .sc-topbar small{color:#d4cafa!important}
+.sc-admin .sc-layout{display:flex!important;flex-direction:column!important;background:#f5f4fa!important}
+.sc-admin .sc-sidebar{position:sticky!important;top:0!important;z-index:18!important;display:flex!important;align-items:center!important;gap:8px!important;width:100%!important;height:auto!important;padding:12px clamp(14px,3vw,38px)!important;overflow-x:auto!important;background:#fff!important;border-right:0!important;border-bottom:1px solid #e9e6f2!important;box-shadow:0 8px 22px rgba(36,29,78,.045)!important}
+.sc-admin .sc-nav{display:flex!important;align-items:center!important;justify-content:center!important;flex:0 0 auto!important;width:auto!important;min-height:44px!important;margin:0!important;padding:10px 15px!important;border:1px solid transparent!important;border-radius:11px!important;color:#6e718a!important;font-size:13px!important;white-space:nowrap!important}
+.sc-admin .sc-nav:hover,.sc-admin .sc-nav.active{background:#f0edff!important;border-color:#e2dcff!important;color:#6749d4!important;box-shadow:none!important;transform:translateY(-1px)!important}
+.sc-admin .sc-main{width:100%!important;max-width:1700px!important;margin:0 auto!important;padding:clamp(18px,3vw,42px)!important}
+.sc-admin .sc-heading h2,.sc-admin .sc-panel h3{color:#252849!important}
+.sc-admin .sc-card,.sc-admin .sc-panel{border:1px solid #e9e6f1!important;border-radius:17px!important;box-shadow:0 8px 25px rgba(38,31,78,.045)!important}
+.sc-admin .sc-number{color:#7657e8!important}
+.sc-admin .sc-nav.active{border-color:#e2dcff!important;background:#f0edff!important;color:#6749d4!important}
+.sc-admin .sc-field input:focus,.sc-admin .sc-field select:focus,.sc-admin .sc-main input:focus,.sc-admin .sc-main select:focus{outline:3px solid rgba(118,87,232,.13)!important;border-color:#8a6af0!important}
+.sc-admin .sc-btn{background:linear-gradient(115deg,#7657e8,#9b70f4)!important;box-shadow:0 6px 15px rgba(118,87,232,.18)!important}
+.sc-admin .sc-btn.secondary{background:#f0edff!important;color:#6044c4!important;box-shadow:none!important}
+.sc-admin .sc-btn.danger{background:#fff0ef!important;color:#c64f54!important;box-shadow:none!important}
+.sc-admin .sc-table th{background:#f0edff!important;color:#55428c!important}
+.sc-admin .sc-table tr:hover td{background:#faf9ff!important}
+.sc-admin .sc-pill{background:#f0edff!important;color:#6749d4!important}
+.sc-admin .sc-bed{border-color:#e9e6f1!important}
+@media(max-width:650px){.sc-admin .sc-sidebar{gap:5px!important;padding:9px!important}.sc-admin .sc-nav{padding:10px 12px!important;font-size:12px!important}.sc-admin .sc-main{padding:15px!important}}
+
