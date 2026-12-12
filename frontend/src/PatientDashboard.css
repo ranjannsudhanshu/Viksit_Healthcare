@@ -1124,3 +1124,21 @@
 .patient-dashboard .patient-footer{background:linear-gradient(110deg,#191f3e,#30265f)!important;color:#d5d1e9!important}
 .patient-dashboard .patient-footer small{color:#aaa7c4!important}
 @media(max-width:700px){.patient-header{background:linear-gradient(112deg,#191f3e,#493779)!important}.patient-hero{padding:26px 22px!important}}
+
+
+/* FINAL BRAND OVERRIDE — remove remaining green from patient portal */
+.patient-dashboard{background:#f8f8fc!important;color:#17233f!important}
+.patient-header{background:linear-gradient(112deg,#191f3e 0%,#30265f 68%,#493779 100%)!important}
+.patient-logo{background:linear-gradient(135deg,#7657e8,#a18aff)!important;color:#fff!important}
+.patient-hero{background:radial-gradient(circle at 88% 12%,rgba(255,157,137,.3),transparent 27%),linear-gradient(118deg,#191f3e,#30265f 64%,#59418e)!important}
+.patient-logout{background:linear-gradient(115deg,#7657e8,#9b70f4)!important;border:1px solid rgba(255,255,255,.25)!important;color:#fff!important}
+.patient-logout:hover{background:#ff9d89!important;color:#282442!important}
+.patient-dashboard .section-tag,.bed-card h3,.doctor-card .doctor-specialization,.doctor-card-bottom strong,.receipt-token strong{color:#7657e8!important}
+.doctor-selected{border-color:#8d72e9!important;background:#f5f1ff!important}
+.doctor-card:hover:not(:disabled){border-color:#9b85ee!important;box-shadow:0 12px 26px rgba(118,87,232,.12)!important}
+.slot-button{border-color:#d8cff8!important;color:#684bd1!important;background:#fff!important}
+.slot-button.slot-selected,.booking-submit,.receipt-actions button,.history-receipt-button{background:linear-gradient(110deg,#7657e8,#9b70f4)!important;border-color:#7657e8!important;color:#fff!important}
+.booking-grid input:focus,.booking-grid select:focus,.booking-grid textarea:focus{border-color:#8d72e9!important;box-shadow:0 0 0 3px rgba(118,87,232,.13)!important}
+.patient-dashboard .form-section h3 span,.doctor-avatar{background:#f0edff!important;color:#7657e8!important}
+.patient-footer{background:linear-gradient(110deg,#191f3e,#30265f)!important;color:#d5d1e9!important}
+.patient-footer small{color:#aaa7c4!important}
