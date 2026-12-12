@@ -887,3 +887,19 @@
     padding: 0 10px;
   }
 }
+
+/* Modern doctor workspace refresh */
+.doctor-page{font-family:Inter,"DM Sans",Arial,sans-serif;background:linear-gradient(180deg,#f2faf6,#f6f9fb);color:#153b43}
+.doctor-navbar{position:sticky;top:0;z-index:15;box-shadow:0 5px 24px #123d3510;border-bottom:1px solid #e2eee8}
+.doctor-logo{background:linear-gradient(145deg,#dff7e9,#c9efdc);color:#07866d}
+.doctor-brand h2{color:#123f45}
+.doctor-main{max-width:1320px}
+.doctor-heading{background:linear-gradient(115deg,#fff,#eff9f3);border:1px solid #e1eee7;border-radius:18px;padding:25px;box-shadow:0 10px 28px #173e3509}
+.doctor-profile-avatar{background:#e4f6ec;border:1px solid #d1eddf}
+.doctor-label{color:#0c9276}
+.doctor-tabs{border-radius:12px}
+.doctor-page button{transition:transform .18s,box-shadow .18s,background .18s}
+.doctor-page button:hover{filter:brightness(.98)}
+.doctor-page input,.doctor-page select,.doctor-page textarea{border-radius:9px}
+.doctor-page input:focus,.doctor-page select:focus,.doctor-page textarea:focus{outline:0;border-color:#159b7d;box-shadow:0 0 0 3px #159b7d18}
+@media(max-width:650px){.doctor-main{width:94%;margin:18px auto}.doctor-heading{padding:18px}.doctor-brand h2{font-size:16px}.doctor-portal-title{display:none}}
