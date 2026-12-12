@@ -464,7 +464,7 @@ app.get("/api/health", (req, res) => {
 // -----------------------------------------------------
 
 // Patient registration
-app.post("/api/auth/register", (req, res) => {
+app.post("/api/auth/register", async (req, res) => {
   try {
     const { name, username, phone, email, password, dob, recoveryKey } = req.body;
 
@@ -538,7 +538,15 @@ app.post("/api/auth/register", (req, res) => {
     };
 
     users.push(newUser);
-    saveJson(files.users, users);
+
+    // Confirm the patient record is persisted before reporting success.
+    // This prevents a successful-looking registration from disappearing
+    // after a backend restart when the database write fails.
+    await saveJson(files.users, users);
+    if (persistenceError) {
+      users = users.filter((item) => item.id !== newUser.id);
+      throw new Error("Patient account could not be saved to the database. Please try again.");
+    }
 
     const token = createSession(newUser);
 
@@ -577,9 +585,13 @@ app.post("/api/auth/login", (req, res) => {
       });
     }
 
+    const normalizedIdentifier = loginIdentifier.toLowerCase();
     const user = users.find((item) =>
-      item.phone === loginIdentifier ||
-      String(item.username || "").toLowerCase() === loginIdentifier.toLowerCase()
+      item.role === "patient" &&
+      (
+        String(item.phone || "").trim() === loginIdentifier ||
+        String(item.username || "").trim().toLowerCase() === normalizedIdentifier
+      )
     );
 
     if (
