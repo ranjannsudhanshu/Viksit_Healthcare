@@ -289,11 +289,14 @@ function PatientDashboard({ onLogout }) {
         <div className="patient-brand">
           <span className="patient-logo">✚</span>
           <div>
-            <h2>Viksit Healthcare Technologies</h2>
-            <small>Patient Portal</small>
+            <h2>Viksit Healthcare</h2>
+            <small>Patient Care Portal</small>
           </div>
         </div>
-        <button className="patient-logout" onClick={logout}>Sign Out</button>
+        <div className="patient-header-actions">
+          <span className="patient-user-chip"><b>{user.name || "Patient"}</b><small>Patient account</small></span>
+          <button className="patient-logout" onClick={logout} type="button"><span aria-hidden="true">↪</span> Sign Out</button>
+        </div>
       </header>
 
       <section className="patient-hero no-print">
