@@ -1024,3 +1024,19 @@
 .booking-grid input:focus,.booking-grid select:focus,.booking-grid textarea:focus{border-color:#0b9489!important;box-shadow:0 0 0 3px rgba(8,127,120,.12)!important}
 @media(max-width:700px){.patient-header{padding:12px 4%!important}.patient-hero,.bed-section,.booking-container,.history-section,.receipt-card{width:94%!important;padding:22px!important}.patient-hero{margin:18px auto!important}.bed-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.doctor-grid,.booking-grid{grid-template-columns:1fr!important}}
 
+
+
+
+/* Patient portal — midnight violet and coral */
+.patient-dashboard{background:#f5f4fa!important;color:#202744!important}
+.patient-header{background:linear-gradient(115deg,#171e3c,#30275d 65%,#58418d)!important}
+.patient-logo{background:rgba(255,255,255,.14)!important;color:#d2c4ff!important}
+.patient-hero{background:radial-gradient(circle at 85% 10%,rgba(196,179,255,.27),transparent 32%),linear-gradient(120deg,#202044,#554080)!important}
+.bed-section,.booking-container,.history-section,.receipt-card{border-color:#e9e6f1!important;box-shadow:0 8px 25px rgba(38,31,78,.05)!important}
+.bed-card h3,.doctor-card .doctor-specialization,.doctor-card-bottom strong,.receipt-token strong{color:#7657e8!important}
+.doctor-selected{border-color:#8a6af0!important;background:#f7f4ff!important}
+.slot-button{border-color:#d2c5ff!important;color:#6749d4!important}
+.slot-button.slot-selected,.booking-submit,.receipt-actions button{background:linear-gradient(115deg,#7657e8,#9b70f4)!important;border-color:#7657e8!important}
+.booking-submit{box-shadow:0 8px 18px rgba(118,87,232,.2)!important}
+.booking-grid input:focus,.booking-grid select:focus,.booking-grid textarea:focus{border-color:#8a6af0!important;box-shadow:0 0 0 3px rgba(118,87,232,.13)!important}
+
