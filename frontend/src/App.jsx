@@ -570,7 +570,11 @@ function App() {
                 ? "Register to receive your unique Patient ID."
                 : mode === "recover"
                 ? "Recover your account using DOB and Secret Recovery Key."
-                : "Enter the credentials provided for your account."}
+                : role === "Doctor"
+                ? "Use the username and temporary password provided by your Hospital Admin."
+                : role === "Hospital Admin"
+                ? "Sign in with your hospital administrator credentials."
+                : "Enter your registered mobile number and password."}
             </p>
 
             <form
