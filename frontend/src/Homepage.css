@@ -185,3 +185,61 @@
 @media(max-width:850px){.vht-site .portal-section{grid-template-columns:1fr!important;gap:30px!important;padding:65px 24px!important}.vht-site .auth-card{max-width:650px!important}}
 @media(max-width:600px){.vht-site .portal-section{padding:55px 16px!important}.vht-site .auth-card{padding:22px!important;border-radius:16px!important}.vht-site .auth-card h3{font-size:24px!important}.vht-site .auth-tabs button{font-size:10px!important;padding:11px 3px!important}}
 
+
+
+
+/* VIKSIT 2.0 — midnight / violet / coral visual refresh */
+.vht-site{--home-ink:#17233f!important;--home-muted:#77819a!important;--home-teal:#7657e8!important;--home-mint:#f0edff!important;--home-line:#e8e7f1!important;background:#f8f8fc!important;color:#17233f!important}
+.vht-site .site-nav{min-height:82px!important;padding:10px clamp(16px,5vw,76px)!important;background:rgba(255,255,255,.94)!important;border-bottom:1px solid #e8e7f1!important;box-shadow:0 8px 30px rgba(37,34,76,.07)!important}
+.vht-site .brand,.vht-site .brand b{color:#17233f!important}
+.vht-site .brand-mark{background:linear-gradient(135deg,#7657e8,#a18aff)!important;color:#fff!important;box-shadow:0 8px 20px rgba(118,87,232,.2)!important}
+.vht-site .nav-icon-menu{display:flex!important;align-items:center!important;justify-content:center!important;gap:clamp(5px,1.5vw,18px)!important;margin-left:auto!important}
+.vht-site .nav-icon-button{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:3px!important;min-width:62px!important;padding:8px 10px!important;border:1px solid transparent!important;border-radius:12px!important;background:transparent!important;color:#68718b!important;cursor:pointer!important;transition:all .2s ease!important}
+.vht-site .nav-icon-button span{font-size:21px!important;line-height:1.1!important;color:#7657e8!important}
+.vht-site .nav-icon-button small{font-size:10px!important;font-weight:750!important;letter-spacing:.2px!important;color:inherit!important}
+.vht-site .nav-icon-button:hover,.vht-site .nav-icon-button.active{background:#f0edff!important;border-color:#e2dcff!important;color:#6242d2!important;transform:translateY(-1px)!important}
+.vht-site .nav-cta,.vht-site .button-primary{border-radius:12px!important;background:linear-gradient(115deg,#7657e8,#9b70f4)!important;color:#fff!important;box-shadow:0 10px 24px rgba(118,87,232,.25)!important}
+.vht-site .nav-cta:hover,.vht-site .button-primary:hover{background:linear-gradient(115deg,#6342d2,#8758eb)!important}
+.vht-site .hero-section{min-height:calc(100vh - 82px)!important;grid-template-columns:minmax(0,1.05fr) minmax(280px,.95fr)!important;padding:clamp(55px,8vh,95px) clamp(22px,8vw,120px)!important;background:radial-gradient(circle at 83% 20%,rgba(156,124,255,.26),transparent 30%),linear-gradient(125deg,#171e3c 0%,#272454 55%,#4a337e 100%)!important}
+.vht-site .hero-section:before{border-color:rgba(222,213,255,.17)!important;box-shadow:0 0 0 55px rgba(222,213,255,.035),0 0 0 110px rgba(222,213,255,.025)!important}
+.vht-site .hero-copy .eyebrow{color:#c5b7ff!important}
+.vht-site .hero-copy .eyebrow i{background:#ff9b87!important;box-shadow:0 0 0 5px rgba(255,155,135,.14)!important}
+.vht-site .hero-copy h1 em{color:#c5b7ff!important}
+.vht-site .hero-lead{color:#d9d9ed!important}
+.vht-site .hero-actions .button-primary{background:linear-gradient(115deg,#ff927f,#ffb09b)!important;color:#2a2344!important;box-shadow:0 10px 24px rgba(255,146,127,.2)!important}
+.vht-site .hero-actions .button-primary:hover{background:#ffc0ad!important}
+.vht-site .text-link{color:#e6e0ff!important}
+.vht-site .hero-trust{color:#c9c7e1!important}
+.vht-site .hero-art{border-color:rgba(255,255,255,.25)!important;background:linear-gradient(145deg,#f5f0ff,#ded6ff)!important;box-shadow:0 28px 65px rgba(4,7,27,.32)!important}
+.vht-site .art-circle{background:linear-gradient(145deg,#8e6bf2,#44317d)!important;box-shadow:0 25px 55px rgba(76,49,145,.3)!important}
+.vht-site .art-cross{color:#fff!important;background:#ff927f!important}
+.vht-site .art-card{border-color:#ebe5ff!important;box-shadow:0 14px 32px rgba(45,34,88,.16)!important}
+.vht-site .art-card b{color:#242344!important}
+.vht-site .intro-strip{background:#fff!important}
+.vht-site .intro-label,.vht-site .eyebrow{color:#7657e8!important}
+.vht-site .intro-strip h2,.vht-site .section-heading h2,.vht-site .contact-section h2{color:#202746!important}
+.vht-site .intro-strip h2 em,.vht-site .section-heading h2 em,.vht-site .contact-section h2 em{color:#7657e8!important}
+.vht-site .values b{color:#ff8e7d!important}
+.vht-site .services-section{background:#f4f2fb!important}
+.vht-site .service-tile{border:1px solid #e9e5f6!important;border-radius:18px!important;box-shadow:0 8px 26px rgba(39,32,82,.04)!important}
+.vht-site .service-tile:hover{border-color:#cfc3ff!important;box-shadow:0 17px 35px rgba(73,53,140,.11)!important}
+.vht-site .service-icon{background:#f0edff!important;color:#7657e8!important;border-radius:14px!important}
+.vht-site .service-tile h3{color:#242744!important}
+.vht-site .service-tile button,.vht-site .mode-switch{color:#7657e8!important}
+.vht-site .portal-section{background:radial-gradient(ellipse at 15% 20%,rgba(125,93,235,.25),transparent 35%),linear-gradient(125deg,#171e3c,#29234f 62%,#443174)!important}
+.vht-site .portal-aside h2 em{color:#c5b7ff!important}
+.vht-site .portal-aside>p,.vht-site .portal-note{color:#d5d2eb!important}
+.vht-site .auth-card{border:1px solid #ebe6fa!important;border-radius:22px!important;box-shadow:0 28px 80px rgba(5,7,25,.32)!important}
+.vht-site .auth-tabs{background:#f2effb!important}
+.vht-site .auth-tabs button.active{color:#6848d6!important}
+.vht-site .auth-card h3{color:#242744!important}
+.vht-site .auth-card input:focus{border-color:#8a6af0!important;box-shadow:0 0 0 4px rgba(138,106,240,.13)!important}
+.vht-site .auth-submit{background:linear-gradient(115deg,#7657e8,#9b70f4)!important;color:#fff!important}
+.vht-site .contact-section{background:#fff!important}
+.vht-site .contact-details p{border-color:#ebe8f4!important;color:#313653!important}
+.vht-site .contact-details a{color:#7657e8!important}
+.vht-site .site-footer{background:#171e3c!important;color:#d1cee5!important;border:0!important}
+.vht-site .footer-brand,.vht-site .footer-brand b{color:#fff!important}
+.vht-site .footer-brand .brand-mark{background:#7657e8!important}
+@media(max-width:720px){.vht-site .site-nav{gap:8px!important;flex-wrap:wrap!important}.vht-site .nav-icon-menu{order:3!important;width:100%!important;justify-content:space-around!important;margin:5px 0 0!important}.vht-site .nav-icon-button{min-width:52px!important;padding:7px 8px!important}.vht-site .nav-cta{padding:11px 13px!important}.vht-site .hero-section{grid-template-columns:1fr!important;min-height:auto!important;padding:58px 22px 76px!important}.vht-site .hero-art{height:300px!important;min-height:300px!important;margin-top:15px!important}.vht-site .hero-bottom{left:22px!important;right:22px!important}.vht-site .portal-section{grid-template-columns:1fr!important;gap:28px!important}.vht-site .auth-card{max-width:none!important}}
+
