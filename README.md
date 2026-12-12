@@ -1,166 +1,207 @@
+# Viksit Healthcare
+
 [![CI](https://github.com/ranjannsudhanshu/Viksit_Healthcare/actions/workflows/ci.yml/badge.svg)](https://github.com/ranjannsudhanshu/Viksit_Healthcare/actions/workflows/ci.yml)
 
-# Viksit Healthcare Technologies — PostgreSQL Development Build
+Viksit Healthcare is a learning and development project that demonstrates a healthcare portal with patient, doctor, and administrator workflows. It combines a React frontend with an Express API and PostgreSQL persistence.
 
-This is a development build with Neon-compatible PostgreSQL persistence. It is **not approved for real patient care or production deployment**.
+> **Development build only:** This project has not been validated for production or clinical use. Use synthetic/demo information only. Do not enter real patient information or rely on it for medical decisions.
 
-## Windows setup
-1. Install Node.js LTS.
-2. Open this folder in VS Code.
-3. In the backend terminal:
-   ```powershell
-   cd backend
-   copy .env.example .env
-   ```
-   Set `DATABASE_URL`, `ADMIN_LOGIN_ID`, and a new strong `ADMIN_PASSWORD` in `backend/.env`. Create a free PostgreSQL project at https://neon.tech/ and copy its pooled connection string. Keep it private.
-   ```powershell
-   npm.cmd install
-   node server.js
-   ```
-4. In a second terminal:
-   ```powershell
-   cd frontend
-   npm.cmd install
-   npm.cmd run dev
-   ```
-5. Open the Vite URL shown in the terminal (normally http://localhost:5173).
-6. Backend health check: http://localhost:5000/api/health
+## Contents
 
-Keep both terminals running.
+- [Features](#features)
+- [Technology stack](#technology-stack)
+- [Architecture](#architecture)
+- [Requirements](#requirements)
+- [Local setup](#local-setup)
+- [Environment configuration](#environment-configuration)
+- [Quality checks](#quality-checks)
+- [Known limitations](#known-limitations)
+- [Security](#security)
+- [Project structure](#project-structure)
 
-## Current included functionality
-- Refreshed responsive public landing page with Home, About, Services, portal login and Contact.
-- Patient self-registration API, unique Patient ID and password hashing using Node.js `scrypt`.
-- Login for Patient, Doctor and Hospital Admin; session token stored in sessionStorage.
-- Initial admin account is bootstrapped from `backend/.env`.
-- Admin-only doctor account creation API and an admin UI form; doctor login ID is the configured username.
-- Authenticated API gate and a basic role access matrix for operational APIs.
-- Existing appointment booking, doctor dashboard/prescription, bed management and blood-bank modules from the source project.
-- Module data is stored in PostgreSQL JSONB records. Legacy JSON files are imported once when a database key is first created.
-- Pharmacy inventory and recorded sales; pharmacy sales create paid revenue records.
-- Ambulance request form and admin manual assignment/status updates; no GPS tracking.
-- Finance ledger for explicitly recorded payments and expenses; unpaid transactions are excluded from revenue.
-- Admin overview cards for patient/doctor/appointment/bed counts, ambulance requests, pharmacy stock and finance totals.
-- Change-password API requiring the current password.
-- Password recovery using date of birth plus a one-time Secret Recovery Key; no email OTP.
+## Features
 
-## Important limitations / not yet complete
-This build has not passed a complete frontend production build or end-to-end integration test in this environment. Backend JavaScript syntax check passed, but that alone does not prove the whole system works.
-- The current API stores module documents in PostgreSQL JSONB to preserve existing response shapes. It is not yet a fully normalized clinical database; ownership controls and transaction workflows still require further testing.
-- Role restrictions are basic. Patient records are not yet fully isolated by ownership across all endpoints; doctors are not yet restricted to only their assigned patients. Do not enter real patient data.
-- The existing Admin/Doctor/Patient dashboards were inherited and not fully redesigned or comprehensively tested against every new API.
-- Appointment payments are not automatically collected or reconciled. Admin must record verified receipts manually; no payment gateway is connected.
-- No automated appointment QR/PDF receipt is implemented in this build.
-- Password recovery uses DOB + Secret Recovery Key. Patient registration displays a generated key once; doctor account creation displays a generated key once for the admin to hand over securely. Configure `ADMIN_DOB` and `ADMIN_RECOVERY_KEY` in `.env` for admin recovery. Keep recovery keys private and store them securely. DOB is personal information and is not sufficient by itself; both factors are required.
-- Pharmacy stock and sales are basic local records, not a regulated dispensing workflow.
-- Ambulance requests and assignment are manual; there is no GPS, dispatch integration or emergency response guarantee.
-- Expense/revenue totals are ledger summaries, not audited accounts, tax reports or verified profit statements.
-- No QR Emergency Card, AI diagnosis, AI prescription assistant or lab-test module is included, per the requested exclusions.
-- No hospital registration/accreditation or clinical claims are made.
+### Public website
+- Responsive landing page with Home, About, Services, portal login, and Contact sections.
+- Separate login flows for patients, doctors, and hospital administrators.
 
-## Automated quality checks
+### Patient workflows
+- Patient self-registration and generated Patient ID.
+- Login, password recovery, and change-password flows.
+- Appointment booking and appointment history.
+- Appointment receipt with booking reference, token, appointment details, and print/save-as-PDF support.
+- Ambulance request submission.
 
-GitHub Actions checks the frontend production build and backend JavaScript syntax on pushes and pull requests. A passing CI check does not establish clinical safety, complete authorization, privacy compliance, or production readiness. Do not use real patient data.
+### Doctor workflows
+- Doctor login and appointment review.
+- Appointment status updates, diagnosis, and prescription workflows.
 
-Dependabot is configured to check frontend and backend npm dependencies weekly.
+### Administrator and operations workflows
+- Admin-managed doctor account creation.
+- Dashboard overview for patients, doctors, appointments, beds, ambulance requests, pharmacy, and finance.
+- Bed management and blood-bank stock records.
+- Pharmacy inventory and sales records.
+- Manual ambulance assignment and status updates.
+- Finance ledger for recorded payments and expenses.
 
-## Admin account
-Configure `ADMIN_LOGIN_ID` and `ADMIN_PASSWORD` in `backend/.env`. The account is created if it does not already exist. If an admin user already exists in `backend/data/users.json`, changing the `.env` value will not automatically reset that user's password.
+Feature availability and access controls are subject to the limitations listed below.
 
-## Hospital contact details shown in the website
-Bathinda, Punjab, India  · ranjansudhashu734@gmail.com
+## Technology stack
 
+| Area | Technologies |
+|---|---|
+| Frontend | React 19, React DOM 19, Vite 8, JavaScript, CSS |
+| Backend | Node.js, Express 5, CommonJS |
+| Database | PostgreSQL, `pg` driver, JSONB application-state records |
+| Authentication | Bearer-token API flow, Node.js crypto password hashing |
+| Development | npm, ESLint, GitHub Actions |
 
-## Appointment PDF and QR receipt
-
-- After a successful patient appointment booking, the receipt is shown with booking ID, token number, patient/doctor details, date, time, status and consultation fee.
-- The QR code encodes only the appointment reference (not patient medical details). The QR image is generated by QRServer, so an internet connection is required for the QR image to load.
-- Select **Download / Print PDF** on the receipt. In the browser print dialog choose **Save as PDF** to save a PDF copy.
-- Open **Appointment History → View / Print Receipt** to reopen a previous booking receipt and print it again.
-- A receipt confirms the appointment booking; it does not confirm that a consultation fee has been paid.
-
-## Technology Stack
-
-### Frontend
-
-- **React 19** for component-based pages and state management
-- **React DOM 19** for browser rendering
-- **Vite 8** for development, hot module replacement, lint integration, and production builds
-- **JavaScript ES modules** for application code
-- **CSS** for the public website and three role-specific dashboard areas
-- **Browser Fetch API** for REST communication
-- **sessionStorage** for the current bearer token and basic authenticated-user data
-- **Browser print dialog** for appointment receipts and saving a receipt as PDF
-- **Google Fonts** for DM Sans and Manrope typography
-
-### Backend
-
-- **Node.js** runtime
-- **Express 5** REST server
-- **CommonJS** module format
-- **Node.js `crypto`** for password and recovery-key hashing, random IDs, and bearer tokens
-- **Node.js `fs` and `path`** for JSON persistence and server file paths
-- **Manual CORS headers** for local frontend/backend communication
-
-### Development and tooling
-
-- npm for dependencies and scripts
-- ESLint 10 with React Hooks and React Refresh rules
-- Vite React plugin
-- VS Code or another Node.js-compatible editor
-
-## System Architecture
+## Architecture
 
 ```text
-Browser / React application
-  |-- Public website
-  |-- Patient dashboard
-  |-- Doctor dashboard
-  `-- Administrator and operations dashboards
-             |
-             | HTTP, JSON, and Bearer token
-             v
-Express REST API
-  |-- Authentication and role middleware
-  |-- Doctors and appointment scheduling
-  |-- Beds and blood-bank stock
-  |-- Ambulance requests
-  |-- Pharmacy inventory and sales
-  `-- Finance and dashboard summaries
-             |
-             v
-Neon PostgreSQL (`app_state` JSONB table)
+Browser
+  └── React + Vite frontend
+        │ HTTP / JSON / Bearer token
+        ▼
+     Express REST API
+        ├── Authentication and role middleware
+        ├── Patient and doctor workflows
+        ├── Appointments and receipts
+        ├── Beds and blood-bank records
+        ├── Ambulance requests
+        ├── Pharmacy inventory and sales
+        └── Finance and dashboard summaries
+                │
+                ▼
+          PostgreSQL
+          (JSONB app-state records)
 ```
 
-Default URLs are `http://localhost:5173` for Vite and `http://localhost:5000` for Express. The frontend API base is `http://localhost:5000/api`.
+The backend uses PostgreSQL for application-state persistence. On initial setup, supported legacy JSON data can be imported when the corresponding database key is not already present. Back up existing local data before changing database configuration.
 
-## Implemented Project Scope
+## Requirements
 
-The project provides a public healthcare website and role-based demonstration workflows:
+- Node.js LTS (with npm)
+- PostgreSQL database; a Neon PostgreSQL project can be used
+- Git and a terminal
+- VS Code or another code editor
 
-- Patient registration, login, recovery, appointments, and appointment history
-- Doctor login, assigned appointment review, status changes, diagnosis, and prescriptions
-- Administrator doctor, bed, appointment, blood-stock, pharmacy, ambulance, and finance management
-- 40 initialized general beds and 10 initialized ICU beds
-- Eight standard blood groups
-- Appointment receipts generated and printed through the browser
-- Local pharmacy inventory and sales records
-- Basic paid/unpaid finance information
-# Viksit_Healthcare
-# Viksit_Healthcare
+## Local setup
 
+### 1. Clone the repository
 
-## Free PostgreSQL setup (Neon)
+```bash
+git clone https://github.com/ranjannsudhanshu/Viksit_Healthcare.git
+cd Viksit_Healthcare
+```
 
-1. Create a free project at https://neon.tech/.
-2. Copy the pooled PostgreSQL connection string.
-3. Put it in `backend/.env` as `DATABASE_URL`. Never commit or send this secret.
-4. Set `ADMIN_LOGIN_ID` and a unique `ADMIN_PASSWORD`.
-5. Run `cd backend`, `npm install`, then `npm start`.
-6. Check `http://localhost:5000/api/health`; database status should be `connected`.
+### 2. Configure the backend
 
-On first startup, local JSON files are imported only for database keys that do not yet exist. PostgreSQL then becomes the source of truth. Back up your old `backend/data` folder before updating your local checkout.
+Windows Command Prompt:
 
-## Security notice
+```cmd
+cd backend
+copy .env.example .env
+npm install
+```
 
-An earlier commit contains `backend/data/users.json` with account-related personal data and password/recovery hashes. Removing the file from the latest commit does not erase older Git history. Treat those credentials as exposed: change passwords and recovery keys and never reuse old secrets. Git history rewriting is not included in this update because it changes existing commit history. Do not use this development project for real patient records.
+Edit `backend/.env` and provide the required database and administrator configuration. See [Environment configuration](#environment-configuration).
+
+Start the API:
+
+```cmd
+npm start
+```
+
+The backend normally listens at `http://localhost:5000`.
+
+### 3. Configure and start the frontend
+
+Open a second terminal from the repository root:
+
+```cmd
+cd frontend
+npm install
+npm run dev
+```
+
+Open the Vite development URL printed in the terminal (normally `http://localhost:5173`).
+
+Keep both frontend and backend terminals running while testing locally.
+
+### 4. Verify the backend
+
+Open:
+
+```text
+http://localhost:5000/api/health
+```
+
+Confirm that the API responds and that the database connection is healthy before testing database-backed workflows.
+
+## Environment configuration
+
+The backend reads private configuration from `backend/.env`. Start with the tracked `backend/.env.example` and configure the variables documented there, including:
+
+- `DATABASE_URL` — PostgreSQL connection string.
+- `ADMIN_LOGIN_ID` — initial administrator login ID.
+- `ADMIN_PASSWORD` — unique, strong administrator password.
+- `ADMIN_DOB` and `ADMIN_RECOVERY_KEY` — administrator recovery configuration, if using the recovery flow.
+
+Use a PostgreSQL provider such as [Neon](https://neon.tech/) if you do not already have a database. Use the provider's recommended connection string.
+
+**Never commit `.env` files, database URLs, passwords, tokens, recovery keys, or real user data.** Keep secrets out of screenshots, issues, and chat messages. If a secret is exposed, rotate it immediately.
+
+## Quality checks
+
+GitHub Actions is configured to run the frontend production build and backend JavaScript syntax checks on pushes and pull requests. Dependabot is configured for scheduled npm dependency updates.
+
+A passing CI workflow is a basic code-quality signal only. It does not prove that all workflows, authorization rules, data handling, or clinical safety requirements are correct.
+
+## Known limitations
+
+- This is an experimental development build and has not completed comprehensive end-to-end, security, privacy, or clinical validation.
+- Application data is stored in PostgreSQL JSONB records; this is not yet a fully normalized clinical database.
+- Patient ownership isolation and doctor-to-patient authorization require further review and testing across all endpoints.
+- Existing dashboards and inherited workflows may not be fully tested against every backend change.
+- Appointment payments are not automatically collected or reconciled. Verified receipts must be recorded manually; no payment gateway is connected.
+- Ambulance requests and assignment are manual. There is no GPS tracking, dispatch integration, or emergency-response guarantee.
+- Pharmacy inventory and sales are demonstration-level records, not a regulated dispensing workflow.
+- Finance totals are ledger summaries, not audited accounts, tax reports, or verified profit statements.
+- Appointment QR codes encode the appointment reference only. The QR image is loaded from an external QR service and requires internet access.
+- A receipt confirms an appointment booking; it does not prove that a consultation fee has been paid.
+- No AI diagnosis, AI prescription assistant, lab-test module, or QR emergency card is included.
+
+Do not use this software to provide medical care, make clinical decisions, or store real patient records.
+
+## Security
+
+Read [SECURITY.md](SECURITY.md) for the security policy and vulnerability-reporting guidance.
+
+The repository history may contain older sensitive account-related data even if a file is absent from the latest revision. Treat any previously committed credentials or recovery material as exposed: rotate them, do not reuse them, and review repository history before any public or production use.
+
+## Project structure
+
+```text
+Viksit_Healthcare/
+├── .github/
+│   ├── workflows/ci.yml
+│   └── dependabot.yml
+├── backend/
+│   ├── db/
+│   ├── data/
+│   ├── .env.example
+│   ├── package.json
+│   └── server.js
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   ├── package.json
+│   └── vite.config.js
+├── README.md
+└── SECURITY.md
+```
+
+## Project status
+
+This repository is intended for learning, demonstration, and continued development. Production readiness would require, at minimum, a formal security review, complete authorization and patient-data isolation, secure operational monitoring, tested backups and recovery, privacy/legal review, and clinical safety validation.
