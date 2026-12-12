@@ -466,10 +466,11 @@ app.get("/api/health", (req, res) => {
 // Patient registration
 app.post("/api/auth/register", (req, res) => {
   try {
-    const { name, phone, email, password, dob, recoveryKey } = req.body;
+    const { name, username, phone, email, password, dob, recoveryKey } = req.body;
 
     if (
       !isNonEmptyString(name) ||
+      !isNonEmptyString(username) ||
       !isNonEmptyString(phone) ||
       !isNonEmptyString(password) ||
       !isNonEmptyString(dob) ||
@@ -477,7 +478,16 @@ app.post("/api/auth/register", (req, res) => {
     ) {
       return res.status(400).json({
         success: false,
-        message: "Name, phone, password, DOB and recovery key are required.",
+        message: "Name, username, phone, password, DOB and recovery key are required.",
+      });
+    }
+
+    const normalizedUsername = username.trim().toLowerCase();
+
+    if (!/^[a-z0-9._-]{4,20}$/.test(normalizedUsername)) {
+      return res.status(400).json({
+        success: false,
+        message: "Username must be 4–20 characters and use only letters, numbers, dot, underscore or hyphen.",
       });
     }
 
@@ -495,6 +505,13 @@ app.post("/api/auth/register", (req, res) => {
       });
     }
 
+    if (users.some((user) => String(user.username || "").toLowerCase() === normalizedUsername)) {
+      return res.status(409).json({
+        success: false,
+        message: "This username is already taken. Please choose another username.",
+      });
+    }
+
     if (users.some((user) => user.phone === phone.trim())) {
       return res.status(409).json({
         success: false,
@@ -508,6 +525,7 @@ app.post("/api/auth/register", (req, res) => {
     const newUser = {
       id: makeId("PAT"),
       name: name.trim(),
+      username: normalizedUsername,
       phone: phone.trim(),
       email: email ? String(email).trim() : "",
       dob: dob.trim(),
@@ -531,6 +549,7 @@ app.post("/api/auth/register", (req, res) => {
       user: {
         id: newUser.id,
         name: newUser.name,
+        username: newUser.username,
         phone: newUser.phone,
         email: newUser.email,
         role: newUser.role,
@@ -548,16 +567,20 @@ app.post("/api/auth/register", (req, res) => {
 // Patient login
 app.post("/api/auth/login", (req, res) => {
   try {
-    const { phone, password } = req.body;
+    const { phone, username, identifier, password } = req.body;
+    const loginIdentifier = String(username || identifier || phone || "").trim();
 
-    if (!isNonEmptyString(phone) || !isNonEmptyString(password)) {
+    if (!isNonEmptyString(loginIdentifier) || !isNonEmptyString(password)) {
       return res.status(400).json({
         success: false,
-        message: "Phone and password are required.",
+        message: "Username or mobile number and password are required.",
       });
     }
 
-    const user = users.find((item) => item.phone === phone.trim());
+    const user = users.find((item) =>
+      item.phone === loginIdentifier ||
+      String(item.username || "").toLowerCase() === loginIdentifier.toLowerCase()
+    );
 
     if (
       !user ||
@@ -578,6 +601,7 @@ app.post("/api/auth/login", (req, res) => {
       user: {
         id: user.id,
         name: user.name,
+        username: user.username || "",
         phone: user.phone,
         email: user.email,
         role: user.role,
