@@ -16,7 +16,7 @@ function getSession() {
   }
 }
 
-function PatientDashboard({ onLogout }) {
+function PatientDashboard({ onLogout, children }) {
   const session = getSession();
   const user = session?.user || {};
 
@@ -631,6 +631,8 @@ function PatientDashboard({ onLogout }) {
           </div>
         )}
       </section>
+
+      {children}
 
       <footer className="patient-footer no-print">
         <p>© {new Date().getFullYear()} Viksit Healthcare Technologies</p>
