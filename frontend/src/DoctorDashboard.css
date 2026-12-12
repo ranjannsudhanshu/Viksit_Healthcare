@@ -903,3 +903,50 @@
 .doctor-page input,.doctor-page select,.doctor-page textarea{border-radius:9px}
 .doctor-page input:focus,.doctor-page select:focus,.doctor-page textarea:focus{outline:0;border-color:#159b7d;box-shadow:0 0 0 3px #159b7d18}
 @media(max-width:650px){.doctor-main{width:94%;margin:18px auto}.doctor-heading{padding:18px}.doctor-brand h2{font-size:16px}.doctor-portal-title{display:none}}
+
+
+
+/* Viksit Healthcare premium doctor workspace */
+.doctor-page { --doc-ink:#15384a; --doc-teal:#087f75; --doc-muted:#6b8190; background:radial-gradient(circle at 90% 5%,#e3f3f1,transparent 28%),#f2f6f9; color:var(--doc-ink); font-family:'DM Sans',Arial,sans-serif; }
+.doctor-navbar { position:sticky; top:0; z-index:20; padding:13px clamp(18px,5vw,70px); background:rgba(255,255,255,.94); backdrop-filter:blur(14px); border-bottom:1px solid #e2ebf0; box-shadow:0 5px 22px rgba(18,55,75,.04); }
+.doctor-logo { background:linear-gradient(145deg,#0c9a89,#075d64); color:white; box-shadow:0 8px 18px rgba(8,127,117,.2); border-radius:14px; }
+.doctor-brand h2 { color:#173b4b; font-family:Manrope,sans-serif; font-size:21px; letter-spacing:-.5px; }
+.doctor-portal-title { color:#087b72; background:#e8f6f2; padding:9px 14px; border-radius:30px; font-size:12px; }
+.signout-button,.doctor-home-button { border-radius:10px; padding:11px 16px; font-weight:700; }
+.signout-button { background:#fff1ef; border-color:#f4d9d5; color:#b3443c; }
+.doctor-home-button { background:#f3f8fa; color:#476575; }
+.doctor-main { max-width:1400px; width:min(94%,1400px); margin:34px auto; }
+.doctor-heading { padding:25px 28px; background:linear-gradient(115deg,#0b756d,#10495b); color:white; border-radius:21px; box-shadow:0 18px 40px rgba(8,100,96,.17); }
+.doctor-heading h1 { color:white; font-family:Manrope,sans-serif; letter-spacing:-1px; }
+.doctor-label { color:#a8e9d7; letter-spacing:1.8px; }
+.doctor-specialty { color:#d1f5ea; }
+.doctor-qualification { color:#b8d9d8; }
+.doctor-profile-avatar { background:rgba(255,255,255,.14); color:white; border:1px solid rgba(255,255,255,.2); border-radius:20px; }
+.availability-button { border-radius:30px; padding:12px 18px; border:1px solid rgba(255,255,255,.2); }
+.doctor-tabs { border:1px solid #e1ebf0; border-radius:14px; padding:7px; box-shadow:0 7px 22px rgba(18,55,75,.035); }
+.doctor-tabs button { border-radius:10px; padding:12px 18px; }
+.doctor-tabs button.active-tab { background:linear-gradient(120deg,#0b8b7b,#08665f); box-shadow:0 6px 15px rgba(8,127,117,.18); }
+.stats-grid { gap:16px; }
+.stat-card,.doctor-panel { border:1px solid #e2ebf0; border-radius:17px; box-shadow:0 9px 28px rgba(20,55,75,.045); }
+.stat-card { position:relative; overflow:hidden; padding:23px; }
+.stat-card:after { content:""; position:absolute; right:-24px; top:-28px; width:90px; height:90px; border-radius:50%; background:#e8f6f2; }
+.stat-card strong { color:#087d73; font-family:Manrope,sans-serif; position:relative; z-index:1; }
+.doctor-panel { padding:25px; }
+.panel-heading h2 { color:#173b4b; font-family:Manrope,sans-serif; letter-spacing:-.5px; }
+.appointment-card,.mini-appointment,.directory-card { border:1px solid #e2ebf0; border-radius:14px; background:#fbfdfe; }
+.token-number,.doctor-profile-avatar,.directory-avatar { background:#e4f5f1; color:#087b72; }
+.patient-health-section { background:#f0f8f7; border-color:#d9ece7; }
+.patient-health-section h4 { color:#087b72; }
+.patient-record input,.patient-record textarea,.appointment-tools input,.appointment-tools select { border-color:#d8e5eb; border-radius:10px; }
+.prescription-button { background:linear-gradient(135deg,#0b8b7b,#08665f); border-radius:10px; }
+.complete-button,.progress-button,.cancel-appointment-button { border-radius:10px; }
+@media(max-width:600px) {
+ .doctor-main { width:94%; margin:18px auto; }
+ .doctor-heading { padding:20px; border-radius:16px; }
+ .doctor-profile-avatar { width:54px; height:54px; font-size:28px; }
+ .doctor-heading h1 { font-size:23px; }
+ .doctor-tabs { margin-bottom:18px; }
+ .doctor-tabs button { padding:10px 13px; }
+ .doctor-panel { padding:17px; }
+ .stat-card { padding:16px; }
+}
