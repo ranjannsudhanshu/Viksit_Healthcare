@@ -978,3 +978,43 @@ button{font-family:inherit}
  .doctor-page .doctor-tabs,.patient-dashboard .no-print{display:none!important}
  .doctor-page,.patient-dashboard{background:#fff!important}
 }
+
+/* VIKSIT HEALTHCARE — FINAL HOMEPAGE COLOUR ALIGNMENT (colour-only) */
+.doctor-page,.patient-dashboard{
+  background:#f7faf9!important;
+  color:#173b4b!important;
+}
+.doctor-page .doctor-heading,
+.patient-dashboard .patient-hero{
+  background:linear-gradient(120deg,#102f43 0%,#124c58 58%,#087f78 100%)!important;
+}
+.doctor-page .doctor-profile-heading{
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+}
+.doctor-page .doctor-label,
+.doctor-page .doctor-specialty,
+.doctor-page .section-tag,
+.doctor-page .welcome-kicker{
+  color:#087f78!important;
+}
+.doctor-page .doctor-qualification,
+.doctor-page .panel-heading p,
+.doctor-page .doctor-empty,
+.doctor-page .doctor-loading{
+  color:#647d89!important;
+}
+.doctor-page .doctor-tabs button:not(.active-tab){
+  color:#536f7b!important;
+}
+.doctor-page .doctor-tabs button:not(.active-tab):hover{
+  background:#e9f6f1!important;
+  color:#087f78!important;
+}
+.doctor-page .stat-card span,
+.doctor-page .appointment-card p,
+.doctor-page .mini-appointment p,
+.doctor-page .directory-card p{
+  color:#647d89!important;
+}
