@@ -600,3 +600,163 @@ button{font-family:inherit}
 .auth-submit span{color:#ffd0c5!important}
 .auth-message{background:#f1edff!important;color:#5841ad!important;border:1px solid #e4dcff!important}
 .username-help{color:#85849d!important}
+
+
+/* FINAL PORTAL THEME OVERRIDE — loaded after dashboard styles */
+.doctor-page,
+.patient-dashboard{
+  --vh-bg:#f7faf9!important;
+  --vh-ink:#173b4b!important;
+  --vh-muted:#647d89!important;
+  --vh-navy:#102f43!important;
+  --vh-teal:#087f78!important;
+  --vh-teal-2:#159b87!important;
+  --vh-line:#e0ebe8!important;
+  background:#f7faf9!important;
+  color:#173b4b!important;
+  font-family:'DM Sans',Arial,sans-serif!important;
+}
+.doctor-page .doctor-navbar,
+.patient-dashboard .patient-header{
+  background:#102f43!important;
+  color:#fff!important;
+  border-color:#102f43!important;
+  box-shadow:0 6px 24px rgba(16,47,67,.12)!important;
+}
+.doctor-page .doctor-brand,
+.patient-dashboard .patient-brand,
+.doctor-page .doctor-brand h2,
+.patient-dashboard .patient-brand h2{color:#fff!important}
+.doctor-page .doctor-logo,
+.patient-dashboard .patient-logo,
+.doctor-page .doctor-profile-avatar,
+.doctor-page .directory-avatar,
+.patient-dashboard .doctor-avatar,
+.patient-dashboard .hero-icon{
+  background:#e9f6f1!important;
+  border-color:#cce8df!important;
+  color:#087f78!important;
+}
+.doctor-page .doctor-heading h1,
+.doctor-page .doctor-heading h2,
+.doctor-page .doctor-profile-heading,
+.doctor-page .panel-heading h2,
+.doctor-page .panel-heading h3,
+.patient-dashboard .patient-hero h1,
+.patient-dashboard .patient-hero h2,
+.patient-dashboard .section-heading h2,
+.patient-dashboard .section-heading h3,
+.patient-dashboard .booking-container h2,
+.patient-dashboard .history-section h2{
+  color:#102f43!important;
+}
+.doctor-page .doctor-heading,
+.doctor-page .doctor-panel,
+.doctor-page .stat-card,
+.doctor-page .appointment-card,
+.doctor-page .directory-card,
+.patient-dashboard .bed-section,
+.patient-dashboard .booking-container,
+.patient-dashboard .history-section,
+.patient-dashboard .receipt-card,
+.patient-dashboard .bed-card,
+.patient-dashboard .doctor-card,
+.patient-dashboard .history-card{
+  background:#fff!important;
+  border-color:#e0ebe8!important;
+  color:#173b4b!important;
+  box-shadow:0 8px 26px rgba(16,47,67,.055)!important;
+}
+.doctor-page .doctor-welcome-strip,
+.doctor-page .patient-health-section,
+.doctor-page .profile-info-grid>div,
+.doctor-page .health-info-item,
+.patient-dashboard .doctor-selected,
+.patient-dashboard .selected-doctor-section,
+.patient-dashboard .booking-success,
+.patient-dashboard .receipt-token{
+  background:#e9f6f1!important;
+  border-color:#cce8df!important;
+  color:#173b4b!important;
+}
+.doctor-page .doctor-tabs,
+.patient-dashboard .slot-grid{background:#fff!important;border-color:#e0ebe8!important}
+.doctor-page .doctor-tabs button,
+.patient-dashboard .slot-button{
+  background:#fff!important;
+  border:1px solid #cce5df!important;
+  color:#087f78!important;
+}
+.doctor-page .doctor-tabs button.active-tab,
+.patient-dashboard .slot-button.selected,
+.patient-dashboard .slot-button.active{
+  background:#087f78!important;
+  border-color:#087f78!important;
+  color:#fff!important;
+}
+.doctor-page button:not(.cancel-appointment-button),
+.patient-dashboard button:not(.cancel-button){
+  border-color:transparent;
+}
+.doctor-page .signout-button,
+.doctor-page .doctor-home-button,
+.doctor-page .prescription-button,
+.doctor-page .progress-button,
+.doctor-page .complete-button,
+.patient-dashboard .patient-logout,
+.patient-dashboard .refresh-button,
+.patient-dashboard .booking-submit,
+.patient-dashboard .receipt-actions button,
+.patient-dashboard .history-receipt-button{
+  background:#087f78!important;
+  border-color:#087f78!important;
+  color:#fff!important;
+}
+.doctor-page .doctor-label,
+.doctor-page .doctor-specialty,
+.doctor-page .section-tag,
+.doctor-page .welcome-kicker,
+.doctor-page .stat-card strong,
+.patient-dashboard .patient-tag,
+.patient-dashboard .section-tag,
+.patient-dashboard .doctor-specialization,
+.patient-dashboard .receipt-check{
+  color:#087f78!important;
+}
+.doctor-page p,
+.doctor-page span,
+.doctor-page small,
+.patient-dashboard p,
+.patient-dashboard span,
+.patient-dashboard small{color:inherit}
+.doctor-page .doctor-footer,
+.patient-dashboard .patient-footer{
+  background:#102f43!important;
+  color:#c4d9dc!important;
+  border-color:#102f43!important;
+}
+.doctor-page input,.doctor-page select,.doctor-page textarea,
+.patient-dashboard input,.patient-dashboard select,.patient-dashboard textarea{
+  background:#fbfdfc!important;
+  border-color:#d8e5e2!important;
+  color:#173b4b!important;
+}
+.doctor-page input:focus,.doctor-page select:focus,.doctor-page textarea:focus,
+.patient-dashboard input:focus,.patient-dashboard select:focus,.patient-dashboard textarea:focus{
+  border-color:#159b87!important;
+  box-shadow:0 0 0 3px rgba(21,155,135,.12)!important;
+  outline:0!important;
+}
+.doctor-page .cancel-appointment-button,
+.patient-dashboard .cancel-button{
+  background:#fff0ef!important;
+  border-color:#f3d5d2!important;
+  color:#a12c2c!important;
+}
+.patient-dashboard .patient-hero{
+  background:linear-gradient(115deg,#102f43,#087f78)!important;
+  color:#fff!important;
+}
+.patient-dashboard .patient-hero h1,
+.patient-dashboard .patient-hero h2,
+.patient-dashboard .patient-hero p{color:#fff!important}
