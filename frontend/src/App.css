@@ -575,3 +575,28 @@ button{font-family:inherit}
 .sc-admin .sc-bed{border-color:#e9e6f1!important}
 @media(max-width:650px){.sc-admin .sc-sidebar{gap:5px!important;padding:9px!important}.sc-admin .sc-nav{padding:10px 12px!important;font-size:12px!important}.sc-admin .sc-main{padding:15px!important}}
 
+
+
+/* AUTH PORTAL — matching midnight violet / coral palette */
+.portal-section{
+  background:radial-gradient(circle at 12% 18%,rgba(139,112,242,.28),transparent 32%),linear-gradient(125deg,#191f3e 0%,#30265f 62%,#493779 100%)!important;
+}
+.portal-aside h2 em{color:#ffab98!important}
+.portal-aside p{color:#dedaf0!important}
+.portal-note{color:#c9c3e5!important}
+.portal-note span{color:#ffab98!important}
+.auth-card{border:1px solid #e9e4f7!important;border-radius:20px!important;box-shadow:0 25px 65px rgba(8,7,28,.3)!important}
+.auth-tabs{background:#f1edff!important}
+.auth-tabs button{color:#77758f!important;border-radius:8px!important}
+.auth-tabs button.active{background:#fff!important;color:#7657e8!important;box-shadow:0 3px 10px rgba(43,35,89,.09)!important}
+.auth-card h3{color:#252744!important}
+.auth-sub{color:#85849d!important}
+.auth-card label{color:#4c496b!important}
+.auth-card input{border:1px solid #e2deef!important;border-radius:10px!important;background:#fcfbff!important;color:#282744!important}
+.auth-card input:focus{border-color:#8d72e9!important;box-shadow:0 0 0 4px rgba(118,87,232,.13)!important}
+.password-field button,.mode-switch{color:#7657e8!important}
+.auth-submit{background:linear-gradient(110deg,#7657e8,#9b70f4)!important;box-shadow:0 9px 22px rgba(118,87,232,.22)!important}
+.auth-submit:hover{background:linear-gradient(110deg,#6245cf,#805ee0)!important}
+.auth-submit span{color:#ffd0c5!important}
+.auth-message{background:#f1edff!important;color:#5841ad!important;border:1px solid #e4dcff!important}
+.username-help{color:#85849d!important}
