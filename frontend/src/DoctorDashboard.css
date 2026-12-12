@@ -1179,3 +1179,39 @@
 .complete-button{background:#f0edff!important;color:#684bd1!important;border-color:#d8cff8!important}
 .doctor-footer{background:linear-gradient(110deg,#191f3e,#30265f)!important;color:#d5d1e9!important}
 @media(max-width:700px){.doctor-navbar{align-items:flex-start!important}.doctor-nav-actions{width:100%!important;justify-content:flex-end!important}.signout-button{display:inline-flex!important;min-height:40px!important}}
+
+
+/* STRICT NO-GREEN OVERRIDE — doctor portal */
+.doctor-page .is-available,
+.doctor-page .status-completed,
+.doctor-page .dashboard-message.success,
+.doctor-page .complete-button{
+  background:#f0edff!important;
+  border-color:#d8cff8!important;
+  color:#684bd1!important;
+}
+.doctor-page .is-available,
+.doctor-page .availability-button{
+  background:linear-gradient(115deg,#7657e8,#9b70f4)!important;
+  border-color:#7657e8!important;
+  color:#fff!important;
+}
+.doctor-page .doctor-page,
+.doctor-page .doctor-logo,
+.doctor-page .doctor-profile-avatar,
+.doctor-page .token-number,
+.doctor-page .directory-avatar,
+.doctor-page .doctor-quick-actions button>span{
+  background:#f0edff!important;color:#7657e8!important;
+}
+.doctor-page .doctor-heading .doctor-profile-avatar{background:linear-gradient(145deg,#ffb09e,#ff927f)!important;color:#39284c!important}
+.doctor-page .doctor-tabs button.active-tab,
+.doctor-page .prescription-button,
+.doctor-page .progress-button,
+.doctor-page .complete-button{
+  background:linear-gradient(115deg,#7657e8,#9b70f4)!important;
+  border-color:#7657e8!important;color:#fff!important;
+}
+.doctor-page .dashboard-message.success{background:#f0edff!important;color:#684bd1!important}
+.doctor-page .doctor-loading{color:#7657e8!important}
+.doctor-page input:focus,.doctor-page select:focus,.doctor-page textarea:focus{border-color:#8d72e9!important;box-shadow:0 0 0 3px rgba(118,87,232,.13)!important}
