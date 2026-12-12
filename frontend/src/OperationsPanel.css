@@ -36,3 +36,13 @@
 .operations-shell>div>div:nth-child(2) button{border-radius:9px!important;font-weight:750!important}
 @media(max-width:650px){.operations-shell{padding:20px 14px!important}.operations-shell form{padding:16px!important}.operations-shell>div>div:first-child{padding:16px!important}}
 
+
+
+
+/* Operations screens — coordinated violet / coral palette */
+.operations-shell{background:radial-gradient(ellipse at 92% 0%,rgba(151,122,244,.13),transparent 28%),#f5f4fa!important;color:#202744!important}
+.operations-shell h2,.operations-shell h3{color:#252849!important}
+.operations-shell form,.operations-shell [style*="border: 1px solid #e3ece7"]{border-color:#e9e6f1!important;box-shadow:0 8px 26px rgba(38,31,78,.05)!important;border-radius:17px!important}
+.operations-shell input:focus,.operations-shell select:focus{outline:3px solid rgba(118,87,232,.13)!important;border-color:#8a6af0!important}
+.operations-shell button[style*="background: #147b68"],.operations-shell button[style*="background: rgb(20, 123, 104)"]{background:linear-gradient(115deg,#7657e8,#9b70f4)!important}
+
