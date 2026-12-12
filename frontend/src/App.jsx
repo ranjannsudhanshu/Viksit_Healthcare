@@ -275,33 +275,17 @@ function App() {
   }
 
   if (session?.user?.role === "Doctor") {
-    return (
-      <>
-        <DoctorDashboard onLogout={logout} />
-        <button
-          className="floating-logout"
-          onClick={logout}
-        >
-          Sign out
-        </button>
-      </>
-    );
+    return <DoctorDashboard user={session.user} onLogout={logout} />;
   }
 
   if (session?.user?.role === "Patient") {
-  return (
-    <>
-      <PatientDashboard onLogout={logout} />
-      <AmbulanceRequest patient={session.user} />
-      <button
-        className="floating-logout"
-        onClick={logout}
-      >
-        Sign out
-      </button>
-    </>
-  );
-}
+    return (
+      <>
+        <PatientDashboard onLogout={logout} />
+        <AmbulanceRequest patient={session.user} />
+      </>
+    );
+  }
 
   // ---------------- MAIN WEBSITE ----------------
 
@@ -322,11 +306,11 @@ function App() {
 
         <nav className="nav-icon-menu" aria-label="Main navigation">
           {[
-            ["home", "⌂", "Home"],
-            ["about", "◈", "About"],
-            ["services", "✚", "Services"],
-            ["contact", "✉", "Contact"]
-          ].map(([view, icon, label]) => (
+            ["home", "M3 10.8 12 3l9 7.8v9.1a1.1 1.1 0 0 1-1.1 1.1h-5.2v-6.2H9.3V21H4.1A1.1 1.1 0 0 1 3 19.9z", "Home"],
+            ["about", "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z M9.6 9a2.5 2.5 0 1 1 4.2 1.8c-1.1 1-1.8 1.4-1.8 3 M12 17.5h.01", "About"],
+            ["services", "M4 4h6v6H4z M14 4h6v6h-6z M4 14h6v6H4z M14 14h6v6h-6z", "Services"],
+            ["contact", "M3 5.5A2.5 2.5 0 0 1 5.5 3h13A2.5 2.5 0 0 1 21 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5z M4 6l8 6 8-6", "Contact"]
+          ].map(([view, iconPath, label]) => (
             <button
               key={view}
               className={activeView === view ? "nav-icon-button active" : "nav-icon-button"}
@@ -335,7 +319,7 @@ function App() {
               aria-current={activeView === view ? "page" : undefined}
               onClick={() => { setActiveView(view); window.scrollTo({ top: 0, behavior: "smooth" }); }}
             >
-              <span>{icon}</span>
+              <span className="nav-icon-glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><path d={iconPath} /></svg></span>
               <small>{label}</small>
             </button>
           ))}
