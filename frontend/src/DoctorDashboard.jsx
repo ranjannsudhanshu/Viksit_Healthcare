@@ -363,6 +363,25 @@ function DoctorDashboard({ user, onLogout }) {
             {/* OVERVIEW */}
             {activeTab === "Overview" && (
               <>
+                <section className="doctor-welcome-strip">
+                  <div>
+                    <span className="welcome-kicker">CLINICAL WORKSPACE</span>
+                    <h2>Good to see you, {doctor?.name?.split(" ")[0] || "Doctor"}.</h2>
+                    <p>Review your schedule, follow up on patient records and keep your consultation workflow organised.</p>
+                  </div>
+                  <div className="welcome-date">
+                    <span> TODAY</span>
+                    <strong>{new Date().toLocaleDateString("en-IN", { weekday: "short", day: "2-digit", month: "short", year: "numeric" })}</strong>
+                  </div>
+                </section>
+
+                <section className="doctor-quick-actions" aria-label="Quick actions">
+                  <button type="button" onClick={() => setActiveTab("Appointments")}><span>▤</span><b>Manage appointments</b><small>Review and update visits</small></button>
+                  <button type="button" onClick={() => setActiveTab("Patients")}><span>⌕</span><b>Patient records</b><small>View your patient history</small></button>
+                  <button type="button" onClick={() => setActiveTab("My Profile")}><span>◎</span><b>My profile</b><small>Check professional details</small></button>
+                  <button type="button" onClick={loadDashboard}><span>↻</span><b>Refresh workspace</b><small>Reload dashboard data</small></button>
+                </section>
+
                 <section className="stats-grid">
                   <article className="stat-card">
                     <span>Today's Appointments</span>
