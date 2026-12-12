@@ -458,3 +458,47 @@ button,input,select,textarea{font-family:inherit}
 .floating-logout{background:#fff!important;color:#b53e48!important;border:1px solid #f1d6d8!important;border-radius:30px!important;box-shadow:0 8px 24px #123b431c!important}
 @media(max-width:900px){.sc-admin .sc-layout{grid-template-columns:1fr!important}.sc-admin .sc-sidebar{border-right:0!important;border-bottom:1px solid #deebe7!important}.sc-admin .sc-nav{display:inline-block!important;width:auto!important}.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.appointment-tools{grid-template-columns:1fr 1fr!important}}
 @media(max-width:600px){.sc-admin .sc-main{padding:14px!important}.sc-admin .sc-card,.sc-admin .sc-panel{padding:17px!important}.doctor-main{width:100%!important;margin:18px auto!important;padding:0 14px!important}.doctor-heading{padding:18px!important}.stats-grid{grid-template-columns:1fr 1fr!important}.doctor-panel{padding:17px!important}.patient-hero,.bed-section,.booking-container,.history-section,.receipt-card{width:calc(100% - 24px)!important;padding:20px!important}.patient-hero{margin:16px auto!important}.patient-dashboard + section{width:calc(100% - 24px)!important}.bed-grid,.doctor-grid,.booking-grid{grid-template-columns:1fr!important}}
+
+
+/* VIKSIT HEALTHCARE — COMPLETE HOSPITAL UI REFRESH */
+:root{--vh-ink:#123b4a;--vh-teal:#087f78;--vh-mint:#e8f6f1;--vh-bg:#f3f8f7;--vh-line:#dcebe7;--vh-muted:#6b8585;--vh-shadow:0 14px 38px rgba(19,66,70,.08)}
+body{background:var(--vh-bg);color:var(--vh-ink);font-family:Inter,"DM Sans",Arial,sans-serif}
+button,a,input,select,textarea{transition:background .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+button{font-family:inherit}
+.vht-site{background:#f4f9f7;color:var(--vh-ink)}
+.site-nav{height:76px;padding-inline:clamp(20px,6vw,100px);box-shadow:0 4px 22px #123b4a0b}
+.brand-mark{border-radius:13px;background:#d9f1e9;color:#087f78}
+.nav-cta,.button-primary{background:linear-gradient(135deg,#087f78,#075c67);border-radius:12px;box-shadow:0 10px 24px #087f782b}
+.hero-section{min-height:590px;background:radial-gradient(circle at 82% 40%,#d2eee4 0,transparent 30%),linear-gradient(115deg,#f8fcfa,#e8f5f0);padding-top:80px;padding-bottom:85px}
+.hero-copy h1{letter-spacing:-3px}
+.art-circle{background:linear-gradient(145deg,#0d9b87,#064e62);box-shadow:0 30px 75px #087f7840}
+.art-card{border-radius:17px;box-shadow:var(--vh-shadow)}
+.intro-strip{background:#fff;padding-block:88px}
+.values div{padding:20px;border:1px solid var(--vh-line);border-radius:16px;background:#fbfefd}
+.services-section{background:#edf6f3}
+.service-tile{border:1px solid var(--vh-line)!important;border-radius:18px!important;background:#fff!important;box-shadow:0 8px 25px #164d4a0a;transition:.2s}
+.service-tile:hover{transform:translateY(-5px);box-shadow:var(--vh-shadow)}
+.portal-section{background:linear-gradient(135deg,#0c3948,#075f64);color:white}
+.auth-card{border-radius:22px!important;box-shadow:0 25px 70px #062d3a38!important}
+.auth-card input,.auth-card select{border-radius:10px!important}
+.floating-logout{border-radius:12px!important;background:#b42336!important;box-shadow:0 8px 24px #b4233630!important}
+.sc-admin{background:#f2f7f6!important;color:#153d49!important;font-family:Inter,"DM Sans",Arial,sans-serif!important}
+.sc-topbar{background:linear-gradient(110deg,#103f52,#087f78)!important;padding:20px 30px!important;box-shadow:0 8px 24px #123b4a1a}
+.sc-layout{gap:22px!important;padding:22px!important}
+.sc-sidebar{background:#fff!important;border:1px solid #dcebe7!important;border-radius:18px!important;box-shadow:var(--vh-shadow)!important;padding:16px!important}
+.sc-nav button,.sc-nav a{border-radius:10px!important}
+.sc-main{min-width:0!important}
+.sc-card,.sc-panel{background:#fff!important;border:1px solid #dcebe7!important;border-radius:17px!important;box-shadow:0 8px 26px #164d4a0b!important;padding:22px!important}
+.sc-number{color:#087f78!important;font-weight:800!important}
+.sc-heading h2,.sc-panel h3{color:#123b4a!important}
+.sc-btn{border-radius:10px!important;background:#087f78!important}
+.sc-admin input,.sc-admin select,.sc-admin textarea{border:1px solid #d5e5e1!important;border-radius:10px!important;padding:11px!important}
+.sc-admin button{cursor:pointer}
+.sc-admin table{border-collapse:separate!important;border-spacing:0!important}
+.sc-admin th{background:#edf6f3!important;color:#24555a!important}
+.sc-admin td,.sc-admin th{padding:12px!important;border-bottom:1px solid #e4efec!important}
+.sc-admin + section{background:#f2f7f6!important;color:#153d49!important}
+.sc-admin + section>div>div,.sc-admin + section form,.sc-admin + section section{border-radius:16px!important}
+.sc-admin + section button{border-radius:10px!important}
+@media(max-width:800px){.site-nav{height:auto;min-height:70px;flex-wrap:wrap;gap:12px;padding:14px 18px}.site-nav nav{order:3;width:100%;justify-content:space-between;gap:12px}.hero-section{grid-template-columns:1fr;padding:62px 22px 85px}.hero-art{height:300px}.art-orbit{width:280px;height:280px}.art-circle{width:175px;height:175px}.art-circle span{font-size:78px}.section-heading{align-items:flex-start;flex-direction:column}.values{grid-template-columns:1fr;gap:12px}.portal-section{grid-template-columns:1fr}.sc-layout{grid-template-columns:1fr!important;padding:12px!important}.sc-sidebar{width:100%!important}.sc-nav{display:flex!important;overflow:auto!important}.sc-nav button{white-space:nowrap!important}}
+@media(max-width:520px){.hero-copy h1{font-size:46px;letter-spacing:-2px}.hero-trust{gap:10px}.hero-bottom{font-size:8px;letter-spacing:1px}.service-grid{grid-template-columns:1fr!important}}
