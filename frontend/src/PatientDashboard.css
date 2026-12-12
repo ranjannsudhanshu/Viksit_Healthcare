@@ -950,3 +950,38 @@
 .patient-dashboard input,.patient-dashboard select,.patient-dashboard textarea{border-radius:9px;border-color:#dce9e3}
 .patient-dashboard input:focus,.patient-dashboard select:focus,.patient-dashboard textarea:focus{outline:0;border-color:#159b7d;box-shadow:0 0 0 3px #159b7d18}
 @media(max-width:650px){.patient-hero{width:94%;padding:26px 22px;min-height:180px}.patient-hero h1{font-size:28px}.patient-brand h2{font-size:16px}.bed-section,.booking-container,.history-section,.receipt-card{width:94%;padding:18px}}
+
+
+
+/* Viksit Healthcare premium patient workspace */
+.patient-dashboard { --patient-ink:#15384a; --patient-teal:#087f75; background:radial-gradient(circle at 88% 8%,#e4f3f1,transparent 26%),#f2f6f9; color:var(--patient-ink); font-family:'DM Sans',Arial,sans-serif; }
+.patient-header { position:sticky; top:0; z-index:20; background:rgba(255,255,255,.94); backdrop-filter:blur(14px); padding:14px clamp(18px,5vw,70px); border-bottom:1px solid #e2ebf0; }
+.patient-brand h2 { font-family:Manrope,sans-serif; letter-spacing:-.5px; color:#173b4b; }
+.patient-logo { border-radius:14px; background:linear-gradient(145deg,#0c9a89,#075d64); color:#fff; box-shadow:0 8px 18px rgba(8,127,117,.2); }
+.patient-logout { border-radius:10px; font-weight:700; }
+.patient-hero { width:min(90%,1320px); margin:30px auto; padding:42px clamp(22px,4vw,48px); border-radius:22px; background:radial-gradient(circle at 88% 18%,rgba(111,214,186,.4),transparent 30%),linear-gradient(115deg,#0b756d,#10495b); box-shadow:0 18px 40px rgba(8,100,96,.16); }
+.patient-hero h1 { font-family:Manrope,sans-serif; letter-spacing:-1.1px; }
+.patient-tag { color:#a8e9d7; }
+.bed-section,.booking-container,.history-section,.receipt-card { width:min(90%,1320px); border:1px solid #e2ebf0; border-radius:19px; box-shadow:0 9px 28px rgba(20,55,75,.045); }
+.section-heading h2 { font-family:Manrope,sans-serif; color:#173b4b; letter-spacing:-.55px; }
+.section-tag { color:#087b72; }
+.bed-card { border:1px solid #e2ebf0; border-radius:14px; background:linear-gradient(145deg,#fff,#f8fcfc); }
+.bed-card h3,.receipt-token strong { color:#087d73; }
+.booking-grid input,.booking-grid select,.booking-grid textarea { border-color:#d8e5eb; border-radius:10px; min-height:46px; }
+.doctor-card { border:1px solid #e2ebf0; border-radius:15px; }
+.doctor-selected { border:2px solid #0b8b7b; background:#eff9f6; }
+.doctor-avatar { background:#e4f5f1; color:#087b72; border-radius:14px; }
+.slot-button { border-color:#cce5df; color:#087b72; border-radius:10px; }
+.slot-button.slot-selected,.booking-submit { background:linear-gradient(120deg,#0b8b7b,#08665f); border-color:#087b72; border-radius:11px; }
+.booking-submit { box-shadow:0 8px 18px rgba(8,127,117,.16); }
+.history-card { border:1px solid #e2ebf0; border-radius:13px; background:#fbfdfe; }
+.receipt-card { border-color:#dcece7; }
+.receipt-token { background:#edf8f5; border-radius:14px; }
+@media(max-width:900px) {
+ .patient-hero,.bed-section,.booking-container,.history-section,.receipt-card { width:94%; }
+}
+@media(max-width:600px) {
+ .patient-hero { width:94%; margin:18px auto; border-radius:17px; }
+ .bed-section,.booking-container,.history-section,.receipt-card { width:94%; border-radius:15px; }
+ .patient-header { padding:12px 4%; }
+}
