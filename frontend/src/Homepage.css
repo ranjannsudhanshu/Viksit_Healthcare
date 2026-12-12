@@ -150,3 +150,38 @@
   .vht-site .auth-tabs button{font-size:11px!important}
   .vht-site .site-footer{align-items:flex-start!important;flex-direction:column!important;padding:22px 20px!important}
 }
+
+
+
+/* PREMIUM AUTH PORTAL — login, registration and recovery */
+.vht-site .portal-section{
+  position:relative!important;isolation:isolate!important;overflow:hidden!important;
+  background:radial-gradient(ellipse at 12% 15%,rgba(31,157,143,.34),transparent 35%),linear-gradient(135deg,#071f35 0%,#0c4051 55%,#087d78 100%)!important;
+}
+.vht-site .portal-section:before,.vht-site .portal-section:after{
+  content:""!important;position:absolute!important;z-index:-1!important;border:1px solid rgba(174,239,220,.15)!important;border-radius:50%!important;pointer-events:none!important
+}
+.vht-site .portal-section:before{width:570px!important;height:570px!important;right:-210px!important;top:-260px!important;box-shadow:0 0 0 55px rgba(174,239,220,.035),0 0 0 110px rgba(174,239,220,.025)!important}
+.vht-site .portal-section:after{width:390px!important;height:390px!important;left:-210px!important;bottom:-230px!important}
+.vht-site .portal-aside h2{font-size:clamp(42px,5vw,64px)!important;line-height:1.05!important;letter-spacing:-2.8px!important;color:#fff!important}
+.vht-site .portal-aside h2 em{color:#8ce6ce!important}
+.vht-site .portal-aside>p{color:#d4e9e8!important;font-size:15px!important;line-height:1.9!important}
+.vht-site .portal-note{max-width:440px!important;margin-top:30px!important;padding:16px 18px!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;background:rgba(255,255,255,.07)!important;color:#d8efea!important;backdrop-filter:blur(12px)!important}
+.vht-site .auth-card{max-width:560px!important;padding:clamp(24px,3vw,38px)!important;border:1px solid #e1efeb!important;border-radius:22px!important;background:linear-gradient(145deg,#fff,#f8fcfa)!important;box-shadow:0 30px 85px rgba(0,17,29,.34)!important}
+.vht-site .auth-tabs{gap:6px!important;padding:6px!important;border-radius:12px!important;background:#edf5f2!important}
+.vht-site .auth-tabs button{padding:13px 8px!important;border-radius:9px!important;font-size:12px!important;font-weight:750!important;transition:all .2s ease!important}
+.vht-site .auth-tabs button.active{background:#fff!important;color:#087f78!important;box-shadow:0 4px 14px rgba(10,76,68,.12)!important}
+.vht-site .auth-card h3{margin:25px 0 6px!important;color:#123b4b!important;font-size:27px!important;letter-spacing:-.8px!important}
+.vht-site .auth-sub{margin-bottom:22px!important;color:#718894!important;font-size:13px!important;line-height:1.7!important}
+.vht-site .auth-card form{gap:16px!important}
+.vht-site .auth-card label{gap:8px!important;color:#365967!important;font-size:12px!important;font-weight:750!important}
+.vht-site .auth-card input{min-height:48px!important;padding:13px 14px!important;border:1px solid #d8e7e2!important;border-radius:10px!important;background:#fbfdfc!important;color:#183d4a!important;font-size:14px!important;transition:border .2s,box-shadow .2s!important}
+.vht-site .auth-card input:focus{border-color:#159987!important;box-shadow:0 0 0 4px rgba(21,153,135,.12)!important}
+.vht-site .auth-submit{min-height:50px!important;border:0!important;border-radius:10px!important;background:linear-gradient(110deg,#087f78,#12a58d)!important;color:#fff!important;font-size:14px!important;font-weight:800!important;box-shadow:0 9px 20px rgba(8,127,120,.2)!important}
+.vht-site .auth-submit:hover{filter:brightness(1.06)!important;transform:translateY(-1px)!important}
+.vht-site .mode-switch{color:#087f78!important;font-size:13px!important;font-weight:750!important}
+.vht-site .admin-hint{color:#84969a!important;font-size:11px!important}
+.vht-site .auth-message{border-radius:10px!important;padding:13px!important;font-size:12px!important}
+@media(max-width:850px){.vht-site .portal-section{grid-template-columns:1fr!important;gap:30px!important;padding:65px 24px!important}.vht-site .auth-card{max-width:650px!important}}
+@media(max-width:600px){.vht-site .portal-section{padding:55px 16px!important}.vht-site .auth-card{padding:22px!important;border-radius:16px!important}.vht-site .auth-card h3{font-size:24px!important}.vht-site .auth-tabs button{font-size:10px!important;padding:11px 3px!important}}
+
