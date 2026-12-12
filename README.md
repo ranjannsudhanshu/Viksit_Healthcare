@@ -1,8 +1,8 @@
 [![CI](https://github.com/ranjannsudhanshu/Viksit_Healthcare/actions/workflows/ci.yml/badge.svg)](https://github.com/ranjannsudhanshu/Viksit_Healthcare/actions/workflows/ci.yml)
 
-# Viksit Healthcare Technologies — Consolidated Development Build
+# Viksit Healthcare Technologies — PostgreSQL Development Build
 
-This is a development build based on the project source ZIP supplied in this conversation. It includes the refreshed public UI and additional API modules. It is **not approved for real patient care or production deployment**.
+This is a development build with Neon-compatible PostgreSQL persistence. It is **not approved for real patient care or production deployment**.
 
 ## Windows setup
 1. Install Node.js LTS.
@@ -12,7 +12,7 @@ This is a development build based on the project source ZIP supplied in this con
    cd backend
    copy .env.example .env
    ```
-   Open `backend/.env` and replace `CHANGE_THIS_TO_A_NEW_STRONG_PASSWORD` with a NEW unique password. Do not reuse the password previously shared in chat.
+   Set `DATABASE_URL`, `ADMIN_LOGIN_ID`, and a new strong `ADMIN_PASSWORD` in `backend/.env`. Create a free PostgreSQL project at https://neon.tech/ and copy its pooled connection string. Keep it private.
    ```powershell
    npm.cmd install
    node server.js
@@ -36,7 +36,7 @@ Keep both terminals running.
 - Admin-only doctor account creation API and an admin UI form; doctor login ID is the configured username.
 - Authenticated API gate and a basic role access matrix for operational APIs.
 - Existing appointment booking, doctor dashboard/prescription, bed management and blood-bank modules from the source project.
-- Doctors and appointments are now saved to JSON files as well as beds/blood-bank data.
+- Module data is stored in PostgreSQL JSONB records. Legacy JSON files are imported once when a database key is first created.
 - Pharmacy inventory and recorded sales; pharmacy sales create paid revenue records.
 - Ambulance request form and admin manual assignment/status updates; no GPS tracking.
 - Finance ledger for explicitly recorded payments and expenses; unpaid transactions are excluded from revenue.
@@ -46,7 +46,7 @@ Keep both terminals running.
 
 ## Important limitations / not yet complete
 This build has not passed a complete frontend production build or end-to-end integration test in this environment. Backend JavaScript syntax check passed, but that alone does not prove the whole system works.
-- Data is stored in local JSON files, not a transactional database. This is suitable only for local demonstration and can be corrupted by concurrent writes.
+- The current API stores module documents in PostgreSQL JSONB to preserve existing response shapes. It is not yet a fully normalized clinical database; ownership controls and transaction workflows still require further testing.
 - Role restrictions are basic. Patient records are not yet fully isolated by ownership across all endpoints; doctors are not yet restricted to only their assigned patients. Do not enter real patient data.
 - The existing Admin/Doctor/Patient dashboards were inherited and not fully redesigned or comprehensively tested against every new API.
 - Appointment payments are not automatically collected or reconciled. Admin must record verified receipts manually; no payment gateway is connected.
@@ -65,7 +65,7 @@ GitHub Actions checks the frontend production build and backend JavaScript synta
 Dependabot is configured to check frontend and backend npm dependencies weekly.
 
 ## Admin account
-On first startup, configure `ADMIN_USERNAME` and `ADMIN_PASSWORD` in `backend/.env`. The account is created if it does not already exist. If an admin user already exists in `backend/data/users.json`, changing the `.env` value will not automatically reset that user's password.
+Configure `ADMIN_LOGIN_ID` and `ADMIN_PASSWORD` in `backend/.env`. The account is created if it does not already exist. If an admin user already exists in `backend/data/users.json`, changing the `.env` value will not automatically reset that user's password.
 
 ## Hospital contact details shown in the website
 Bathinda, Punjab, India  · ranjansudhashu734@gmail.com
@@ -129,7 +129,7 @@ Express REST API
   `-- Finance and dashboard summaries
              |
              v
-backend/data/*.json
+Neon PostgreSQL (`app_state` JSONB table)
 ```
 
 Default URLs are `http://localhost:5173` for Vite and `http://localhost:5000` for Express. The frontend API base is `http://localhost:5000/api`.
@@ -148,3 +148,19 @@ The project provides a public healthcare website and role-based demonstration wo
 - Basic paid/unpaid finance information
 # Viksit_Healthcare
 # Viksit_Healthcare
+
+
+## Free PostgreSQL setup (Neon)
+
+1. Create a free project at https://neon.tech/.
+2. Copy the pooled PostgreSQL connection string.
+3. Put it in `backend/.env` as `DATABASE_URL`. Never commit or send this secret.
+4. Set `ADMIN_LOGIN_ID` and a unique `ADMIN_PASSWORD`.
+5. Run `cd backend`, `npm install`, then `npm start`.
+6. Check `http://localhost:5000/api/health`; database status should be `connected`.
+
+On first startup, local JSON files are imported only for database keys that do not yet exist. PostgreSQL then becomes the source of truth. Back up your old `backend/data` folder before updating your local checkout.
+
+## Security notice
+
+An earlier commit contains `backend/data/users.json` with account-related personal data and password/recovery hashes. Removing the file from the latest commit does not erase older Git history. Treat those credentials as exposed: change passwords and recovery keys and never reuse old secrets. Git history rewriting is not included in this update because it changes existing commit history. Do not use this development project for real patient records.

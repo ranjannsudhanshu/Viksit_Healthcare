@@ -8,6 +8,8 @@ const express = require("express");
 const fs = require("fs");
 const path = require("path");
 const crypto = require("crypto");
+const { Pool } = require("pg");
+const { Pool } = require("pg");
 
 const app = express();
 
@@ -44,6 +46,17 @@ const PORT = Number(process.env.PORT || 5000);
 // -----------------------------------------------------
 
 app.use(express.json({ limit: "5mb" }));
+app.use((req, res, next) => {
+  const sendJson = res.json.bind(res);
+  res.json = (payload) => pendingWrites.then(() => {
+    if (persistenceError) {
+      res.status(503);
+      return sendJson({ success: false, message: "Data could not be saved. Retry after the database connection is restored." });
+    }
+    return sendJson(payload);
+  });
+  next();
+});
 
 app.use((req, res, next) => {
   res.header("Access-Control-Allow-Origin", "*");
@@ -100,8 +113,99 @@ function readJson(filePath, defaultValue) {
   }
 }
 
+
+const stateKeyByFile = {
+  "beds.json": "beds", "blood-bank.json": "blood", "doctors.json": "doctors",
+  "appointments.json": "appointments", "users.json": "users",
+  "pharmacy.json": "pharmacy", "pharmacy-sales.json": "pharmacySales",
+  "finance.json": "finance", "ambulances.json": "ambulances",
+};
+let databasePool = null;
+let databaseReady = false;
+let pendingWrites = Promise.resolve();
+let persistenceError = null;
+
 function saveJson(filePath, data) {
-  fs.writeFileSync(filePath, JSON.stringify(data, null, 2));
+  const key = stateKeyByFile[path.basename(filePath)];
+  if (!key) throw new Error("Unknown database state file: " + filePath);
+  if (!databaseReady || !databasePool) {
+    fs.writeFileSync(filePath, JSON.stringify(data, null, 2));
+    return Promise.resolve();
+  }
+  pendingWrites = pendingWrites.then(async () => {
+    persistenceError = null;
+    await databasePool.query(
+      "INSERT INTO app_state (state_key, state_value, updated_at) VALUES ($1, $2::jsonb, NOW()) ON CONFLICT (state_key) DO UPDATE SET state_value = EXCLUDED.state_value, updated_at = NOW()",
+      [key, JSON.stringify(data)]
+    );
+  }).catch((error) => {
+    persistenceError = error;
+    console.error("PostgreSQL save failed for " + key + ":", error.message);
+  });
+  return pendingWrites;
+}
+
+async function initializeDatabase() {
+  const connectionString = process.env.DATABASE_URL;
+  if (!connectionString) throw new Error("DATABASE_URL is missing. Add the Neon connection string to backend/.env.");
+  databasePool = new Pool({
+    connectionString,
+    ssl: { rejectUnauthorized: false },
+    max: Number(process.env.DB_POOL_MAX || 5),
+    idleTimeoutMillis: 30000,
+    connectionTimeoutMillis: 10000,
+  });
+  await databasePool.query("SELECT 1");
+  await databasePool.query(`
+    CREATE TABLE IF NOT EXISTS app_state (
+      state_key TEXT PRIMARY KEY,
+      state_value JSONB NOT NULL,
+      updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+    )
+  `);
+
+  const legacyState = {
+    beds: readJson(files.beds, createInitialBeds()),
+    blood: readJson(files.blood, defaultBloodData),
+    doctors: readJson(files.doctors, defaultDoctors),
+    appointments: readJson(files.appointments, defaultAppointments),
+    users: readJson(files.users, []),
+    pharmacy: readJson(files.pharmacy, { items: [], sales: [] }),
+    pharmacySales: readJson(files.pharmacySales, []),
+    finance: readJson(files.finance, { expenses: [], payments: [] }),
+    ambulances: readJson(files.ambulances, []),
+  };
+  const loaded = {};
+  for (const [key, legacyValue] of Object.entries(legacyState)) {
+    const result = await databasePool.query("SELECT state_value FROM app_state WHERE state_key = $1", [key]);
+    if (result.rows.length) loaded[key] = result.rows[0].state_value;
+    else {
+      await databasePool.query(
+        "INSERT INTO app_state (state_key, state_value) VALUES ($1, $2::jsonb) ON CONFLICT (state_key) DO NOTHING",
+        [key, JSON.stringify(legacyValue)]
+      );
+      loaded[key] = legacyValue;
+    }
+  }
+
+  beds = Array.isArray(loaded.beds) ? loaded.beds : createInitialBeds();
+  bloodData = Array.isArray(loaded.blood) ? loaded.blood : defaultBloodData;
+  doctors = Array.isArray(loaded.doctors) ? loaded.doctors : defaultDoctors;
+  appointments = Array.isArray(loaded.appointments) ? loaded.appointments : [];
+  users = Array.isArray(loaded.users) ? loaded.users : [];
+  const pharmacyState = loaded.pharmacy;
+  pharmacy = Array.isArray(pharmacyState) ? pharmacyState : (Array.isArray(pharmacyState?.items) ? pharmacyState.items : []);
+  pharmacySales = Array.isArray(loaded.pharmacySales) ? loaded.pharmacySales : (Array.isArray(pharmacyState?.sales) ? pharmacyState.sales : []);
+  const financeState = loaded.finance;
+  financeRecords = Array.isArray(financeState) ? financeState : (Array.isArray(financeState?.payments) ? financeState.payments : []);
+  financeExpenses = Array.isArray(financeState?.expenses) ? financeState.expenses : [];
+  ambulances = Array.isArray(loaded.ambulances) ? loaded.ambulances : [];
+
+  BLOOD_GROUPS.forEach((group) => {
+    if (!bloodData.some((item) => item.group === group)) bloodData.push({ group, units: 0 });
+  });
+  databaseReady = true;
+  console.log("PostgreSQL connected; application data loaded.");
 }
 
 function makeId(prefix = "ID") {
@@ -351,6 +455,7 @@ app.get("/api/health", (req, res) => {
   res.json({
     success: true,
     message: "Backend is working properly.",
+    database: databaseReady ? "connected" : "disconnected",
     time: new Date().toISOString(),
   });
 });
@@ -2232,12 +2337,23 @@ app.use((error, req, res, next) => {
 // 18. START SERVER
 // -----------------------------------------------------
 
-app.listen(PORT, () => {
-  console.log("==========================================");
-  console.log(" VIKSIT HEALTHCARE TECHNOLOGIES");
-  console.log(" SMARTCARE BACKEND SERVER");
-  console.log("==========================================");
-  console.log(`Server running at: http://localhost:${PORT}`);
-  console.log(`Health check: http://localhost:${PORT}/api/health`);
-  console.log("==========================================");
-});
+async function startServer() {
+  try {
+    await initializeDatabase();
+    app.listen(PORT, () => {
+      console.log("==========================================");
+      console.log(" VIKSIT HEALTHCARE TECHNOLOGIES");
+      console.log(" SMARTCARE BACKEND SERVER");
+      console.log("==========================================");
+      console.log(`Server running at: http://localhost:${PORT}`);
+      console.log(`Health check: http://localhost:${PORT}/api/health`);
+      console.log("Storage: PostgreSQL");
+      console.log("==========================================");
+    });
+  } catch (error) {
+    console.error("Backend startup failed:", error.message);
+    process.exitCode = 1;
+    if (databasePool) await databasePool.end().catch(() => {});
+  }
+}
+startServer();
