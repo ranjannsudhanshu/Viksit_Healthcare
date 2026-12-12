@@ -933,3 +933,20 @@
     color: #333 !important;
   }
 }
+
+
+/* Modern patient portal refresh */
+.patient-dashboard{font-family:Inter,"DM Sans",Arial,sans-serif;background:linear-gradient(180deg,#f3faf6,#f6f9fb);color:#153b43}
+.patient-header{position:sticky;top:0;z-index:15;padding:14px clamp(18px,5vw,70px);box-shadow:0 5px 24px #123d3510;border-bottom:1px solid #e2eee8}
+.patient-logo{background:linear-gradient(145deg,#12a184,#08735f);box-shadow:0 7px 18px #08735f28}
+.patient-brand h2{color:#123f45;font-size:20px}
+.patient-logout{background:#fff1ef;color:#b84b43;border:1px solid #f4d9d5;transition:.2s}
+.patient-logout:hover{background:#ffe5e1}
+.patient-hero{background:radial-gradient(circle at 85% 15%,#65cbb0 0,transparent 30%),linear-gradient(120deg,#0b7568,#10515b);box-shadow:0 18px 42px #0b75682b;border-radius:22px}
+.patient-hero h1{letter-spacing:-1.2px}
+.bed-section,.booking-container,.history-section,.receipt-card{border:1px solid #e3eee8;box-shadow:0 10px 32px #173e350a;border-radius:18px}
+.patient-dashboard button{transition:transform .18s,box-shadow .18s,background .18s}
+.patient-dashboard button:hover{filter:brightness(.98)}
+.patient-dashboard input,.patient-dashboard select,.patient-dashboard textarea{border-radius:9px;border-color:#dce9e3}
+.patient-dashboard input:focus,.patient-dashboard select:focus,.patient-dashboard textarea:focus{outline:0;border-color:#159b7d;box-shadow:0 0 0 3px #159b7d18}
+@media(max-width:650px){.patient-hero{width:94%;padding:26px 22px;min-height:180px}.patient-hero h1{font-size:28px}.patient-brand h2{font-size:16px}.bed-section,.booking-container,.history-section,.receipt-card{width:94%;padding:18px}}
