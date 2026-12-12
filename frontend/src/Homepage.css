@@ -331,3 +331,10 @@
  .vht-site .footer-main{grid-template-columns:1fr!important}.vht-site .footer-project{grid-column:1!important;grid-row:auto!important}.vht-site .footer-tagline{grid-column:1!important;grid-row:auto!important;justify-self:start!important;text-align:left!important}
  .vht-site .footer-bottom{flex-direction:column!important}
 }
+
+
+/* Refined outlined navigation icons */
+.vht-site .nav-icon-glyph{display:grid!important;place-items:center!important;width:32px!important;height:30px!important;border-radius:9px!important}
+.vht-site .nav-icon-glyph svg{width:21px!important;height:21px!important;fill:none!important;stroke:currentColor!important;stroke-width:1.8!important;stroke-linecap:round!important;stroke-linejoin:round!important}
+.vht-site .nav-icon-button span.nav-icon-glyph{font-size:initial!important;color:#7657e8!important}
+.vht-site .nav-icon-button.active .nav-icon-glyph{background:#7657e8!important;color:#fff!important}
