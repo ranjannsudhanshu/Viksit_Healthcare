@@ -997,3 +997,16 @@
 .prescription-button:hover{background:#076d69!important}
 @media(max-width:700px){.doctor-navbar{padding:13px 4%!important;flex-wrap:wrap!important}.doctor-main{width:94%!important}.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.doctor-panel{padding:17px!important}}
 
+
+
+
+/* Doctor portal — midnight violet and coral */
+.doctor-page{background:#f5f4fa!important;color:#202744!important}
+.doctor-navbar{background:linear-gradient(115deg,#171e3c,#30275d 65%,#58418d)!important}
+.doctor-logo{background:rgba(255,255,255,.14)!important;color:#d2c4ff!important}
+.doctor-tabs button.active-tab{background:linear-gradient(115deg,#7657e8,#9b70f4)!important}
+.doctor-label,.section-tag,.doctor-specialty,.stat-card strong{color:#7657e8!important}
+.stat-card,.doctor-panel{border-color:#e9e6f1!important;box-shadow:0 8px 25px rgba(38,31,78,.045)!important}
+.token-number{background:#f0edff!important;color:#6749d4!important}
+.prescription-button{background:linear-gradient(115deg,#7657e8,#9b70f4)!important}
+
