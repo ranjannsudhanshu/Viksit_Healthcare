@@ -966,3 +966,34 @@
 .appointment-tools input,.appointment-tools select{border-radius:10px!important;border-color:#d4e5e0!important}
 .availability-button,.signout-button,.doctor-home-button{border-radius:10px!important}
 @media(max-width:700px){.doctor-main{width:94%!important}.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.doctor-panel{padding:17px!important}}
+
+
+
+/* DOCTOR PORTAL — Viksit Healthcare design system */
+.doctor-page{background:#f3f7fa!important;color:#173b4b!important;font-family:Inter,"DM Sans",system-ui,sans-serif!important}
+.doctor-navbar{background:linear-gradient(110deg,#0c2c42,#0d5960)!important;border:0!important;box-shadow:0 8px 25px rgba(8,39,54,.12)!important}
+.doctor-brand h2{color:#fff!important;font-weight:800!important;letter-spacing:-.5px!important}
+.doctor-brand small{color:#c3e3e0!important}
+.doctor-logo{background:rgba(255,255,255,.14)!important;color:#9be8d1!important;border:1px solid rgba(255,255,255,.18)!important}
+.doctor-portal-title{color:#d7eeea!important}
+.signout-button,.doctor-home-button{border:1px solid rgba(255,255,255,.25)!important;background:rgba(255,255,255,.1)!important;color:#fff!important;border-radius:10px!important}
+.signout-button:hover,.doctor-home-button:hover{background:rgba(255,255,255,.2)!important}
+.doctor-main{max-width:1450px!important}
+.doctor-heading h1{color:#14384e!important;letter-spacing:-1px!important}
+.doctor-profile-avatar{background:#e3f5ef!important;border:1px solid #d1ebe2!important}
+.doctor-label,.section-tag{color:#087f78!important}
+.doctor-specialty{color:#087f78!important}
+.doctor-tabs{border:1px solid #e1ebef!important;border-radius:14px!important;box-shadow:0 6px 20px rgba(16,57,77,.035)!important}
+.doctor-tabs button{border-radius:9px!important}
+.doctor-tabs button.active-tab{background:linear-gradient(110deg,#087f78,#12a28c)!important;box-shadow:0 5px 13px rgba(8,127,120,.17)!important}
+.stat-card,.doctor-panel{border:1px solid #e1ebef!important;border-radius:16px!important;box-shadow:0 7px 24px rgba(16,57,77,.045)!important}
+.stat-card strong{color:#087f78!important}
+.panel-heading h2{color:#173f53!important}
+.appointment-card{border:1px solid #e1ebef!important;border-radius:14px!important;background:#fbfdfd!important}
+.token-number{background:#e4f5ef!important;color:#087f78!important}
+.patient-health-section{background:#f0f8f5!important;border-color:#dcefe8!important}
+.patient-health-section h4{color:#087f78!important}
+.prescription-button{background:linear-gradient(110deg,#087f78,#12a28c)!important;border-radius:9px!important}
+.prescription-button:hover{background:#076d69!important}
+@media(max-width:700px){.doctor-navbar{padding:13px 4%!important;flex-wrap:wrap!important}.doctor-main{width:94%!important}.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.doctor-panel{padding:17px!important}}
+
