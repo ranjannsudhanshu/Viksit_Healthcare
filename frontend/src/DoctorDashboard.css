@@ -1152,3 +1152,30 @@
 .doctor-footer{background:linear-gradient(110deg,#191f3e,#30265f)!important;color:#d5d1e9!important}
 .doctor-footer small{color:#aaa7c4!important}
 @media(max-width:700px){.doctor-navbar{background:linear-gradient(112deg,#191f3e,#493779)!important}.doctor-tabs{background:rgba(255,255,255,.97)!important}}
+
+
+/* FINAL BRAND OVERRIDE — match homepage palette and keep Sign Out visible */
+.doctor-page{background:#f8f8fc!important;color:#17233f!important}
+.doctor-navbar{display:flex!important;align-items:center!important;justify-content:space-between!important;flex-wrap:wrap!important;gap:12px!important;background:linear-gradient(112deg,#191f3e 0%,#30265f 68%,#493779 100%)!important;border:0!important}
+.doctor-brand{flex:1 1 250px!important;min-width:0!important}
+.doctor-brand h2{color:#fff!important}
+.doctor-brand small,.doctor-portal-title{color:#d5d0e9!important}
+.doctor-logo{background:linear-gradient(135deg,#7657e8,#a18aff)!important;color:#fff!important}
+.doctor-nav-actions{display:flex!important;align-items:center!important;justify-content:flex-end!important;flex:0 1 auto!important;flex-wrap:wrap!important;gap:8px!important;margin-left:auto!important}
+.doctor-user-chip{color:#fff!important;background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.2)!important}
+.signout-button{display:inline-flex!important;visibility:visible!important;opacity:1!important;align-items:center!important;justify-content:center!important;flex:0 0 auto!important;white-space:nowrap!important;padding:10px 15px!important;background:linear-gradient(115deg,#7657e8,#9b70f4)!important;border:1px solid rgba(255,255,255,.25)!important;color:#fff!important;border-radius:10px!important;font-size:12px!important;font-weight:800!important;cursor:pointer!important;position:relative!important;z-index:45!important}
+.signout-button:hover{background:#ff9d89!important;color:#282442!important}
+.doctor-heading{background:radial-gradient(circle at 86% 12%,rgba(255,157,137,.3),transparent 27%),linear-gradient(118deg,#191f3e,#30265f 64%,#59418e)!important}
+.doctor-profile-avatar{background:linear-gradient(145deg,#ffb09e,#ff927f)!important;color:#39284c!important}
+.doctor-label,.section-tag,.doctor-specialty,.stat-card strong,.doctor-welcome-strip .welcome-kicker,.welcome-date strong{color:#7657e8!important}
+.doctor-tabs button.active-tab,.prescription-button,.progress-button{background:linear-gradient(115deg,#7657e8,#9b70f4)!important;color:#fff!important}
+.doctor-tabs button:hover,.panel-heading button,.clear-filter-button{color:#7657e8!important}
+.doctor-tabs button:hover{background:#f0edff!important}
+.stat-card:before{background:linear-gradient(90deg,#7657e8,#ff9d89)!important}
+.token-number,.directory-avatar,.doctor-quick-actions button>span{background:#f0edff!important;color:#7657e8!important}
+.patient-health-section{background:#f7f4ff!important;border-color:#e9e2ff!important}
+.patient-health-section h4{color:#7657e8!important}
+.doctor-page input:focus,.doctor-page select:focus,.doctor-page textarea:focus,.appointment-tools input:focus,.appointment-tools select:focus,.patient-record input:focus,.patient-record textarea:focus{border-color:#8d72e9!important;box-shadow:0 0 0 3px rgba(118,87,232,.13)!important}
+.complete-button{background:#f0edff!important;color:#684bd1!important;border-color:#d8cff8!important}
+.doctor-footer{background:linear-gradient(110deg,#191f3e,#30265f)!important;color:#d5d1e9!important}
+@media(max-width:700px){.doctor-navbar{align-items:flex-start!important}.doctor-nav-actions{width:100%!important;justify-content:flex-end!important}.signout-button{display:inline-flex!important;min-height:40px!important}}
