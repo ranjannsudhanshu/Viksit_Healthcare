@@ -999,3 +999,28 @@
 .refresh-button,.booking-form button,.history-receipt-button{border-radius:10px!important}
 .booking-grid input,.booking-grid select,.booking-grid textarea{border-radius:10px!important;border-color:#d4e5e0!important}
 .patient-footer{color:#6c8583!important}
+
+
+
+/* PATIENT PORTAL — Viksit Healthcare design system */
+.patient-dashboard{background:#f3f7fa!important;color:#173b4b!important;font-family:Inter,"DM Sans",system-ui,sans-serif!important}
+.patient-header{background:linear-gradient(110deg,#0c2c42,#0d5960)!important;box-shadow:0 8px 25px rgba(8,39,54,.12)!important}
+.patient-brand h2{color:#fff!important;font-weight:800!important;letter-spacing:-.5px!important}
+.patient-brand small{color:#c3e3e0!important}
+.patient-logo{background:rgba(255,255,255,.14)!important;color:#9be8d1!important;border:1px solid rgba(255,255,255,.18)!important}
+.patient-logout{border:1px solid rgba(255,255,255,.25)!important;background:rgba(255,255,255,.1)!important;color:#fff!important;border-radius:10px!important}
+.patient-logout:hover{background:rgba(255,255,255,.2)!important}
+.patient-hero{background:radial-gradient(circle at 85% 10%,rgba(132,231,202,.3),transparent 32%),linear-gradient(120deg,#10364a,#087d78)!important;box-shadow:0 18px 40px rgba(10,65,70,.16)!important;border:1px solid rgba(255,255,255,.12)!important}
+.patient-hero h1{letter-spacing:-1px!important}
+.bed-section,.booking-container,.history-section,.receipt-card{border:1px solid #e1ebef!important;border-radius:17px!important;box-shadow:0 7px 25px rgba(16,57,77,.05)!important}
+.section-heading h2{color:#173f53!important}
+.bed-card,.doctor-card,.history-card,.selected-doctor-section{border-color:#e1ebef!important;border-radius:13px!important}
+.bed-card h3,.doctor-card .doctor-specialization,.doctor-card-bottom strong,.receipt-token strong{color:#087f78!important}
+.doctor-card:hover:not(:disabled){border-color:#0b9489!important;box-shadow:0 10px 25px rgba(8,127,120,.1)!important}
+.doctor-selected{border-color:#0b9489!important;background:#f0faf6!important}
+.slot-button{border-color:#b9ded6!important;color:#087f78!important;border-radius:9px!important}
+.slot-button.slot-selected,.booking-submit,.receipt-actions button{background:linear-gradient(110deg,#087f78,#12a28c)!important;border-color:#087f78!important}
+.booking-submit{border-radius:10px!important;box-shadow:0 8px 18px rgba(8,127,120,.18)!important}
+.booking-grid input:focus,.booking-grid select:focus,.booking-grid textarea:focus{border-color:#0b9489!important;box-shadow:0 0 0 3px rgba(8,127,120,.12)!important}
+@media(max-width:700px){.patient-header{padding:12px 4%!important}.patient-hero,.bed-section,.booking-container,.history-section,.receipt-card{width:94%!important;padding:22px!important}.patient-hero{margin:18px auto!important}.bed-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.doctor-grid,.booking-grid{grid-template-columns:1fr!important}}
+
