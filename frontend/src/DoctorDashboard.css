@@ -1010,3 +1010,53 @@
 .token-number{background:#f0edff!important;color:#6749d4!important}
 .prescription-button{background:linear-gradient(115deg,#7657e8,#9b70f4)!important}
 
+
+
+/* DOCTOR WORKSPACE — premium midnight / violet / coral theme */
+.doctor-page{min-height:100vh!important;background:#f6f5fb!important;color:#222744!important;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif!important}
+.doctor-navbar{position:sticky!important;top:0!important;z-index:40!important;min-height:82px!important;padding:12px clamp(18px,5vw,76px)!important;border-bottom:1px solid #e8e5f3!important;background:rgba(255,255,255,.95)!important;box-shadow:0 8px 28px rgba(36,31,78,.06)!important;backdrop-filter:blur(16px)!important}
+.doctor-logo{background:linear-gradient(135deg,#7657e8,#a18aff)!important;color:#fff!important;border-radius:14px!important;box-shadow:0 8px 20px rgba(118,87,232,.2)!important}
+.doctor-brand h2{color:#252746!important;font-size:19px!important;letter-spacing:-.5px!important}
+.doctor-brand small{color:#8b8fa5!important}
+.doctor-nav-actions{align-items:center!important;gap:13px!important}
+.doctor-portal-title{color:#8064df!important;font-size:11px!important;font-weight:850!important;letter-spacing:1px!important;text-transform:uppercase!important}
+.doctor-user-chip{padding:9px 13px!important;border:1px solid #ebe7f7!important;border-radius:10px!important;background:#faf9ff!important;color:#454365!important;font-size:12px!important;font-weight:750!important}
+.signout-button{display:inline-flex!important;align-items:center!important;gap:8px!important;padding:11px 16px!important;border:1px solid #e5defd!important;border-radius:11px!important;background:#f4f0ff!important;color:#6748d2!important;font-size:12px!important;font-weight:800!important}
+.signout-button:hover{background:#7657e8!important;color:#fff!important}
+.doctor-main{max-width:1320px!important;width:90%!important;margin:30px auto!important}
+.doctor-heading{position:relative!important;overflow:hidden!important;padding:30px!important;border:1px solid rgba(255,255,255,.14)!important;border-radius:23px!important;background:radial-gradient(circle at 88% 10%,rgba(255,158,140,.2),transparent 28%),linear-gradient(120deg,#191f40,#30265f 62%,#59418e)!important;box-shadow:0 22px 55px rgba(35,29,83,.14)!important}
+.doctor-profile-avatar{width:82px!important;height:82px!important;border:1px solid rgba(255,255,255,.28)!important;border-radius:23px!important;background:rgba(255,255,255,.12)!important;color:#ffab99!important;font-size:27px!important;font-weight:850!important;backdrop-filter:blur(12px)!important}
+.doctor-label{color:#c7baff!important;letter-spacing:1.7px!important}
+.doctor-heading h1{color:#fff!important;font-size:clamp(27px,4vw,39px)!important;letter-spacing:-1.2px!important}
+.doctor-specialty{color:#ffb09e!important}
+.doctor-qualification{color:#dedaf0!important}
+.availability-button{border-radius:11px!important;font-size:12px!important}
+.doctor-tabs{position:sticky!important;top:82px!important;z-index:25!important;gap:7px!important;padding:8px!important;border:1px solid #ebe8f5!important;border-radius:15px!important;background:rgba(255,255,255,.95)!important;box-shadow:0 8px 24px rgba(43,35,89,.05)!important;backdrop-filter:blur(14px)!important}
+.doctor-tabs button{padding:12px 18px!important;border-radius:10px!important;color:#747a94!important}
+.doctor-tabs button:hover{background:#f4f1ff!important;color:#7657e8!important}
+.doctor-tabs button.active-tab{background:linear-gradient(110deg,#7657e8,#9874ed)!important;color:#fff!important;box-shadow:0 7px 17px rgba(118,87,232,.2)!important}
+.stats-grid{gap:16px!important}
+.stat-card,.doctor-panel{border:1px solid #ebe8f5!important;border-radius:18px!important;background:#fff!important;box-shadow:0 10px 30px rgba(43,35,89,.045)!important}
+.stat-card{position:relative!important;overflow:hidden!important;padding:23px!important}
+.stat-card:before{content:""!important;position:absolute!important;top:0!important;left:0!important;width:100%!important;height:4px!important;background:linear-gradient(90deg,#7657e8,#ff9d89)!important}
+.stat-card span{color:#858aa1!important;font-weight:650!important}
+.stat-card strong{color:#7657e8!important;font-size:36px!important}
+.doctor-panel{padding:clamp(19px,3vw,28px)!important}
+.panel-heading h2{color:#252746!important;letter-spacing:-.5px!important}
+.panel-heading p{color:#858aa1!important}
+.panel-heading button,.clear-filter-button{border:1px solid #e4def7!important;background:#f6f3ff!important;color:#7657e8!important;border-radius:10px!important}
+.appointment-tools input,.appointment-tools select,.patient-record input,.patient-record textarea{border:1px solid #e2deef!important;border-radius:10px!important;background:#fcfbff!important;color:#252947!important}
+.appointment-tools input:focus,.appointment-tools select:focus,.patient-record input:focus,.patient-record textarea:focus{outline:3px solid rgba(118,87,232,.12)!important;border-color:#8d72e9!important}
+.appointment-card,.mini-appointment,.directory-card{border:1px solid #ebe8f5!important;border-radius:15px!important;background:#fff!important;box-shadow:0 7px 22px rgba(43,35,89,.04)!important}
+.token-number,.directory-avatar{background:#f0edff!important;color:#7657e8!important;border-radius:12px!important}
+.prescription-button,.progress-button,.complete-button,.cancel-appointment-button{border-radius:10px!important;font-weight:800!important}
+.prescription-button,.progress-button{background:linear-gradient(110deg,#7657e8,#9874ed)!important;color:#fff!important}
+.complete-button{background:#e9f7ef!important;color:#18784e!important}
+.cancel-appointment-button{background:#fff0ed!important;color:#b94d45!important}
+.profile-info-grid>div,.health-info-item{border:1px solid #ebe8f5!important;border-radius:12px!important;background:#faf9ff!important}
+.profile-info-grid span,.health-info-item span{color:#858aa1!important}
+.profile-info-grid strong{color:#282a49!important}
+.doctor-footer{margin-top:45px!important;padding:26px 5%!important;background:#191f40!important;color:#d5d1e9!important;text-align:center!important}
+.doctor-footer small{color:#aaa7c4!important}
+@media(max-width:700px){.doctor-navbar{position:static!important;flex-wrap:wrap!important}.doctor-nav-actions{width:100%!important;justify-content:space-between!important}.doctor-main{width:94%!important;margin:18px auto!important}.doctor-heading{padding:21px!important}.doctor-tabs{top:0!important}.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:480px){.doctor-brand h2{font-size:15px!important}.doctor-portal-title{display:none!important}.doctor-user-chip{margin-left:auto!important}.doctor-profile-avatar{width:62px!important;height:62px!important}.stats-grid{gap:10px!important}.stat-card{padding:16px!important}.stat-card strong{font-size:29px!important}}
