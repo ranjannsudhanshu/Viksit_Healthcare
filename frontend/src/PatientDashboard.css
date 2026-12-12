@@ -1142,3 +1142,31 @@
 .patient-dashboard .form-section h3 span,.doctor-avatar{background:#f0edff!important;color:#7657e8!important}
 .patient-footer{background:linear-gradient(110deg,#191f3e,#30265f)!important;color:#d5d1e9!important}
 .patient-footer small{color:#aaa7c4!important}
+
+
+/* STRICT NO-GREEN OVERRIDE — patient portal */
+.patient-dashboard .available,
+.patient-dashboard .status-completed,
+.patient-dashboard .success,
+.patient-dashboard .availability-badge,
+.patient-dashboard .available-badge{
+  background:#f0edff!important;border-color:#d8cff8!important;color:#684bd1!important;
+}
+.patient-dashboard .bed-card h3,
+.patient-dashboard .doctor-card .doctor-specialization,
+.patient-dashboard .doctor-card-bottom strong,
+.patient-dashboard .receipt-token strong,
+.patient-dashboard .section-tag{color:#7657e8!important}
+.patient-dashboard .doctor-selected{background:#f5f1ff!important;border-color:#8d72e9!important}
+.patient-dashboard .doctor-avatar{background:#f0edff!important;color:#7657e8!important}
+.patient-dashboard .slot-button{background:#fff!important;border-color:#d8cff8!important;color:#684bd1!important}
+.patient-dashboard .slot-button.slot-selected,
+.patient-dashboard .booking-submit,
+.patient-dashboard .receipt-actions button,
+.patient-dashboard .history-receipt-button,
+.patient-dashboard .refresh-button{
+  background:linear-gradient(110deg,#7657e8,#9b70f4)!important;
+  border-color:#7657e8!important;color:#fff!important;
+}
+.patient-dashboard .patient-logo{background:linear-gradient(135deg,#7657e8,#a18aff)!important;color:#fff!important}
+.patient-dashboard input:focus,.patient-dashboard select:focus,.patient-dashboard textarea:focus{border-color:#8d72e9!important;box-shadow:0 0 0 3px rgba(118,87,232,.13)!important}
