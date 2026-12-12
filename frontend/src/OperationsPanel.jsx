@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import "./OperationsPanel.css";
 
 const API = "http://localhost:5000/api";
 
@@ -374,7 +375,7 @@ export default function OperationsPanel() {
   // --------------------------------------------------
 
   return (
-    <section
+    <section className="operations-shell"
       style={{
         padding: "30px clamp(16px,5vw,70px)",
         background: "#f2f7f4",
