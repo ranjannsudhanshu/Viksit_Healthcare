@@ -1060,3 +1060,40 @@
 .doctor-footer small{color:#aaa7c4!important}
 @media(max-width:700px){.doctor-navbar{position:static!important;flex-wrap:wrap!important}.doctor-nav-actions{width:100%!important;justify-content:space-between!important}.doctor-main{width:94%!important;margin:18px auto!important}.doctor-heading{padding:21px!important}.doctor-tabs{top:0!important}.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media(max-width:480px){.doctor-brand h2{font-size:15px!important}.doctor-portal-title{display:none!important}.doctor-user-chip{margin-left:auto!important}.doctor-profile-avatar{width:62px!important;height:62px!important}.stats-grid{gap:10px!important}.stat-card{padding:16px!important}.stat-card strong{font-size:29px!important}}
+
+
+/* DOCTOR WORKSPACE — elevated clinical UI */
+.doctor-page{background:radial-gradient(ellipse at 10% 0%,rgba(129,104,238,.09),transparent 30%),#f6f5fb!important;color:#252744!important}
+.doctor-navbar{background:rgba(255,255,255,.94)!important;border-bottom:1px solid #e9e5f4!important;box-shadow:0 9px 30px rgba(35,29,83,.07)!important}
+.doctor-logo{background:linear-gradient(145deg,#7657e8,#49318e)!important;color:#fff!important;box-shadow:0 9px 20px rgba(118,87,232,.25)!important}
+.doctor-brand h2{color:#252744!important}
+.doctor-brand small{color:#8c8ba5!important}
+.doctor-profile-heading{gap:20px!important}
+.doctor-profile-avatar{background:linear-gradient(145deg,#ffb09e,#ff927f)!important;color:#39284c!important;border:4px solid #fff!important;box-shadow:0 10px 25px rgba(255,146,127,.2)!important}
+.doctor-heading{background:radial-gradient(circle at 85% 15%,rgba(255,157,137,.24),transparent 26%),radial-gradient(circle at 15% 100%,rgba(151,124,255,.18),transparent 30%),linear-gradient(120deg,#191e3e,#30265e 64%,#493779)!important}
+.availability-button{border:1px solid rgba(255,255,255,.28)!important;box-shadow:0 8px 20px rgba(10,10,30,.12)!important}
+.doctor-tabs{border-color:#e9e5f4!important;box-shadow:0 9px 26px rgba(43,35,89,.07)!important}
+.doctor-tabs button{font-weight:750!important;transition:all .18s ease!important}
+.doctor-tabs button.active-tab{background:linear-gradient(115deg,#7657e8,#9b70f4)!important;box-shadow:0 8px 18px rgba(118,87,232,.24)!important}
+.doctor-welcome-strip{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:24px!important;margin:24px 0 18px!important;padding:25px 28px!important;border:1px solid #e9e4f7!important;border-radius:20px!important;background:linear-gradient(110deg,#fff 0%,#f8f5ff 72%,#fff3ef 100%)!important;box-shadow:0 12px 32px rgba(43,35,89,.055)!important}
+.doctor-welcome-strip .welcome-kicker{color:#876de0!important;font-size:9px!important;font-weight:900!important;letter-spacing:1.8px!important}
+.doctor-welcome-strip h2{margin:8px 0 5px!important;color:#242744!important;font-size:clamp(21px,3vw,28px)!important;letter-spacing:-.8px!important}
+.doctor-welcome-strip p{margin:0!important;color:#85849d!important;font-size:12px!important;line-height:1.7!important}
+.welcome-date{display:flex!important;flex-direction:column!important;gap:6px!important;min-width:175px!important;padding:14px 17px!important;border:1px solid #ebe6fa!important;border-radius:13px!important;background:#fff!important}
+.welcome-date span{color:#a19ab9!important;font-size:9px!important;font-weight:900!important;letter-spacing:1.5px!important}
+.welcome-date strong{color:#5f48b1!important;font-size:13px!important}
+.doctor-quick-actions{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:12px!important;margin:0 0 20px!important}
+.doctor-quick-actions button{display:grid!important;grid-template-columns:38px 1fr!important;align-items:center!important;column-gap:11px!important;min-height:78px!important;padding:13px!important;border:1px solid #eae6f4!important;border-radius:15px!important;background:#fff!important;text-align:left!important;cursor:pointer!important;box-shadow:0 7px 20px rgba(43,35,89,.035)!important;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease!important}
+.doctor-quick-actions button:hover{transform:translateY(-3px)!important;border-color:#cfc3f7!important;box-shadow:0 13px 25px rgba(74,55,139,.09)!important}
+.doctor-quick-actions button>span{grid-row:span 2!important;display:grid!important;place-items:center!important;width:37px!important;height:37px!important;border-radius:11px!important;background:#f0edff!important;color:#7657e8!important;font-size:20px!important}
+.doctor-quick-actions button b{align-self:end!important;color:#302c51!important;font-size:11px!important}
+.doctor-quick-actions button small{align-self:start!important;margin-top:3px!important;color:#9692a9!important;font-size:9px!important}
+.stats-grid{margin-bottom:20px!important}
+.stat-card{transition:transform .18s ease,box-shadow .18s ease!important}
+.stat-card:hover{transform:translateY(-3px)!important;box-shadow:0 16px 34px rgba(43,35,89,.09)!important}
+.doctor-panel{box-shadow:0 12px 32px rgba(43,35,89,.055)!important}
+.mini-appointment:hover,.appointment-card:hover,.directory-card:hover{border-color:#d4cafa!important}
+.doctor-footer{background:linear-gradient(110deg,#191e3e,#30265e)!important}
+@media(max-width:900px){.doctor-quick-actions{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:600px){.doctor-welcome-strip{align-items:flex-start!important;flex-direction:column!important;padding:19px!important}.welcome-date{width:100%!important}.doctor-quick-actions{grid-template-columns:1fr 1fr!important}.doctor-quick-actions button{grid-template-columns:32px 1fr!important;padding:10px!important}.doctor-quick-actions button>span{width:31px!important;height:31px!important}}
+@media(max-width:380px){.doctor-quick-actions{grid-template-columns:1fr!important}}
