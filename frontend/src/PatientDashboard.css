@@ -1040,3 +1040,38 @@
 .booking-submit{box-shadow:0 8px 18px rgba(118,87,232,.2)!important}
 .booking-grid input:focus,.booking-grid select:focus,.booking-grid textarea:focus{border-color:#8a6af0!important;box-shadow:0 0 0 3px rgba(118,87,232,.13)!important}
 
+
+
+/* PATIENT PORTAL — modern midnight violet and coral refresh */
+.patient-dashboard{background:#f6f5fb!important;color:#202746!important;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif!important;padding-bottom:0!important}
+.patient-header{position:sticky!important;top:0!important;z-index:40!important;min-height:82px!important;padding:12px clamp(18px,5vw,76px)!important;background:rgba(255,255,255,.94)!important;border-bottom:1px solid #e9e6f4!important;box-shadow:0 8px 28px rgba(36,31,78,.06)!important;backdrop-filter:blur(16px)!important}
+.patient-logo{background:linear-gradient(135deg,#7657e8,#a18aff)!important;border-radius:14px!important;box-shadow:0 8px 20px rgba(118,87,232,.2)!important}
+.patient-brand h2{color:#242744!important;font-size:20px!important;letter-spacing:-.5px!important}
+.patient-brand small{color:#8b8fa5!important}
+.patient-header-actions{display:flex!important;align-items:center!important;gap:16px!important}
+.patient-user-chip{display:flex!important;flex-direction:column!important;gap:3px!important;text-align:right!important}
+.patient-user-chip b{color:#292b4a!important;font-size:12px!important}
+.patient-user-chip small{color:#9698ab!important;font-size:10px!important}
+.patient-logout{display:inline-flex!important;align-items:center!important;gap:8px!important;padding:11px 16px!important;border:1px solid #e5defd!important;border-radius:11px!important;background:#f4f0ff!important;color:#6748d2!important;font-size:12px!important;font-weight:800!important;transition:all .2s!important}
+.patient-logout:hover{background:#7657e8!important;color:#fff!important;transform:translateY(-1px)!important}
+.patient-hero{position:relative!important;width:min(90%,1320px)!important;min-height:240px!important;margin:30px auto!important;padding:clamp(28px,5vw,52px)!important;border:1px solid rgba(255,255,255,.15)!important;border-radius:25px!important;background:radial-gradient(circle at 85% 10%,rgba(255,158,140,.2),transparent 28%),linear-gradient(120deg,#191f40,#30265f 62%,#59418e)!important;box-shadow:0 22px 55px rgba(35,29,83,.17)!important}
+.patient-tag,.section-tag{color:#c7baff!important;font-size:10px!important;letter-spacing:1.7px!important}
+.patient-hero h1{color:#fff!important;font-size:clamp(30px,4vw,43px)!important;letter-spacing:-1.5px!important}
+.patient-hero p{color:#dedaf0!important;font-size:14px!important}
+.hero-icon{display:grid!important;place-items:center!important;width:110px!important;height:110px!important;padding:0!important;border:1px solid rgba(255,255,255,.25)!important;border-radius:28px!important;background:rgba(255,255,255,.1)!important;color:#ffab99!important;font-size:57px!important;backdrop-filter:blur(12px)!important}
+.bed-section,.booking-container,.history-section,.receipt-card{width:min(90%,1320px)!important;margin:22px auto!important;padding:clamp(19px,3vw,30px)!important;border:1px solid #ebe8f5!important;border-radius:20px!important;background:#fff!important;box-shadow:0 10px 32px rgba(43,35,89,.045)!important}
+.patient-dashboard .section-heading h2{color:#242744!important;font-size:clamp(21px,2.5vw,27px)!important;letter-spacing:-.6px!important}
+.patient-dashboard .section-heading p{color:#858aa1!important}
+.patient-dashboard .section-tag{color:#8064df!important}
+.refresh-button{border:1px solid #e4def7!important;background:#f6f3ff!important;color:#7657e8!important;border-radius:10px!important}
+.bed-card{border:1px solid #ebe8f5!important;border-radius:15px!important;background:linear-gradient(145deg,#fff,#faf9ff)!important}
+.bed-card h3{color:#7657e8!important}
+.booking-form,.booking-grid{gap:18px!important}
+.booking-container h3{color:#282a49!important}
+.patient-dashboard input,.patient-dashboard select,.patient-dashboard textarea{border-color:#e2deef!important;border-radius:10px!important;background:#fcfbff!important;color:#252947!important}
+.patient-dashboard input:focus,.patient-dashboard select:focus,.patient-dashboard textarea:focus{outline:3px solid rgba(118,87,232,.12)!important;border-color:#8d72e9!important}
+.booking-submit,.history-receipt-button{border:0!important;border-radius:11px!important;background:linear-gradient(110deg,#7657e8,#9b70f4)!important;color:#fff!important;font-weight:800!important;box-shadow:0 8px 18px rgba(118,87,232,.18)!important}
+.history-card{border:1px solid #ebe8f5!important;border-radius:14px!important;background:#fcfbff!important}
+.patient-footer{margin-top:40px!important;padding:25px clamp(20px,5vw,76px)!important;background:#191f40!important;color:#d5d1e9!important}
+.patient-footer small{color:#aaa7c4!important}
+@media(max-width:650px){.patient-header{gap:12px!important}.patient-brand h2{font-size:15px!important}.patient-header-actions{gap:8px!important}.patient-user-chip{display:none!important}.patient-logout{padding:10px 12px!important}.patient-hero{width:92%!important;min-height:200px!important}.hero-icon{width:75px!important;height:75px!important;font-size:38px!important}.bed-section,.booking-container,.history-section,.receipt-card{width:92%!important;padding:18px!important}}
