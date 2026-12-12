@@ -858,8 +858,8 @@ function App() {
 
           <div className="contact-details">
             <p>
-              <span>PROJECT LEAD</span>
-              Sudhanshu Ranjan
+              <span>PROJECT / BRAND</span>
+              SR CyberLab
             </p>
 
             <p>
@@ -868,8 +868,8 @@ function App() {
             </p>
 
             <p>
-              <span>CONTACT</span>
-              <a href="#portal">Use the secure patient portal</a>
+              <span>PHONE</span>
+              <a href="tel:9798035295">9798035295</a>
             </p>
           </div>
         </section>
