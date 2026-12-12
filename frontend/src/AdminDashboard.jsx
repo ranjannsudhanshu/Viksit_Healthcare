@@ -92,6 +92,10 @@ export default function AdminDashboard({ onLogout }) {
 
   const [doctorForm, setDoctorForm] = useState(emptyDoctor);
   const [editingDoctorId, setEditingDoctorId] = useState(null);
+  const [doctorLoginForm, setDoctorLoginForm] = useState({ loginId: "", password: "" });
+  const [loginTargetDoctor, setLoginTargetDoctor] = useState(null);
+  const [loginCredentials, setLoginCredentials] = useState({ loginId: "", password: "" });
+  const [loginSubmitting, setLoginSubmitting] = useState(false);
 
   const [bloodForm, setBloodForm] = useState({
     group: "O+",
@@ -239,6 +243,34 @@ export default function AdminDashboard({ onLogout }) {
 
   // ---------------- DOCTOR MANAGEMENT ----------------
 
+  const submitDoctorLogin = async (event, doctor = loginTargetDoctor, credentials = loginCredentials) => {
+    event?.preventDefault?.();
+    if (!doctor?.id) return;
+
+    const loginId = String(credentials.loginId || "").trim();
+    const password = String(credentials.password || "");
+    if (!loginId || password.length < 8) {
+      showMessage("Enter a username and a password with at least 8 characters.");
+      return;
+    }
+
+    setLoginSubmitting(true);
+    try {
+      await request("/auth/doctor/create", {
+        method: "POST",
+        body: JSON.stringify({ doctorId: doctor.id, loginId, password }),
+      });
+      setLoginTargetDoctor(null);
+      setLoginCredentials({ loginId: "", password: "" });
+      setDoctorLoginForm({ loginId: "", password: "" });
+      showMessage("Doctor login created successfully. Share the username and temporary password securely with the doctor.");
+    } catch (err) {
+      showMessage(err.message || "Unable to create doctor login.");
+    } finally {
+      setLoginSubmitting(false);
+    }
+  };
+
   const saveDoctor = async (event) => {
     event.preventDefault();
 
@@ -268,31 +300,55 @@ export default function AdminDashboard({ onLogout }) {
       return;
     }
 
+    if (!editingDoctorId && (
+      !doctorLoginForm.loginId.trim() ||
+      doctorLoginForm.password.length < 8
+    )) {
+      showMessage("Set a doctor username and a temporary password of at least 8 characters.");
+      return;
+    }
+
     try {
+      let successText = "Doctor updated successfully.";
       if (editingDoctorId) {
         await request(
           `/doctors/${encodeURIComponent(editingDoctorId)}`,
-          {
-            method: "PUT",
-            body: JSON.stringify(payload),
-          }
+          { method: "PUT", body: JSON.stringify(payload) }
         );
-
-        showMessage("Doctor updated successfully.");
       } else {
-        await request("/doctors", {
+        const created = await request("/doctors", {
           method: "POST",
           body: JSON.stringify(payload),
         });
 
-        showMessage("Doctor added successfully.");
+        if (!created.doctor?.id) {
+          throw new Error("Doctor profile was saved, but the new doctor ID was not returned. Refresh and create the login from the doctor list.");
+        }
+
+        try {
+          await request("/auth/doctor/create", {
+            method: "POST",
+            body: JSON.stringify({
+              doctorId: created.doctor.id,
+              loginId: doctorLoginForm.loginId.trim(),
+              password: doctorLoginForm.password,
+            }),
+          });
+          successText = "Doctor profile and login created successfully. Share the username and temporary password securely with the doctor.";
+        } catch (loginError) {
+          setLoginTargetDoctor(created.doctor);
+          setLoginCredentials(doctorLoginForm);
+          successText = `Doctor profile saved, but login setup needs one more step: ${loginError.message}. Use the Create Login panel below.`;
+        }
       }
 
       setDoctorForm(emptyDoctor);
+      setDoctorLoginForm({ loginId: "", password: "" });
       setEditingDoctorId(null);
       await loadData(false);
+      showMessage(successText);
     } catch (err) {
-      showMessage(err.message);
+      showMessage(err.message || "Unable to save doctor.");
     }
   };
 
@@ -608,6 +664,13 @@ export default function AdminDashboard({ onLogout }) {
     <div className="sc-admin">
       <style>{`
         * { box-sizing: border-box; }
+
+        .sc-login-setup { grid-column: 1 / -1; padding: 17px; border: 1px solid #e6e0fb; border-radius: 14px; background: linear-gradient(135deg,#faf8ff,#fff); }
+        .sc-login-setup strong { display:block; color:#392d70; margin-bottom:5px; }
+        .sc-login-setup p { margin:0 0 13px; color:#7b7894; font-size:12px; }
+        .sc-login-setup small { display:block; margin-top:10px; color:#7b7894; font-size:11px; }
+        .sc-login-panel { border-color:#dcd4fa; background:linear-gradient(135deg,#fbfaff,#fff); }
+
         .sc-admin {
           min-height: 100vh; color: #17324d;
           background: radial-gradient(circle at 85% 0%, #e1f7f3 0, transparent 28%), #f3f8fb;
@@ -872,9 +935,43 @@ export default function AdminDashboard({ onLogout }) {
                     />
                   </div>
 
+                  {!editingDoctorId && (
+                    <div className="sc-login-setup">
+                      <div>
+                        <strong>Doctor Login Credentials</strong>
+                        <p>Create the username and temporary password the doctor will use to sign in.</p>
+                      </div>
+                      <div className="sc-form">
+                        <div className="sc-field">
+                          <label>Doctor Username</label>
+                          <input
+                            autoComplete="off"
+                            value={doctorLoginForm.loginId}
+                            onChange={(e) => setDoctorLoginForm({ ...doctorLoginForm, loginId: e.target.value })}
+                            placeholder="e.g. dr.rahul"
+                            required
+                          />
+                        </div>
+                        <div className="sc-field">
+                          <label>Temporary Password (min. 8 characters)</label>
+                          <input
+                            type="password"
+                            autoComplete="new-password"
+                            minLength={8}
+                            value={doctorLoginForm.password}
+                            onChange={(e) => setDoctorLoginForm({ ...doctorLoginForm, password: e.target.value })}
+                            placeholder="Set initial password"
+                            required
+                          />
+                        </div>
+                      </div>
+                      <small>Password is securely hashed by the backend and is not stored in the doctor profile.</small>
+                    </div>
+                  )}
+
                   <div className="sc-actions" style={{ alignItems: "end" }}>
                     <button className="sc-btn" type="submit">
-                      {editingDoctorId ? "Update Doctor" : "Add Doctor"}
+                      {editingDoctorId ? "Update Doctor" : "Add Doctor + Create Login"}
                     </button>
 
                     {editingDoctorId && (
@@ -889,6 +986,31 @@ export default function AdminDashboard({ onLogout }) {
                   </div>
                 </form>
               </div>
+
+              {loginTargetDoctor && (
+                <div className="sc-panel sc-login-panel">
+                  <div className="sc-heading">
+                    <div>
+                      <h3>Create Login for {loginTargetDoctor.name}</h3>
+                      <span className="sc-muted">Doctor ID: {loginTargetDoctor.id}</span>
+                    </div>
+                    <button type="button" className="sc-btn secondary" onClick={() => setLoginTargetDoctor(null)}>Close</button>
+                  </div>
+                  <form className="sc-form" onSubmit={(event) => submitDoctorLogin(event)}>
+                    <div className="sc-field">
+                      <label>Doctor Username</label>
+                      <input value={loginCredentials.loginId} autoComplete="off" onChange={(e) => setLoginCredentials({ ...loginCredentials, loginId: e.target.value })} placeholder="Create a unique username" required />
+                    </div>
+                    <div className="sc-field">
+                      <label>Temporary Password (min. 8 characters)</label>
+                      <input type="password" minLength={8} autoComplete="new-password" value={loginCredentials.password} onChange={(e) => setLoginCredentials({ ...loginCredentials, password: e.target.value })} placeholder="Set initial password" required />
+                    </div>
+                    <div className="sc-actions">
+                      <button className="sc-btn" type="submit" disabled={loginSubmitting}>{loginSubmitting ? "Creating..." : "Create Doctor Login"}</button>
+                    </div>
+                  </form>
+                </div>
+              )}
 
               <div className="sc-panel">
                 <h3>Registered Doctors</h3>
@@ -933,6 +1055,16 @@ export default function AdminDashboard({ onLogout }) {
                                 onClick={() => editDoctor(doctor)}
                               >
                                 Edit
+                              </button>
+                              <button
+                                type="button"
+                                className="sc-btn secondary"
+                                onClick={() => {
+                                  setLoginTargetDoctor(doctor);
+                                  setLoginCredentials({ loginId: "", password: "" });
+                                }}
+                              >
+                                Create Login
                               </button>
 
                               <button
