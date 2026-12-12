@@ -3,7 +3,7 @@ import "./DoctorDashboard.css";
 
 const API_URL = "http://localhost:5000/api";
 
-function DoctorDashboard() {
+function DoctorDashboard({ user, onLogout }) {
   const [doctor, setDoctor] = useState(null);
   const [appointments, setAppointments] = useState([]);
   const [activeTab, setActiveTab] = useState("Overview");
@@ -29,36 +29,36 @@ function DoctorDashboard() {
     setLoading(true);
 
     try {
+      if (!user?.doctorId) {
+        throw new Error("This doctor account is not linked to a doctor profile. Please contact the Hospital Admin.");
+      }
+
       const [doctorResponse, appointmentResponse] = await Promise.all([
-        fetch(`${API_URL}/doctors`),
+        fetch(`${API_URL}/doctors/${encodeURIComponent(user.doctorId)}`),
         fetch(`${API_URL}/appointments`)
       ]);
 
       const doctorData = await doctorResponse.json();
       const appointmentData = await appointmentResponse.json();
 
-      if (!doctorResponse.ok || !doctorData.success) {
-        throw new Error("Could not load doctor profile.");
+      if (!doctorResponse.ok || !doctorData.success || !doctorData.doctor) {
+        throw new Error(doctorData.message || "Could not load your doctor profile.");
       }
 
       if (!appointmentResponse.ok || !appointmentData.success) {
-        throw new Error("Could not load appointments.");
+        throw new Error(appointmentData.message || "Could not load appointments.");
       }
 
-      const doctorList = doctorData.doctors || [];
-
-      // Current demo login is connected to the first registered doctor.
-      const currentDoctor =
-        doctorList.find(item => item.id === "DOC-001") ||
-        doctorList[0] ||
-        null;
+      const currentDoctor = {
+        ...doctorData.doctor,
+        hospitalName: doctorData.doctor.hospitalName || doctorData.doctor.hospital,
+        hospitalAddress: doctorData.doctor.hospitalAddress || doctorData.doctor.address,
+      };
 
       setDoctor(currentDoctor);
 
       const formatted = (appointmentData.appointments || [])
-        .filter(item =>
-          !currentDoctor || item.doctorId === currentDoctor.id
-        )
+        .filter(item => item.doctorId === user.doctorId)
         .map(item => ({
           ...item,
           id: String(item.id),
@@ -283,21 +283,11 @@ function DoctorDashboard() {
           </div>
         </div>
 
-        <span className="doctor-portal-title">Doctor Portal</span>
-
         <div className="doctor-nav-actions">
-          <button
-            className="doctor-home-button"
-            onClick={() => window.location.href = "/"}
-          >
-            Home
-          </button>
-
-          <button
-            className="signout-button"
-            onClick={() => window.location.reload()}
-          >
-            Sign Out
+          <span className="doctor-portal-title">Doctor Workspace</span>
+          <span className="doctor-user-chip">{user?.name || doctor?.name || "Doctor"}</span>
+          <button className="signout-button" onClick={onLogout} type="button">
+            <span aria-hidden="true">↪</span> Sign Out
           </button>
         </div>
       </header>
@@ -307,7 +297,7 @@ function DoctorDashboard() {
         {/* PROFILE HEADING */}
         <section className="doctor-heading">
           <div className="doctor-profile-heading">
-            <div className="doctor-profile-avatar">👨‍⚕️</div>
+            <div className="doctor-profile-avatar">{(doctor?.name || user?.name || "D").split(" ").map(part => part[0]).slice(0, 2).join("").toUpperCase()}</div>
 
             <div>
               <p className="doctor-label">DOCTOR WORKSPACE</p>
