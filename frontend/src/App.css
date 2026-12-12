@@ -98,3 +98,99 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #61c9
 .hero-bottom{left:clamp(24px,9vw,138px);right:clamp(24px,9vw,138px);border-color:#d6e9df;color:#67877d}
 @media(max-width:850px){.hero-section{min-height:unset;padding:75px 28px 85px;grid-template-columns:1fr;gap:25px}.hero-copy{max-width:700px}.hero-art{width:min(100%,560px);margin:0 auto;height:360px}.hero-bottom{left:28px;right:28px}}
 @media(max-width:600px){.site-nav{height:72px}.brand{font-size:15px}.brand-mark{width:36px;height:36px}.hero-section{padding:58px 22px 80px}.hero-copy h1{font-size:clamp(49px,13vw,64px);letter-spacing:-2.8px}.hero-lead{font-size:14px;line-height:1.75}.hero-art{height:280px;border-radius:25px}.hero-art:before{inset:14px;border-radius:18px}.art-orbit{width:245px;height:245px}.orbit-two{width:195px;height:195px}.art-circle{width:155px;height:155px}.art-circle span{font-size:72px}.art-cross{top:24px;right:12%;width:44px;height:44px;font-size:24px}.card-top{top:16px;left:-5px}.card-bottom{bottom:16px;right:-5px}.art-card{padding:10px 12px}.art-card b{font-size:10px}.art-card small{font-size:8px}.hero-bottom{left:22px;right:22px;font-size:7px}}
+
+
+
+/* =========================================================
+   VIKSIT HEALTHCARE — UNIFIED PORTAL DESIGN SYSTEM
+   Visual-only layer: preserves existing React/API behaviour.
+========================================================= */
+:root {
+  --vht-ink:#122b3a; --vht-muted:#657b89; --vht-teal:#087f75;
+  --vht-teal-dark:#075d59; --vht-blue:#2563a6; --vht-line:#e2ebf0;
+  --vht-bg:#f3f7fa; --vht-card:#fff; --vht-shadow:0 12px 34px rgba(17,49,68,.07);
+}
+button, input, select, textarea { font-family:inherit; }
+button { transition:transform .18s ease, box-shadow .18s ease, background .18s ease, border-color .18s ease; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline:3px solid rgba(8,127,117,.22); outline-offset:2px;
+}
+.vht-site { color:var(--vht-ink); }
+.site-nav { backdrop-filter:blur(16px); background:rgba(255,255,255,.92); }
+.brand-mark { box-shadow:0 7px 18px rgba(8,127,117,.14); }
+.hero-section { background:radial-gradient(circle at 83% 25%,rgba(89,190,164,.18),transparent 29%),linear-gradient(120deg,#f6fbfc,#eaf5f3 70%,#e4f1f5); }
+.button-primary,.nav-cta,.auth-submit { background:linear-gradient(135deg,#0b8b7b,#08665f); }
+.button-primary:hover,.nav-cta:hover,.auth-submit:hover:not(:disabled) { box-shadow:0 12px 25px rgba(8,127,117,.24); transform:translateY(-2px); }
+.service-tile { border-radius:18px; padding:30px; box-shadow:0 5px 20px rgba(20,60,75,.025); }
+.service-tile:hover { border-color:#b8ded6; }
+.auth-card { box-shadow:0 28px 80px rgba(5,35,47,.3); }
+.auth-card input { min-height:48px; }
+.auth-submit { min-height:50px; }
+
+/* ADMIN CONSOLE — overrides legacy component-local styles */
+.sc-admin { font-family:'DM Sans',Arial,sans-serif !important; background:#f2f6f9 !important; color:#183344 !important; }
+.sc-admin .sc-topbar { background:linear-gradient(110deg,#0d3448,#087b76) !important; padding:19px clamp(18px,3vw,38px) !important; box-shadow:0 8px 24px rgba(9,45,61,.14) !important; }
+.sc-admin .sc-topbar h2 { font-family:Manrope,'DM Sans',sans-serif !important; font-size:21px !important; letter-spacing:-.4px; }
+.sc-admin .sc-layout { grid-template-columns:250px minmax(0,1fr) !important; background:#f2f6f9 !important; }
+.sc-admin .sc-sidebar { background:#fff !important; padding:22px 15px !important; border-right:1px solid #e4edf1 !important; box-shadow:5px 0 20px rgba(18,52,70,.025); }
+.sc-admin .sc-nav { border-radius:11px !important; padding:13px 15px !important; margin:5px 0 !important; color:#59717f !important; font-weight:600 !important; transition:all .18s ease; }
+.sc-admin .sc-nav:hover { background:#eff8f6 !important; color:#087b72 !important; transform:translateX(2px); }
+.sc-admin .sc-nav.active { background:linear-gradient(100deg,#e5f5f1,#eef7fb) !important; color:#08786f !important; box-shadow:inset 3px 0 #0b8b7b !important; }
+.sc-admin .sc-main { padding:clamp(18px,3vw,36px) !important; min-width:0; }
+.sc-admin .sc-heading { margin-bottom:24px !important; }
+.sc-admin .sc-heading h2 { font-family:Manrope,'DM Sans',sans-serif !important; color:#16384a !important; font-size:clamp(22px,2.3vw,29px) !important; letter-spacing:-.7px; }
+.sc-admin .sc-card,.sc-admin .sc-panel { background:#fff !important; border:1px solid #e2ebf0 !important; border-radius:17px !important; padding:21px !important; box-shadow:0 8px 26px rgba(20,55,75,.045) !important; margin-bottom:17px !important; }
+.sc-admin .sc-card:hover { border-color:#c9e3de !important; box-shadow:0 13px 30px rgba(20,75,76,.08) !important; }
+.sc-admin .sc-number { color:#087d73 !important; font-family:Manrope,sans-serif !important; font-size:32px !important; letter-spacing:-1px; }
+.sc-admin .sc-muted { color:#718592 !important; }
+.sc-admin .sc-panel h3 { color:#173b4b !important; font-family:Manrope,sans-serif !important; font-size:17px !important; }
+.sc-admin .sc-field label { color:#425d6c !important; font-weight:700 !important; }
+.sc-admin .sc-field input,.sc-admin .sc-field select,.sc-admin .sc-input-search { border:1px solid #d8e5eb !important; border-radius:10px !important; min-height:43px; padding:11px 13px !important; background:#fbfdfe !important; color:#183747 !important; }
+.sc-admin .sc-field input:focus,.sc-admin .sc-field select:focus { outline:0 !important; border-color:#159b8a !important; box-shadow:0 0 0 3px rgba(21,155,138,.12) !important; }
+.sc-admin .sc-btn { background:linear-gradient(135deg,#0b8b7b,#08665f) !important; border-radius:10px !important; padding:11px 16px !important; font-weight:700 !important; box-shadow:0 5px 12px rgba(8,127,117,.12); }
+.sc-admin .sc-btn:hover { transform:translateY(-1px); box-shadow:0 8px 18px rgba(8,127,117,.2); }
+.sc-admin .sc-btn.secondary { background:#eaf1f5 !important; color:#3d5969 !important; box-shadow:none !important; }
+.sc-admin .sc-btn.danger { background:#fff0ef !important; color:#b83d3d !important; box-shadow:none !important; }
+.sc-admin .sc-btn.success { background:#e5f7ed !important; color:#167348 !important; box-shadow:none !important; }
+.sc-admin .sc-table-wrap { border:1px solid #e2ebf0; border-radius:13px; background:white; }
+.sc-admin .sc-table { border-collapse:separate !important; border-spacing:0 !important; width:100%; }
+.sc-admin .sc-table th { background:#f3f8fa !important; color:#526c7a !important; font-size:11px !important; text-transform:uppercase; letter-spacing:.65px; }
+.sc-admin .sc-table th,.sc-admin .sc-table td { padding:13px 14px !important; border-bottom:1px solid #edf2f5 !important; }
+.sc-admin .sc-pill { border-radius:30px !important; padding:5px 10px !important; font-weight:700 !important; }
+.sc-admin .sc-alert { border-radius:11px !important; padding:13px 15px !important; }
+.sc-admin .sc-bed { border-radius:12px !important; border:1px solid #e2ebf0 !important; padding:15px !important; }
+.sc-admin .sc-loading { background:#f2f7f8 !important; color:#173b4b !important; min-height:100vh; }
+
+/* HOSPITAL OPERATIONS PANEL (rendered immediately after admin console) */
+.sc-admin + section { background:#f2f6f9 !important; padding:28px clamp(16px,3vw,36px) !important; color:#183747; }
+.sc-admin + section > div { max-width:1600px; margin:0 auto; }
+.sc-admin + section h2,.sc-admin + section h3 { font-family:Manrope,'DM Sans',sans-serif; color:#173b4b; letter-spacing:-.35px; }
+.sc-admin + section [style*="border: 1px solid"] { border-color:#e1ebf0 !important; border-radius:16px !important; box-shadow:0 8px 26px rgba(20,55,75,.045) !important; }
+.sc-admin + section input,.sc-admin + section select,.sc-admin + section textarea { border:1px solid #d8e5eb !important; border-radius:9px !important; min-height:42px; padding:10px 12px !important; }
+.sc-admin + section button { border-radius:10px !important; }
+.sc-admin + section button:hover { transform:translateY(-1px); }
+
+/* AMBULANCE REQUEST */
+.patient-dashboard + section form { border:1px solid #e1ebf0 !important; border-radius:20px !important; box-shadow:var(--vht-shadow); padding:clamp(22px,4vw,34px) !important; }
+.patient-dashboard + section { background:#f1f6f8 !important; padding:42px 18px !important; }
+.patient-dashboard + section h2 { font-family:Manrope,sans-serif; color:#173b4b; letter-spacing:-.6px; }
+.patient-dashboard + section label { color:#425d6c !important; font-weight:700; }
+.patient-dashboard + section input { min-height:46px; border:1px solid #d8e5eb !important; border-radius:9px !important; padding:12px !important; }
+.patient-dashboard + section button { border-radius:10px !important; }
+
+@media(max-width:900px) {
+ .sc-admin .sc-layout { grid-template-columns:1fr !important; }
+ .sc-admin .sc-sidebar { border-right:0 !important; border-bottom:1px solid #e4edf1 !important; display:flex; gap:6px; overflow-x:auto; padding:10px !important; }
+ .sc-admin .sc-nav { width:auto !important; flex:0 0 auto; white-space:nowrap; margin:0 !important; }
+ .sc-admin .sc-main { padding:18px !important; }
+}
+@media(max-width:600px) {
+ .sc-admin .sc-topbar { align-items:flex-start !important; }
+ .sc-admin .sc-topbar h2 { font-size:17px !important; }
+ .sc-admin .sc-sidebar { position:sticky; top:0; z-index:12; }
+ .sc-admin .sc-main { padding:13px !important; }
+ .sc-admin .sc-card,.sc-admin .sc-panel { padding:15px !important; }
+ .sc-admin .sc-table-wrap { overflow-x:auto; }
+ .sc-admin .sc-table { min-width:650px; }
+ .sc-admin + section { padding:18px 12px !important; }
+}
