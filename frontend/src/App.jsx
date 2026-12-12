@@ -321,10 +321,24 @@ function App() {
         </a>
 
         <nav className="nav-icon-menu" aria-label="Main navigation">
-          <button className={activeView === "home" ? "nav-icon-button active" : "nav-icon-button"} title="Home" aria-label="Home" onClick={() => { setActiveView("home"); window.scrollTo({ top: 0, behavior: "smooth" }); }}><span>⌂</span><small>Home</small></button>
-          <button className={activeView === "about" ? "nav-icon-button active" : "nav-icon-button"} title="About" aria-label="About" onClick={() => { setActiveView("about"); window.scrollTo({ top: 0, behavior: "smooth" }); }}><span>◈</span><small>About</small></button>
-          <button className={activeView === "services" ? "nav-icon-button active" : "nav-icon-button"} title="Services" aria-label="Services" onClick={() => { setActiveView("services"); window.scrollTo({ top: 0, behavior: "smooth" }); }}><span>✚</span><small>Services</small></button>
-          <button className={activeView === "contact" ? "nav-icon-button active" : "nav-icon-button"} title="Contact" aria-label="Contact" onClick={() => { setActiveView("contact"); window.scrollTo({ top: 0, behavior: "smooth" }); }}><span>⌕</span><small>Contact</small></button>
+          {[
+            ["home", "⌂", "Home"],
+            ["about", "◈", "About"],
+            ["services", "✚", "Services"],
+            ["contact", "✉", "Contact"]
+          ].map(([view, icon, label]) => (
+            <button
+              key={view}
+              className={activeView === view ? "nav-icon-button active" : "nav-icon-button"}
+              title={label}
+              aria-label={label}
+              aria-current={activeView === view ? "page" : undefined}
+              onClick={() => { setActiveView(view); window.scrollTo({ top: 0, behavior: "smooth" }); }}
+            >
+              <span>{icon}</span>
+              <small>{label}</small>
+            </button>
+          ))}
         </nav>
 
         <button className="nav-cta" onClick={() => goLogin("Patient")}>
@@ -408,41 +422,68 @@ function App() {
         {/* ABOUT SECTION */}
 
         {activeView === "about" && (
-          <section className="intro-strip" id="about">
-          <div className="intro-label">ABOUT VIKSIT</div>
-
-          <h2>
-            Technology with a <em>human touch.</em>
-          </h2>
-
-          <p>
-            Viksit Healthcare Technologies is designed around a simple
-            belief: accessing healthcare should feel clear, convenient
-            and connected. Our digital platform brings essential
-            hospital services together so patients and care teams can
-            coordinate with greater ease.
-          </p>
-
-          <div className="values">
-            <div>
-              <b>01</b>
-              <strong>Patient first</strong>
-              <span>Designed around patient needs.</span>
+          <section className="about-page" id="about">
+            <div className="about-hero">
+              <div className="about-copy">
+                <div className="eyebrow"><i /> ABOUT THE PROJECT</div>
+                <p className="about-kicker">A DIGITAL HEALTHCARE EXPERIENCE BY <b>SR CYBERLAB</b></p>
+                <h2>Technology that brings <em>care closer.</em></h2>
+                <p className="about-lead">
+                  Viksit Healthcare is a patient-focused digital hospital platform concept
+                  designed to make everyday healthcare interactions simpler, clearer and
+                  more connected for patients, doctors and hospital teams.
+                </p>
+                <button className="about-cta" onClick={() => goLogin("Patient")}>
+                  Get started <span>↗</span>
+                </button>
+              </div>
+              <div className="about-visual" aria-label="Connected healthcare platform illustration">
+                <div className="about-visual-glow" />
+                <div className="about-orbit orbit-a" />
+                <div className="about-orbit orbit-b" />
+                <div className="about-center-mark">✚</div>
+                <div className="about-float about-float-one"><span>♡</span><b>Patient-first</b><small>Care experience</small></div>
+                <div className="about-float about-float-two"><span>⌁</span><b>Connected</b><small>Digital services</small></div>
+                <div className="about-float about-float-three"><span>✦</span><b>Simple access</b><small>One platform</small></div>
+              </div>
             </div>
 
-            <div>
-              <b>02</b>
-              <strong>Clarity</strong>
-              <span>Simple access to essential services.</span>
+            <div className="about-purpose">
+              <div className="about-section-label">OUR PURPOSE</div>
+              <div>
+                <h3>One platform. <em>Many ways to support care.</em></h3>
+                <p>
+                  From appointment access to digital patient services, the goal is to
+                  bring useful hospital interactions into a more organised online
+                  experience. The platform is being shaped around usability, clarity
+                  and responsible handling of patient access.
+                </p>
+              </div>
             </div>
 
-            <div>
-              <b>03</b>
-              <strong>Connected care</strong>
-              <span>Better coordination across services.</span>
+            <div className="about-feature-grid">
+              <article className="about-feature-card">
+                <span>01</span><div className="about-feature-icon">♡</div>
+                <h3>People before process</h3>
+                <p>Keep the patient journey clear, welcoming and easy to understand.</p>
+              </article>
+              <article className="about-feature-card">
+                <span>02</span><div className="about-feature-icon">⌘</div>
+                <h3>Connected services</h3>
+                <p>Bring appointments, records, prescriptions and support into one digital experience.</p>
+              </article>
+              <article className="about-feature-card">
+                <span>03</span><div className="about-feature-icon">◇</div>
+                <h3>Thoughtful technology</h3>
+                <p>Use practical digital tools to support smoother coordination and access.</p>
+              </article>
             </div>
-          </div>
-        </section>
+
+            <div className="about-bottom-band">
+              <div><span>BUILT WITH A CLEAR PURPOSE</span><h3>Making digital healthcare feel <em>more human.</em></h3></div>
+              <button onClick={() => setActiveView("services")}>Explore platform services <span>→</span></button>
+            </div>
+          </section>
         )}
 
         {/* SERVICES SECTION */}
@@ -850,36 +891,32 @@ function App() {
         {/* CONTACT SECTION */}
 
         {activeView === "contact" && (
-          <section className="contact-section" id="contact">
-          <div>
-            <div className="eyebrow">
-              <i /> GET IN TOUCH
+          <section className="contact-page" id="contact">
+            <div className="contact-hero">
+              <div className="eyebrow"><i /> CONTACT & SUPPORT</div>
+              <h2>Let’s make care <em>more connected.</em></h2>
+              <p>Have a question about the Viksit Healthcare platform? Reach out through the contact details below.</p>
+              <div className="contact-brand-line"><span className="contact-brand-mark">✚</span><span><b>Viksit Healthcare</b><small> A digital healthcare project by SR CyberLab</small></span></div>
             </div>
-
-            <h2>
-              Here when you
-              <br />
-              <em>need us.</em>
-            </h2>
-          </div>
-
-          <div className="contact-details">
-            <p>
-              <span>PROJECT / BRAND</span>
-              Viksit Healthcare Technologies
-            </p>
-
-            <p>
-              <span>LOCATION</span>
-              Bathinda, Punjab, India
-            </p>
-
-            <p>
-              <span>PHONE</span>
-              <a href="tel:9798035295">9798035295</a>
-            </p>
-          </div>
-        </section>
+            <div className="contact-card-grid">
+              <article className="contact-card">
+                <span className="contact-card-icon">⌖</span><small>OUR LOCATION</small>
+                <h3>Bathinda, Punjab</h3><p>India</p>
+              </article>
+              <article className="contact-card">
+                <span className="contact-card-icon">☎</span><small>PHONE SUPPORT</small>
+                <h3>Talk to our team</h3><a href="tel:9798035295">+91 97980 35295</a>
+              </article>
+              <article className="contact-card">
+                <span className="contact-card-icon">✦</span><small>PROJECT BRAND</small>
+                <h3>SR CyberLab</h3><p>Digital products & technology</p>
+              </article>
+            </div>
+            <div className="contact-bottom">
+              <div><b>Need to access the platform?</b><span>Sign in to continue to your healthcare portal.</span></div>
+              <button onClick={() => goLogin("Patient")}>Go to Login <span>↗</span></button>
+            </div>
+          </section>
         )}
 
       </main>
@@ -887,20 +924,22 @@ function App() {
       {/* FOOTER */}
 
       <footer className="site-footer">
-        <a className="brand footer-brand" href="#home" onClick={(e) => { e.preventDefault(); setActiveView("home"); window.scrollTo({ top: 0, behavior: "smooth" }); }}>
-          <span className="brand-mark">✚</span>
-
-          <span>
-            Viksit <b>Healthcare</b>
-            <small>TECHNOLOGIES</small>
-          </span>
-        </a>
-
-        <span>Care, clarity and connection.</span>
-
-        <span>
-          © {new Date().getFullYear()} Viksit Healthcare Technologies · Managed by SR CyberLab
-        </span>
+        <div className="footer-main">
+          <a className="brand footer-brand" href="#home" onClick={(e) => { e.preventDefault(); setActiveView("home"); window.scrollTo({ top: 0, behavior: "smooth" }); }}>
+            <span className="brand-mark">✚</span>
+            <span>Viksit <b>Healthcare</b><small>TECHNOLOGIES</small></span>
+          </a>
+          <div className="footer-project">
+            <small>PROJECT DESIGNED & DEVELOPED BY</small>
+            <strong>SR <em>CyberLab</em></strong>
+            <span>Building thoughtful digital experiences.</span>
+          </div>
+          <div className="footer-tagline">Care, clarity<br />and connection.</div>
+        </div>
+        <div className="footer-bottom">
+          <span>© {new Date().getFullYear()} Viksit Healthcare Technologies</span>
+          <span>Powered by <b>SR CyberLab</b></span>
+        </div>
       </footer>
 
     </div>
