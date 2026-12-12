@@ -1,0 +1,15 @@
+.operations-shell{min-height:100vh!important;padding:34px clamp(16px,4vw,64px)!important;background:radial-gradient(circle at 90% 0%,#dff6f1 0,transparent 28%),#f2f8fa!important;color:#173b52!important;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif!important}
+.operations-shell>div{max-width:1500px!important}
+.operations-shell h2{color:#153d57!important;letter-spacing:-.7px}
+.operations-shell h3{color:#17465b!important;margin-top:0}
+.operations-shell button{transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
+.operations-shell button:hover{filter:brightness(1.04);transform:translateY(-1px)}
+.operations-shell input,.operations-shell select{border:1px solid #d3e5e9!important;border-radius:10px!important;background:#fbfefe!important;color:#173f58!important;padding:12px!important;min-height:42px}
+.operations-shell input:focus,.operations-shell select:focus{outline:3px solid #bcece5!important;border-color:#0b9489!important}
+.operations-shell form,.operations-shell [style*="border: 1px solid #e3ece7"],.operations-shell [style*="border: 1px solid #e3ece7"]{background:#fff!important;border:1px solid #e0ecef!important;border-radius:18px!important;padding:22px!important;box-shadow:0 8px 26px #17465a0b!important}
+.operations-shell [style*="background: rgb(255, 255, 255)"]{border-radius:16px!important}
+.operations-shell [style*="background: #147b68"]{background:linear-gradient(110deg,#087f83,#13a18b)!important}
+.operations-shell [style*="background: #fff"]{border-color:#dcebed!important}
+.operations-shell small{color:#718b99}
+.operations-shell p{line-height:1.55}
+@media(max-width:650px){.operations-shell{padding:20px 14px!important}.operations-shell form{padding:16px!important}}
