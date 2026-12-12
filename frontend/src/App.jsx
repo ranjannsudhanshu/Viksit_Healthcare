@@ -5,6 +5,7 @@ import AdminDashboard from "./AdminDashboard";
 import OperationsPanel from "./OperationsPanel";
 import AmbulanceRequest from "./AmbulanceRequest";
 import "./App.css";
+import "./Homepage.css";
 
 const API = "http://localhost:5000/api";
 
@@ -859,7 +860,7 @@ function App() {
           <div className="contact-details">
             <p>
               <span>PROJECT / BRAND</span>
-              SR CyberLab
+              Viksit Healthcare Technologies
             </p>
 
             <p>
