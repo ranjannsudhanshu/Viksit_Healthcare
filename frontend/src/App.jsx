@@ -305,10 +305,10 @@ function App() {
 
         <nav className="nav-icon-menu" aria-label="Main navigation">
           {[
-            ["home", "M3 10.8 12 3l9 7.8v9.1a1.1 1.1 0 0 1-1.1 1.1h-5.2v-6.2H9.3V21H4.1A1.1 1.1 0 0 1 3 19.9z", "Home"],
-            ["about", "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z M9.6 9a2.5 2.5 0 1 1 4.2 1.8c-1.1 1-1.8 1.4-1.8 3 M12 17.5h.01", "About"],
-            ["services", "M4 4h6v6H4z M14 4h6v6h-6z M4 14h6v6H4z M14 14h6v6h-6z", "Services"],
-            ["contact", "M3 5.5A2.5 2.5 0 0 1 5.5 3h13A2.5 2.5 0 0 1 21 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5z M4 6l8 6 8-6", "Contact"]
+            ["home", "M12 2.5 20 5.5v6.2c0 5-3.3 8.4-8 10.1-4.7-1.7-8-5.1-8-10.1V5.5z M9 12l2 2 4-4", "Home"],
+            ["about", "M8 5 3 12l5 7 M16 5l5 7-5 7 M14 4l-4 16", "About"],
+            ["services", "M12 3v4 M12 17v4 M3 12h4 M17 12h4 M12 7l-5 5 5 5 5-5z M7 12h10", "Services"],
+            ["contact", "M4 5h16v11H9l-5 4z M8 9h8 M8 12h5", "Contact"]
           ].map(([view, iconPath, label]) => (
             <button
               key={view}
