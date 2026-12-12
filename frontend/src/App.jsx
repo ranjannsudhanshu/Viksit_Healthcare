@@ -858,20 +858,18 @@ function App() {
 
           <div className="contact-details">
             <p>
+              <span>PROJECT LEAD</span>
+              Sudhanshu Ranjan
+            </p>
+
+            <p>
               <span>LOCATION</span>
               Bathinda, Punjab, India
             </p>
 
             <p>
-              <span>PHONE</span>
-              <a href="tel:8676943031">8676943031</a>
-            </p>
-
-            <p>
-              <span>EMAIL</span>
-              <a href="mailto:vinitrajput4143@gmail.com">
-                vinitrajput4143@gmail.com
-              </a>
+              <span>CONTACT</span>
+              <a href="#portal">Use the secure patient portal</a>
             </p>
           </div>
         </section>
@@ -893,7 +891,7 @@ function App() {
         <span>Care, clarity and connection.</span>
 
         <span>
-          © {new Date().getFullYear()} Viksit Healthcare Technologies
+          © {new Date().getFullYear()} Viksit Healthcare Technologies · Managed by Sudhanshu Ranjan
         </span>
       </footer>
 
