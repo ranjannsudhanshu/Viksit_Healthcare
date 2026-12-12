@@ -13,3 +13,26 @@
 .operations-shell small{color:#718b99}
 .operations-shell p{line-height:1.55}
 @media(max-width:650px){.operations-shell{padding:20px 14px!important}.operations-shell form{padding:16px!important}}
+
+
+
+/* OPERATIONS & ANALYTICS — premium matching admin theme */
+.operations-shell{min-height:100vh!important;padding:38px clamp(16px,4vw,64px)!important;background:radial-gradient(ellipse at 92% 0%,rgba(16,159,142,.12),transparent 28%),#f3f7fa!important;color:#173b4b!important;font-family:Inter,"DM Sans",system-ui,sans-serif!important}
+.operations-shell>div{max-width:1500px!important}
+.operations-shell h2{color:#14384e!important;font-size:clamp(24px,2.4vw,32px)!important;letter-spacing:-.8px!important}
+.operations-shell h3{color:#173f53!important;font-size:17px!important}
+.operations-shell button{transition:transform .18s ease,box-shadow .18s ease,filter .18s ease!important}
+.operations-shell button:hover{filter:brightness(1.04)!important;transform:translateY(-1px)!important}
+.operations-shell input,.operations-shell select{border:1px solid #d7e5e9!important;border-radius:10px!important;background:#fff!important;color:#173f50!important;padding:12px!important;min-height:44px!important}
+.operations-shell input:focus,.operations-shell select:focus{outline:3px solid rgba(13,151,135,.13)!important;border-color:#0b9489!important}
+.operations-shell form,.operations-shell [style*="border: 1px solid #e3ece7"]{background:#fff!important;border:1px solid #e1ebef!important;border-radius:16px!important;padding:22px!important;box-shadow:0 8px 26px rgba(16,57,77,.05)!important}
+.operations-shell [style*="background: rgb(255, 255, 255)"]{border-radius:15px!important}
+.operations-shell [style*="background: #147b68"]{background:linear-gradient(110deg,#087f78,#12a28c)!important;color:#fff!important}
+.operations-shell [style*="background: #fff"]{border-color:#e1ebef!important}
+.operations-shell small{color:#718896!important}
+.operations-shell p{line-height:1.6!important;color:#607b88}
+.operations-shell>div>div:first-child{padding:20px 22px!important;margin-bottom:18px!important;border:1px solid #e1ebef!important;border-radius:17px!important;background:linear-gradient(110deg,#fff,#f7fbfa)!important;box-shadow:0 7px 24px rgba(16,57,77,.04)!important}
+.operations-shell>div>div:nth-child(2){padding:8px!important;border:1px solid #e1ebef!important;border-radius:14px!important;background:#fff!important}
+.operations-shell>div>div:nth-child(2) button{border-radius:9px!important;font-weight:750!important}
+@media(max-width:650px){.operations-shell{padding:20px 14px!important}.operations-shell form{padding:16px!important}.operations-shell>div>div:first-child{padding:16px!important}}
+
