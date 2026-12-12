@@ -913,8 +913,8 @@ function App() {
                 <h3>Talk to our team</h3><a href="tel:9798035295">+91 97980 35295</a>
               </article>
               <article className="contact-card">
-                <span className="contact-card-icon">✦</span><small>PROJECT BRAND</small>
-                <h3>SR CyberLab</h3><p>Digital products & technology</p>
+                <span className="contact-card-icon">✉</span><small>EMAIL SUPPORT</small>
+                <h3>Sudhanshu Ranjan</h3><a href="mailto:ranjansudhanshu734@gmail.com">ranjansudhanshu734@gmail.com</a>
               </article>
             </div>
             <div className="contact-bottom">
