@@ -1170,3 +1170,67 @@
 }
 .patient-dashboard .patient-logo{background:linear-gradient(135deg,#7657e8,#a18aff)!important;color:#fff!important}
 .patient-dashboard input:focus,.patient-dashboard select:focus,.patient-dashboard textarea:focus{border-color:#8d72e9!important;box-shadow:0 0 0 3px rgba(118,87,232,.13)!important}
+
+
+/* FINAL HOMEPAGE THEME SYNC — navy / teal / mint */
+.patient-dashboard{
+ --portal-ink:#173b4b!important;--portal-muted:#647d89!important;
+ --portal-teal:#087f78!important;--portal-mint:#e9f6f1!important;
+ background:#f7faf9!important;color:#173b4b!important;
+}
+.patient-dashboard .patient-header{background:#fff!important;border-bottom:1px solid #e0ebe8!important;box-shadow:0 5px 22px rgba(20,57,67,.06)!important}
+.patient-dashboard .patient-brand h2{color:#173b4b!important}
+.patient-dashboard .patient-brand small{color:#789198!important}
+.patient-dashboard .patient-logo,.patient-dashboard .doctor-avatar{
+ background:#e0f3ec!important;color:#087f78!important;border:1px solid #cce8df!important;
+}
+.patient-dashboard .patient-logout,.patient-dashboard .refresh-button,
+.patient-dashboard .slot-button.slot-selected,.patient-dashboard .booking-submit,
+.patient-dashboard .receipt-actions button,.patient-dashboard .history-receipt-button{
+ background:#087f78!important;border-color:#087f78!important;color:#fff!important;
+}
+.patient-dashboard .patient-logout:hover,.patient-dashboard .refresh-button:hover,
+.patient-dashboard .booking-submit:hover,.patient-dashboard .history-receipt-button:hover{
+ background:#066c68!important;color:#fff!important;
+}
+.patient-dashboard .patient-hero{
+ background:linear-gradient(120deg,#102f43 0%,#124c58 58%,#087d78 100%)!important;
+ border-color:rgba(255,255,255,.18)!important;box-shadow:0 20px 50px rgba(10,65,70,.16)!important;
+}
+.patient-dashboard .patient-tag{color:#9ce5d2!important}
+.patient-dashboard .patient-hero h1{color:#fff!important}
+.patient-dashboard .patient-hero p{color:#d1e4e5!important}
+.patient-dashboard .hero-icon{background:rgba(255,255,255,.1)!important;color:#9ce5d2!important}
+.patient-dashboard .bed-section,.patient-dashboard .booking-container,
+.patient-dashboard .history-section,.patient-dashboard .receipt-card{
+ background:#fff!important;border-color:#e0ebe8!important;box-shadow:0 9px 28px rgba(20,55,75,.045)!important;
+}
+.patient-dashboard .bed-card,.patient-dashboard .doctor-card,
+.patient-dashboard .history-card,.patient-dashboard .selected-doctor-section{
+ background:#f8fcfa!important;border-color:#dfeae7!important;
+}
+.patient-dashboard .section-heading h2,.patient-dashboard .booking-container h3{color:#173b4b!important}
+.patient-dashboard .section-heading p,.patient-dashboard .bed-note,
+.patient-dashboard .form-disclaimer{color:#647d89!important}
+.patient-dashboard .section-tag,.patient-dashboard .bed-card h3,
+.patient-dashboard .doctor-card .doctor-specialization,
+.patient-dashboard .doctor-card-bottom strong,.patient-dashboard .receipt-token strong{
+ color:#087f78!important;
+}
+.patient-dashboard .doctor-card:hover:not(:disabled){border-color:#159b87!important;box-shadow:0 10px 25px rgba(8,127,120,.1)!important}
+.patient-dashboard .doctor-selected{border:2px solid #0b8b7b!important;background:#e9f6f1!important}
+.patient-dashboard .slot-button{border-color:#cce5df!important;color:#087f78!important;background:#fff!important}
+.patient-dashboard .slot-button:hover:not(:disabled){background:#e9f6f1!important}
+.patient-dashboard .patient-dashboard input,.patient-dashboard input,
+.patient-dashboard select,.patient-dashboard textarea{
+ border-color:#d8e5e2!important;background:#fbfdfc!important;color:#173b4b!important;
+}
+.patient-dashboard input:focus,.patient-dashboard select:focus,.patient-dashboard textarea:focus{
+ border-color:#159b87!important;box-shadow:0 0 0 3px rgba(21,155,135,.12)!important;outline:0!important;
+}
+.patient-dashboard .form-section h3 span,.patient-dashboard .receipt-token{
+ background:#e9f6f1!important;color:#087f78!important;
+}
+.patient-dashboard .receipt-check{color:#087f78!important}
+.patient-dashboard .patient-footer{background:#102f43!important;color:#c4d9dc!important}
+.patient-dashboard .patient-footer small{color:#a9c4c8!important}
