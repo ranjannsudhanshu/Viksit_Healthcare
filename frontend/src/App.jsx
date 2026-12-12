@@ -27,6 +27,7 @@ function App() {
   const [password, setPassword] = useState("");
 
   const [patientName, setPatientName] = useState("");
+  const [username, setUsername] = useState("");
   const [email, setEmail] = useState("");
   const [dob, setDob] = useState("");
   const [recoveryKey, setRecoveryKey] = useState("");
@@ -125,6 +126,7 @@ function App() {
 
         body = {
           name: patientName,
+          username: username.trim().toLowerCase(),
           email,
           phone,
           dob,
@@ -566,7 +568,7 @@ function App() {
 
             <p className="auth-sub">
               {mode === "register"
-                ? "Register to receive your unique Patient ID."
+                ? "Create your own username and password to access your patient account."
                 : mode === "recover"
                 ? "Recover your account using DOB and Secret Recovery Key."
                 : role === "Doctor"
@@ -650,6 +652,22 @@ function App() {
                   </label>
 
                   <label>
+                    Username
+                    <input
+                      type="text"
+                      value={username}
+                      onChange={(e) => setUsername(e.target.value.toLowerCase().replace(/\\s/g, ""))}
+                      placeholder="Create a username (4–20 characters)"
+                      minLength={4}
+                      maxLength={20}
+                      pattern="[A-Za-z0-9._-]{4,20}"
+                      autoComplete="username"
+                      required
+                    />
+                    <small className="username-help">Use letters, numbers, dot, underscore or hyphen.</small>
+                  </label>
+
+                  <label>
                     Email address
                     <input
                       type="email"
@@ -703,7 +721,7 @@ function App() {
                 <>
                   <label>
                     {role === "Patient"
-                      ? "Patient ID / Registered Mobile Number"
+                      ? "Patient Username / Registered Mobile Number"
                       : role === "Doctor"
                       ? "Doctor ID / Username"
                       : "Admin username"}
@@ -713,7 +731,7 @@ function App() {
                       onChange={(e) => setIdentifier(e.target.value)}
                       placeholder={
                         role === "Patient"
-                          ? "Enter registered mobile number"
+                          ? "Enter username or 10-digit mobile number"
                           : "Enter your login ID"
                       }
                       required
