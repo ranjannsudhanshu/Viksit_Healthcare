@@ -656,7 +656,7 @@ function App() {
                     <input
                       type="text"
                       value={username}
-                      onChange={(e) => setUsername(e.target.value.toLowerCase().replace(/\\s/g, ""))}
+                      onChange={(e) => setUsername(e.target.value.toLowerCase().replace(/\s/g, ""))}
                       placeholder="Create a username (4–20 characters)"
                       minLength={4}
                       maxLength={20}
