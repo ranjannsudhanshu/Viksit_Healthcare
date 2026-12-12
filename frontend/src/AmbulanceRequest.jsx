@@ -100,109 +100,67 @@ export default function AmbulanceRequest({ patient }) {
   }
 
   return (
-    <section
-      style={{
-        padding: "35px 20px",
-        background: "#f1f7f3"
-      }}
-    >
-      <form
-        onSubmit={submit}
-        style={{
-          maxWidth: 650,
-          margin: "auto",
-          background: "#fff",
-          padding: 24,
-          borderRadius: 12,
-          border: "1px solid #e2ece6"
-        }}
-      >
-        <div
-          style={{
-            fontSize: 10,
-            letterSpacing: 2,
-            color: "#16866e",
-            fontWeight: 800
-          }}
-        >
-          PATIENT SUPPORT
+    <section className="ambulance-request-page">
+      <form className="ambulance-request-card" onSubmit={submit}>
+        <div className="ambulance-request-heading">
+          <span className="ambulance-request-icon" aria-hidden="true">🚑</span>
+          <div>
+            <div className="ambulance-request-kicker">EMERGENCY PATIENT SUPPORT</div>
+            <h2>Request an ambulance</h2>
+            <p>
+              Share your pickup details so the hospital team can review your
+              request and coordinate dispatch.
+            </p>
+          </div>
         </div>
 
-        <h2 style={{ margin: "8px 0 4px" }}>
-          Request an ambulance
-        </h2>
+        <div className="ambulance-request-notice">
+          <strong>Need immediate emergency help?</strong>
+          <span>This form does not provide live GPS tracking. Contact local emergency services for urgent assistance.</span>
+        </div>
 
-        <p
-          style={{
-            fontSize: 12,
-            color: "#718780",
-            marginBottom: 18
-          }}
-        >
-          The hospital team will receive your request and coordinate
-          dispatch. This form does not provide live GPS tracking.
-          For immediate emergencies, contact local emergency services.
-        </p>
-
-        {[
-          ["patientName", "Patient name"],
-          ["phone", "10-digit mobile number"],
-          ["pickupAddress", "Pickup address"],
-          ["reason", "Reason for request"]
-        ].map(([key, label]) => (
-          <label
-            key={key}
-            style={{
-              display: "block",
-              fontSize: 12,
-              margin: "12px 0"
-            }}
-          >
-            {label}
-
-            <input
-              name={key}
-              type={key === "phone" ? "tel" : "text"}
-              value={form[key]}
-              onChange={handleChange}
-              placeholder={`Enter ${label.toLowerCase()}`}
-              required
-              {...(key === "phone"
-                ? {
-                    pattern: "[0-9]{10}",
-                    maxLength: 10,
-                    minLength: 10,
-                    inputMode: "numeric"
-                  }
-                : {})}
-              style={{
-                display: "block",
-                width: "100%",
-                padding: 11,
-                border: "1px solid #dbe8e0",
-                borderRadius: 6,
-                marginTop: 5
-              }}
-            />
-          </label>
-        ))}
+        <div className="ambulance-request-fields">
+          {[
+            ["patientName", "Patient name"],
+            ["phone", "10-digit mobile number"],
+            ["pickupAddress", "Pickup address"],
+            ["reason", "Reason for request"]
+          ].map(([key, label]) => (
+            <label className="ambulance-request-field" key={key}>
+              <span>{label}</span>
+              <input
+                name={key}
+                type={key === "phone" ? "tel" : "text"}
+                value={form[key]}
+                onChange={handleChange}
+                placeholder={`Enter ${label.toLowerCase()}`}
+                required
+                {...(key === "phone"
+                  ? {
+                      pattern: "[0-9]{10}",
+                      maxLength: 10,
+                      minLength: 10,
+                      inputMode: "numeric"
+                    }
+                  : {})}
+              />
+            </label>
+          ))}
+        </div>
 
         <button
           type="submit"
-          className="button-primary"
+          className="ambulance-request-submit"
           disabled={busy}
         >
-          {busy ? "Submitting..." : "Submit ambulance request"}
+          <span aria-hidden="true">🚑</span>
+          {busy ? "Submitting request..." : "Submit ambulance request"}
         </button>
 
         {message && (
           <p
+            className={isError ? "ambulance-request-message error" : "ambulance-request-message success"}
             role="status"
-            style={{
-              marginTop: 12,
-              fontSize: 12,
-              color: isError ? "#b42318" : "#176c55"
-            }}
           >
             {message}
           </p>
