@@ -338,3 +338,18 @@
 .vht-site .nav-icon-glyph svg{width:21px!important;height:21px!important;fill:none!important;stroke:currentColor!important;stroke-width:1.8!important;stroke-linecap:round!important;stroke-linejoin:round!important}
 .vht-site .nav-icon-button span.nav-icon-glyph{font-size:initial!important;color:#7657e8!important}
 .vht-site .nav-icon-button.active .nav-icon-glyph{background:#7657e8!important;color:#fff!important}
+
+
+/* PATIENT LOGIN — distinct premium violet and coral theme */
+.vht-site .auth-card.patient-auth-card{border:1px solid #e5ddff!important;background:linear-gradient(145deg,#fff 0%,#f8f5ff 58%,#fff5f2 100%)!important;box-shadow:0 30px 85px rgba(30,22,73,.38),0 0 0 1px rgba(255,255,255,.55) inset!important}
+.vht-site .patient-auth-card .auth-tabs{background:#eee9ff!important}
+.vht-site .patient-auth-card .auth-tabs button{color:#77708f!important}
+.vht-site .patient-auth-card .auth-tabs button.active{color:#fff!important;background:linear-gradient(115deg,#7657e8,#9b70f4)!important;box-shadow:0 6px 16px rgba(118,87,232,.24)!important}
+.vht-site .patient-auth-card h3{color:#292344!important}
+.vht-site .patient-auth-card .auth-sub{color:#77718f!important}
+.vht-site .patient-auth-card label{color:#51466f!important}
+.vht-site .patient-auth-card input{border-color:#e3dcf5!important;background:#fcfbff!important;color:#292344!important}
+.vht-site .patient-auth-card input:focus{border-color:#8c6cf0!important;box-shadow:0 0 0 4px rgba(140,108,240,.14)!important}
+.vht-site .patient-auth-card .password-field button,.vht-site .patient-auth-card .mode-switch{color:#7657e8!important}
+.vht-site .patient-auth-card .auth-submit{background:linear-gradient(115deg,#7657e8,#9b70f4)!important;color:#fff!important;box-shadow:0 10px 22px rgba(118,87,232,.25)!important}
+.vht-site .patient-auth-card .auth-submit:hover{background:linear-gradient(115deg,#6545d4,#875eea)!important}
