@@ -280,10 +280,9 @@ function App() {
 
   if (session?.user?.role === "Patient") {
     return (
-      <>
-        <PatientDashboard onLogout={logout} />
+      <PatientDashboard onLogout={logout}>
         <AmbulanceRequest patient={session.user} />
-      </>
+      </PatientDashboard>
     );
   }
 
@@ -536,7 +535,7 @@ function App() {
             </div>
           </div>
 
-          <div className="auth-card">
+          <div className={`auth-card ${role === "Patient" ? "patient-auth-card" : ""}`}>
 
             {/* ROLE TABS */}
 
